@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 42'%3E%3Crect width='42' height='42' rx='11' fill='%230B1D33'/%3E%3Ccircle cx='21' cy='21' r='6' fill='%23D94826'/%3E%3C/svg%3E">
+<title>KB's HVAC — Heating &amp; Cooling in Portland &amp; Gallatin, TN (Homepage Redesign Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B1D33; --navy-2:#142D4C; --sky:#0E7CC2; --sky-soft:#EBF5FC;
+  --ember:#D94826; --ember-hover:#BE3B1C; --ember-soft:#FDF0EC;
+  --bg:#F7FAFC; --surface:#FFFFFF; --ink:#132238; --muted:#56677D;
+  --line:rgba(11,29,51,.09);
+  --display:'Outfit',system-ui,sans-serif; --body:'Plus Jakarta Sans',system-ui,sans-serif;
+  --shadow:0 2px 10px rgba(11,29,51,.04), 0 18px 40px rgba(11,29,51,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--bg);font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+svg{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+/* Preview banner */
+.preview-bar{background:var(--navy);color:rgba(255,255,255,.84);font-size:13px;letter-spacing:.01em;padding:9px 16px;text-align:center}
+.preview-bar strong{color:#fff;font-weight:600}
+
+/* Header */
+header{position:sticky;top:0;z-index:40;background:rgba(247,250,252,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-name{font-family:var(--display);font-size:21px;font-weight:700;letter-spacing:-.02em;color:var(--navy);line-height:1.1}
+.brand-sub{font-size:11.5px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;font-weight:600;margin-top:2px}
+.nav-links{display:flex;align-items:center;gap:30px;font-size:15px;font-weight:500;color:var(--muted)}
+.nav-links a:hover{color:var(--navy)}
+.nav-cta{display:flex;align-items:center;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 22px;border-radius:10px;font-weight:600;font-size:15px;transition:transform .16s ease,background .16s ease,box-shadow .16s ease;cursor:pointer;border:none;white-space:nowrap}
+.btn:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+.btn-primary{background:var(--ember);color:#fff;box-shadow:0 6px 20px rgba(217,72,38,.24)}
+.btn-primary:hover{background:var(--ember-hover);transform:translateY(-1px)}
+.btn-secondary{background:var(--surface);color:var(--navy);border:1px solid var(--line)}
+.btn-secondary:hover{background:var(--sky-soft);border-color:rgba(14,124,194,.25)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.2)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.menu-btn{display:none;flex-shrink:0;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;align-items:center;justify-content:center;color:var(--navy);cursor:pointer}
+.mobile-nav{display:none;padding:12px 24px 20px;border-top:1px solid var(--line);background:var(--surface)}
+.mobile-nav.open{display:flex;flex-direction:column;gap:12px}
+.mobile-nav a{padding:8px 0;font-weight:500;color:var(--navy)}
+
+/* Hero */
+.hero{padding:64px 0 72px;background:radial-gradient(900px 520px at 88% 12%,rgba(14,124,194,.11),transparent 62%),radial-gradient(620px 420px at 10% 85%,rgba(217,72,38,.06),transparent 60%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--sky);letter-spacing:.04em;text-transform:uppercase;margin-bottom:18px}
+.eyebrow-dot{width:8px;height:8px;border-radius:50%;background:var(--ember)}
+h1{font-family:var(--display);font-size:clamp(38px,4.6vw,56px);line-height:1.08;letter-spacing:-.03em;color:var(--navy);margin:0 0 20px;font-weight:700}
+.hero-lead{font-size:18px;color:var(--muted);max-width:540px;margin:0 0 32px;line-height:1.65}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:36px}
+.hero-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-top:26px;border-top:1px solid var(--line)}
+.fact-label{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;margin-bottom:4px}
+.fact-val{font-size:15px;font-weight:600;color:var(--navy)}
+
+/* Hero visual card */
+.hero-card{background:var(--navy);color:#fff;border-radius:20px;padding:28px;box-shadow:0 24px 56px rgba(11,29,51,.18);position:relative;overflow:hidden}
+.hero-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
+.hero-card-title{font-family:var(--display);font-size:19px;font-weight:600;letter-spacing:-.01em}
+.hero-card-tag{font-size:12px;color:rgba(255,255,255,.76);background:rgba(255,255,255,.1);padding:5px 12px;border-radius:999px}
+.comfort-art{background:linear-gradient(155deg,#132D4E 0%,#0B1D33 100%);border-radius:14px;padding:20px;border:1px solid rgba(255,255,255,.08);margin-bottom:20px}
+.card-strip{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.strip-box{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:14px 16px}
+.strip-k{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:rgba(255,255,255,.64);margin-bottom:4px}
+.strip-v{font-size:15px;font-weight:600;color:#fff}
+
+/* Sections */
+section{padding:84px 0}
+.section-head{max-width:640px;margin-bottom:44px}
+.section-kicker{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--sky);margin-bottom:10px}
+h2{font-family:var(--display);font-size:clamp(28px,3.2vw,40px);line-height:1.14;letter-spacing:-.025em;color:var(--navy);margin:0 0 14px;font-weight:700}
+.section-sub{color:var(--muted);margin:0;font-size:16.5px}
+
+/* Services */
+.services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.svc{background:var(--surface);border-radius:16px;padding:28px;border:1px solid var(--line);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
+.svc-icon{width:44px;height:44px;border-radius:11px;display:flex;align-items:center;justify-content:center}
+.svc-icon.cool{background:var(--sky-soft);color:var(--sky)}
+.svc-icon.warm{background:var(--ember-soft);color:var(--ember)}
+.svc h3{font-family:var(--display);font-size:20px;font-weight:600;color:var(--navy);margin:4px 0 0;letter-spacing:-.01em}
+.svc p{margin:0;font-size:15px;color:var(--muted);line-height:1.6}
+.svc-list{margin:4px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--ink)}
+.svc-list li{padding-left:16px;position:relative}
+.svc-list li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--sky)}
+
+/* Specialty band */
+.specialty{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.spec-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.spec-items{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.spec-card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px}
+.spec-card h3{font-family:var(--display);font-size:17px;font-weight:600;color:var(--navy);margin:0 0 6px}
+.spec-card p{margin:0;font-size:14px;color:var(--muted);line-height:1.55}
+
+/* FAQ Accordion */
+.faq-list{display:flex;flex-direction:column;gap:14px;max-width:860px}
+details.faq{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:0;overflow:hidden;box-shadow:0 2px 8px rgba(11,29,51,.03)}
+details.faq summary{list-style:none;padding:20px 24px;font-family:var(--display);font-size:18px;font-weight:600;color:var(--navy);cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";font-size:22px;font-weight:400;color:var(--sky);line-height:1;transition:transform .2s}
+details.faq[open] summary::after{content:"–"}
+.faq-body{padding:0 24px 22px;color:var(--muted);font-size:15.5px;line-height:1.68;border-top:1px solid var(--line);padding-top:16px}
+
+/* Contact CTA band */
+.cta-band{padding:72px 0}
+.cta-box{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;border-radius:24px;padding:52px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;box-shadow:0 24px 56px rgba(11,29,51,.16)}.cta-box>*,.hero-grid>*{min-width:0}
+.cta-box h2{color:#fff;margin-bottom:12px}
+.cta-box p{color:rgba(255,255,255,.8);margin:0 0 28px;max-width:520px}
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px}
+.contact-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:16px}
+.c-row-label{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.62);margin-bottom:2px}
+.c-row-val{font-size:15.5px;font-weight:600;color:#fff;overflow-wrap:anywhere;word-break:break-word}
+
+/* Footer */
+footer{background:var(--navy);color:rgba(255,255,255,.72);padding:40px 0 56px;font-size:14px}
+.foot-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot-note{padding-top:18px;font-size:13px;color:rgba(255,255,255,.56)}
+
+/* Mobile sticky bar */
+.sticky-bar{display:none}
+
+@media (max-width:960px){
+  .hero-grid,.spec-grid,.cta-box{grid-template-columns:1fr;gap:36px}
+  .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nav-links,.nav-cta{display:none}
+  .menu-btn{display:inline-flex}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .hero{padding:40px 0 52px}
+  section{padding:56px 0}
+  .services-grid,.spec-items,.hero-facts,.card-strip{grid-template-columns:1fr}
+  .cta-box{padding:32px 24px}
+  body{padding-bottom:76px}
+  .sticky-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(11,29,51,.96);backdrop-filter:blur(12px);padding:10px 14px;gap:10px;border-top:1px solid rgba(255,255,255,.12);transform:translateY(100%);transition:transform .25s ease}
+  .sticky-bar.show{transform:translateY(0)}
+  .sticky-bar a{flex:1;min-height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:14.5px}
+  .sticky-call{background:var(--ember);color:#fff}
+  .sticky-email{background:rgba(255,255,255,.12);color:#fff}
+}
+</style>
+</head>
+<body>
+
+<div class="preview-bar">Custom Homepage Redesign Preview — Prepared for <strong>KB's HVAC</strong> (Portland &amp; Gallatin, TN)</div>
+
+<header>
+  <div class="wrap nav-row">
+    <a class="brand" href="#top" aria-label="KB's HVAC Home">
+      <svg width="42" height="42" viewBox="0 0 42 42" fill="none" aria-hidden="true">
+        <rect width="42" height="42" rx="11" fill="#0B1D33"/>
+        <path d="M21 9v24M11 15l20 12M31 15L11 27" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="21" cy="21" r="4.5" fill="#D94826" stroke="#0B1D33" stroke-width="2"/>
+      </svg>
+      <div>
+        <div class="brand-name">KB's HVAC</div>
+        <div class="brand-sub">Heating &amp; Cooling</div>
+      </div>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#efficiency">Upgrades &amp; IAQ</a>
+      <a href="#faq">HVAC FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="tel:6153005283">Call (615) 300-5283</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="#services">Services</a>
+    <a href="#efficiency">Upgrades &amp; IAQ</a>
+    <a href="#faq">HVAC FAQ</a>
+    <a href="#contact">Contact</a>
+    <a class="btn btn-primary" href="tel:6153005283">Call (615) 300-5283</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Portland &amp; Gallatin, TN · Home &amp; Business HVAC</div>
+        <h1>Reliable heating &amp; cooling where your comfort comes first.</h1>
+        <p class="hero-lead">Full-service heating, air conditioning, ductwork, and ventilation repair and replacement for homes and commercial buildings across Portland, Gallatin, and Sumner County.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:6153005283">Call (615) 300-5283</a>
+          <a class="btn btn-secondary" href="mailto:gallatinheatingandcooling@gmail.com">Request Service by Email</a>
+        </div>
+        <div class="hero-facts">
+          <div>
+            <div class="fact-label">Service Scope</div>
+            <div class="fact-val">Residential &amp; Commercial</div>
+          </div>
+          <div>
+            <div class="fact-label">Based In</div>
+            <div class="fact-val">Portland, TN 37148</div>
+          </div>
+          <div>
+            <div class="fact-label">Direct Line</div>
+            <div class="fact-val">(615) 300-5283</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card" aria-label="Year-round climate comfort overview">
+        <div class="hero-card-top">
+          <div class="hero-card-title">Complete Climate Control</div>
+          <span class="hero-card-tag">Repair · Install · Maintain</span>
+        </div>
+        <div class="comfort-art">
+          <svg viewBox="0 0 420 210" fill="none" role="img" aria-label="Illustration of heating and cooling climate control">
+            <rect x="14" y="18" width="184" height="174" rx="14" fill="#183A61"/>
+            <rect x="28" y="34" width="156" height="92" rx="10" fill="#0E2540"/>
+            <circle cx="106" cy="80" r="32" stroke="#38BDF8" stroke-width="3.5" stroke-dasharray="150 52"/>
+            <circle cx="106" cy="80" r="22" fill="#133356"/>
+            <text x="106" y="86" text-anchor="middle" fill="#FFFFFF" font-family="Outfit,sans-serif" font-size="20" font-weight="700">70°</text>
+            <rect x="34" y="142" width="66" height="32" rx="8" fill="#0E7CC2"/>
+            <text x="67" y="162" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans,sans-serif" font-size="12" font-weight="600">COOL</text>
+            <rect x="112" y="142" width="66" height="32" rx="8" fill="#D94826"/>
+            <text x="145" y="162" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans,sans-serif" font-size="12" font-weight="600">HEAT</text>
+
+            <rect x="218" y="18" width="188" height="80" rx="14" fill="#183A61"/>
+            <path d="M238 50h148M238 64h148M238 78h108" stroke="#7DD3FC" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+            <text x="238" y="38" fill="#E2E8F0" font-family="Plus Jakarta Sans,sans-serif" font-size="11" font-weight="600">AIRFLOW &amp; DUCTWORK</text>
+
+            <rect x="218" y="112" width="188" height="80" rx="14" fill="#183A61"/>
+            <text x="238" y="136" fill="#E2E8F0" font-family="Plus Jakarta Sans,sans-serif" font-size="11" font-weight="600">INDOOR AIR QUALITY</text>
+            <circle cx="250" cy="162" r="10" fill="#0E7CC2"/>
+            <circle cx="282" cy="162" r="10" fill="#38BDF8" opacity=".75"/>
+            <circle cx="314" cy="162" r="10" fill="#D94826" opacity=".85"/>
+            <text x="336" y="166" fill="#CBD5E1" font-family="Plus Jakarta Sans,sans-serif" font-size="12" font-weight="600">Clean Air</text>
+          </svg>
+        </div>
+        <div class="card-strip">
+          <div class="strip-box">
+            <div class="strip-k">Location</div>
+            <div class="strip-v">1466 AB Wade Rd, Portland</div>
+          </div>
+          <div class="strip-box">
+            <div class="strip-k">Serving</div>
+            <div class="strip-v">Gallatin &amp; Surrounding Areas</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-kicker">Core HVAC Services</div>
+        <h2>Affordable heating, cooling, and ventilation done right.</h2>
+        <p class="section-sub">From emergency diagnostics to full system replacements, we keep homes and businesses comfortable through every Middle Tennessee season.</p>
+      </div>
+      <div class="services-grid">
+        <article class="svc">
+          <div class="svc-icon warm">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3>HVAC Repair &amp; Diagnostics</h3>
+          <p>Fast troubleshooting for heating and cooling issues to get your comfort back online safely.</p>
+          <ul class="svc-list">
+            <li>Heating &amp; air conditioning fault repair</li>
+            <li>Fans, compressors &amp; thermostat replacement</li>
+            <li>Refrigerant line leak repair &amp; airflow fixes</li>
+          </ul>
+        </article>
+
+        <article class="svc">
+          <div class="svc-icon cool">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>
+          </div>
+          <h3>System Installation</h3>
+          <p>Properly sized heating, cooling, and ventilation systems tailored to your home or building.</p>
+          <ul class="svc-list">
+            <li>Furnaces, heat pumps &amp; boilers</li>
+            <li>Central AC &amp; ductless mini-split systems</li>
+            <li>Complete ventilation installations</li>
+          </ul>
+        </article>
+
+        <article class="svc">
+          <div class="svc-icon cool">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <h3>Preventive Maintenance</h3>
+          <p>Seasonal inspections that prevent breakdowns and keep your HVAC system running smoothly.</p>
+          <ul class="svc-list">
+            <li>Air filter cleaning &amp; replacement</li>
+            <li>Thermostat checks &amp; moving-part lubrication</li>
+            <li>Ductwork inspection &amp; heat tune-ups</li>
+          </ul>
+        </article>
+
+        <article class="svc">
+          <div class="svc-icon cool">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2"/><path d="M9.6 4.6A2 2 0 1 1 11 8H2"/><path d="M12.6 19.4A2 2 0 1 0 14 16H2"/></svg>
+          </div>
+          <h3>Ductwork Services</h3>
+          <p>Balanced airflow starts behind the walls. We design, seal, and restore residential and commercial ducts.</p>
+          <ul class="svc-list">
+            <li>Custom ductwork design &amp; installation</li>
+            <li>Duct sealing &amp; insulation for efficiency</li>
+            <li>Damaged duct repair &amp; replacement</li>
+          </ul>
+        </article>
+
+        <article class="svc">
+          <div class="svc-icon warm">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>
+          </div>
+          <h3>Indoor Air Quality (IAQ)</h3>
+          <p>Breathe easier indoors with clean filtration, balanced humidity, and healthier ventilation.</p>
+          <ul class="svc-list">
+            <li>Air purifiers &amp; whole-home cleaners</li>
+            <li>Humidity control solutions</li>
+            <li>Ventilation improvements</li>
+          </ul>
+        </article>
+
+        <article class="svc">
+          <div class="svc-icon cool">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3>Efficiency Upgrades</h3>
+          <p>Modernize older equipment to lower energy waste and gain reliable room-by-room control.</p>
+          <ul class="svc-list">
+            <li>Energy-efficient HVAC replacements</li>
+            <li>Smart thermostat &amp; control upgrades</li>
+            <li>Carrier equipment &amp; custom sizing</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="efficiency" class="specialty">
+    <div class="wrap spec-grid">
+      <div>
+        <div class="section-kicker">Specialized Capabilities</div>
+        <h2>Modern HVAC solutions for older homes and new builds alike.</h2>
+        <p class="section-sub">Beyond everyday repairs, KB's HVAC helps property owners design, retrofit, and modernize comfort systems for long-term efficiency.</p>
+      </div>
+      <div class="spec-items">
+        <div class="spec-card">
+          <h3>Consultation &amp; System Design</h3>
+          <p>Honest guidance on selecting the right HVAC system and designing custom layouts for homes or commercial spaces.</p>
+        </div>
+        <div class="spec-card">
+          <h3>Upgrades &amp; Retrofitting</h3>
+          <p>Upgrading outdated units and retrofitting older buildings with dependable modern heating and cooling.</p>
+        </div>
+        <div class="spec-card">
+          <h3>Smart Home Integration</h3>
+          <p>Connecting your HVAC controls with smart home technology for effortless remote temperature management.</p>
+        </div>
+        <div class="spec-card">
+          <h3>Geothermal Systems</h3>
+          <p>Installation and ongoing maintenance for high-efficiency geothermal heating and cooling systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-kicker">Quick Troubleshooting Guide</div>
+        <h2>Frequently asked HVAC questions.</h2>
+        <p class="section-sub">Common heating and cooling symptoms we help Portland and Gallatin homeowners diagnose every week.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>Why is cold air blowing out when my heat is on?</summary>
+          <div class="faq-body">Start by confirming your thermostat is set to <strong>Heat</strong> rather than Cool or Fan-On, and check whether a clogged air filter has caused the system to overheat and shut down temporarily. If those look fine, the issue is often a stuck heat-pump reversing valve, ductwork leak, thermostat sensor, or control board fault that calls for a professional inspection.</div>
+        </details>
+        <details class="faq">
+          <summary>Why isn't my thermostat working?</summary>
+          <div class="faq-body">Dead batteries, a tripped circuit breaker, or incorrect mode settings are the quickest items to check first. Beyond that, loose wiring, dust inside the thermostat, a failing temperature sensor, or system compatibility issues can prevent it from signaling your furnace or AC properly.</div>
+        </details>
+        <details class="faq">
+          <summary>Why is air not blowing when the heating system is running?</summary>
+          <div class="faq-body">Check your thermostat mode, breaker panel, and air filter for heavy buildup. For gas furnaces, ignition or thermocouple faults can stop heat delivery, while a failing blower motor, blocked ductwork, or faulty control board will prevent air from circulating through your vents.</div>
+        </details>
+        <details class="faq">
+          <summary>Why is water leaking from my attic AC unit?</summary>
+          <div class="faq-body">The most frequent causes are a clogged condensate drain line, a damaged or unlevel drain pan, or frozen evaporator coils caused by a dirty air filter or low refrigerant. Prompt service helps stop attic moisture before it leads to ceiling or structural damage.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="cta-band">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <div class="section-kicker" style="color:#7DD3FC">Get In Touch</div>
+          <h2>Need heating or cooling service in Portland or Gallatin?</h2>
+          <p>Call KB's HVAC directly or send us an email with what your system is doing. We're ready to help keep your home or business comfortable.</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="tel:6153005283">Call (615) 300-5283</a>
+            <a class="btn btn-ghost" href="mailto:gallatinheatingandcooling@gmail.com">Email KB's HVAC</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div>
+            <div class="c-row-label">Phone</div>
+            <div class="c-row-val"><a href="tel:6153005283">(615) 300-5283</a></div>
+          </div>
+          <div>
+            <div class="c-row-label">Email</div>
+            <div class="c-row-val"><a href="mailto:gallatinheatingandcooling@gmail.com">gallatinheatingandcooling@gmail.com</a></div>
+          </div>
+          <div>
+            <div class="c-row-label">Address</div>
+            <div class="c-row-val">1466 AB Wade Rd, Portland, TN 37148</div>
+          </div>
+          <div>
+            <div class="c-row-label">Service Area</div>
+            <div class="c-row-val">Portland, Gallatin &amp; Surrounding Middle TN</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <strong style="color:#fff;font-family:var(--display);font-size:17px">KB's HVAC</strong>
+      <div>1466 AB Wade Rd, Portland, TN 37148 · (615) 300-5283 · gallatinheatingandcooling@gmail.com</div>
+    </div>
+    <div class="foot-note">Custom Homepage Redesign Preview — Prepared for KB's HVAC. All business details sourced from gallatinheatingandcooling.com.</div>
+  </div>
+</footer>
+
+<div class="sticky-bar" id="stickyBar" aria-label="Quick contact actions">
+  <a class="sticky-call" href="tel:6153005283">Call (615) 300-5283</a>
+  <a class="sticky-email" href="mailto:gallatinheatingandcooling@gmail.com">Email Us</a>
+</div>
+
+<script>
+const menuBtn = document.getElementById('menuBtn');
+const mobileNav = document.getElementById('mobileNav');
+if (menuBtn && mobileNav) {
+  menuBtn.addEventListener('click', () => {
+    const open = mobileNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+  });
+  mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    mobileNav.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }));
+}
+const stickyBar = document.getElementById('stickyBar');
+window.addEventListener('scroll', () => {
+  if (!stickyBar) return;
+  stickyBar.classList.toggle('show', window.scrollY > 320);
+}, { passive: true });
+</script>
+</body>
+</html>

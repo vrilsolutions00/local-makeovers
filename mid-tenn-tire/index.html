@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 42'%3E%3Crect width='42' height='42' rx='10' fill='%2315181F'/%3E%3Ccircle cx='21' cy='21' r='6' fill='%23C4252B'/%3E%3C/svg%3E">
+<title>Mid Tenn Tire &amp; Auto Service — Hendersonville, TN (Homepage Redesign Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --asphalt:#15181F; --asphalt-2:#202530; --red:#C4252B; --red-hover:#A81E23; --red-soft:#FCEEEF;
+  --bg:#F5F6F8; --surface:#FFFFFF; --ink:#171B24; --muted:#586171; --line:rgba(21,24,31,.09);
+  --display:'Sora',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif;
+  --shadow:0 2px 10px rgba(21,24,31,.04), 0 16px 38px rgba(21,24,31,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--bg);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+svg{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+/* Preview banner */
+.preview-bar{background:var(--asphalt);color:rgba(255,255,255,.84);font-size:13px;padding:9px 16px;text-align:center}
+.preview-bar strong{color:#fff;font-weight:600}
+
+/* Header */
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-name{font-family:var(--display);font-size:19px;font-weight:700;letter-spacing:-.02em;color:var(--asphalt);line-height:1.1}
+.brand-sub{font-size:11px;color:var(--red);font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
+.nav-links{display:flex;align-items:center;gap:28px;font-size:14.5px;font-weight:500;color:var(--muted)}
+.nav-links a:hover{color:var(--asphalt)}
+.nav-cta{display:flex;align-items:center;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 22px;border-radius:10px;font-weight:600;font-size:14.5px;transition:transform .16s ease,background .16s ease;cursor:pointer;border:none;white-space:nowrap}
+.btn:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.btn-primary{background:var(--red);color:#fff;box-shadow:0 6px 20px rgba(196,37,43,.24)}
+.btn-primary:hover{background:var(--red-hover);transform:translateY(-1px)}
+.btn-secondary{background:var(--surface);color:var(--asphalt);border:1px solid var(--line)}
+.btn-secondary:hover{background:#ECEFF3}
+.btn-dark{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.18)}
+.btn-dark:hover{background:rgba(255,255,255,.18)}
+.menu-btn{display:none;flex-shrink:0;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;align-items:center;justify-content:center;color:var(--asphalt);cursor:pointer}
+.mobile-nav{display:none;padding:12px 24px 20px;border-top:1px solid var(--line);background:var(--surface)}
+.mobile-nav.open{display:flex;flex-direction:column;gap:12px}
+.mobile-nav a{padding:8px 0;font-weight:500;color:var(--asphalt)}
+
+/* Hero */
+.hero{padding:64px 0 76px;background:radial-gradient(760px 440px at 88% 12%,rgba(196,37,43,.07),transparent 62%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:52px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--red);margin-bottom:18px}
+h1{font-family:var(--display);font-size:clamp(34px,4.2vw,50px);line-height:1.1;letter-spacing:-.03em;color:var(--asphalt);margin:0 0 20px;font-weight:700}
+.hero-lead{font-size:17.5px;color:var(--muted);max-width:540px;margin:0 0 30px;line-height:1.68}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.hero-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding-top:24px;border-top:1px solid var(--line)}
+.m-num{font-family:var(--display);font-size:20px;font-weight:700;color:var(--asphalt);line-height:1.2}
+.m-lbl{font-size:13px;color:var(--muted);margin-top:3px}
+
+/* Hero garage panel */
+.garage-card{background:var(--asphalt);color:#fff;border-radius:20px;padding:28px;box-shadow:0 24px 56px rgba(21,24,31,.2)}
+.g-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.g-title{font-family:var(--display);font-size:17px;font-weight:600}
+.g-badge{font-size:12px;color:#FCA5A5;background:rgba(196,37,43,.22);padding:5px 12px;border-radius:999px;font-weight:600}
+.g-art{background:linear-gradient(150deg,#212734 0%,#15181F 100%);border-radius:14px;padding:18px;border:1px solid rgba(255,255,255,.08);margin-bottom:18px}
+.g-info{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.g-box{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:13px 15px}
+.g-k{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:rgba(255,255,255,.6);margin-bottom:3px}
+.g-v{font-size:14px;font-weight:600;color:#fff}
+
+/* Sections */
+section{padding:80px 0}
+.section-head{max-width:650px;margin-bottom:42px}
+.kicker{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--red);margin-bottom:10px}
+h2{font-family:var(--display);font-size:clamp(28px,3.1vw,38px);line-height:1.15;letter-spacing:-.025em;color:var(--asphalt);margin:0 0 12px;font-weight:700}
+.section-sub{color:var(--muted);margin:0;font-size:16px}
+
+/* Core Services */
+.services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:var(--shadow)}
+.svc-ico{width:42px;height:42px;border-radius:10px;background:var(--red-soft);color:var(--red);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.svc h3{font-family:var(--display);font-size:18.5px;font-weight:700;color:var(--asphalt);margin:0 0 8px}
+.svc p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.6}
+
+/* Tires & Brands band */
+.brands-band{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.brands-layout{display:grid;grid-template-columns:.95fr 1.05fr;gap:48px;align-items:center}
+.brand-chips{display:flex;flex-wrap:wrap;gap:10px}
+.b-chip{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 16px;font-size:14px;font-weight:600;color:var(--asphalt)}
+.tire-cats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+.t-cat{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
+.t-cat strong{display:block;font-size:14.5px;color:var(--asphalt);margin-bottom:3px}
+.t-cat span{font-size:13.5px;color:var(--muted)}
+
+/* Full repair list */
+.repair-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.r-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:14.5px;font-weight:600;color:var(--asphalt);display:flex;align-items:center;gap:10px}
+.r-dot{width:7px;height:7px;border-radius:50%;background:var(--red);flex-shrink:0}
+
+/* Visit CTA */
+.visit-box{background:linear-gradient(135deg,var(--asphalt) 0%,var(--asphalt-2) 100%);color:#fff;border-radius:22px;padding:50px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;box-shadow:0 24px 56px rgba(21,24,31,.18)}
+.visit-box h2{color:#fff;margin-bottom:12px}
+.visit-box p{color:rgba(255,255,255,.78);margin:0 0 26px}
+.shop-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.s-k{font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.6);margin-bottom:2px}
+.s-v{font-size:15.5px;font-weight:600;color:#fff;overflow-wrap:anywhere}
+
+/* Footer */
+footer{background:#101319;color:rgba(255,255,255,.72);padding:38px 0 54px;font-size:14px}
+.foot-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot-note{padding-top:16px;font-size:13px;color:rgba(255,255,255,.54)}
+
+.sticky-bar{display:none}
+
+@media (max-width:960px){
+  .hero-grid,.brands-layout,.visit-box{grid-template-columns:1fr;gap:36px}
+  .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .repair-cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nav-links,.nav-cta{display:none}
+  .menu-btn{display:inline-flex}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .hero{padding:40px 0 52px}
+  section{padding:56px 0}
+  .services-grid,.repair-cols,.hero-metrics,.g-info,.tire-cats{grid-template-columns:1fr}
+  .visit-box{padding:32px 24px}
+  body{padding-bottom:76px}
+  .sticky-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(21,24,31,.96);backdrop-filter:blur(12px);padding:10px 14px;gap:10px;border-top:1px solid rgba(255,255,255,.12);transform:translateY(100%);transition:transform .25s ease}
+  .sticky-bar.show{transform:translateY(0)}
+  .sticky-bar a{flex:1;min-height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:14.5px}
+  .sticky-call{background:var(--red);color:#fff}
+  .sticky-email{background:rgba(255,255,255,.12);color:#fff}
+}
+</style>
+</head>
+<body>
+
+<div class="preview-bar">Custom Homepage Redesign Preview — Prepared for <strong>Mid Tenn Tire &amp; Auto Service</strong></div>
+
+<header>
+  <div class="wrap nav-row">
+    <a class="brand" href="#top" aria-label="Mid Tenn Tire &amp; Auto Service Home">
+      <svg width="42" height="42" viewBox="0 0 42 42" fill="none" aria-hidden="true">
+        <rect width="42" height="42" rx="10" fill="#15181F"/>
+        <circle cx="21" cy="21" r="12" stroke="#E5E7EB" stroke-width="3.2"/>
+        <circle cx="21" cy="21" r="4.5" fill="#C4252B"/>
+        <path d="M21 9v6M21 27v6M9 21h6M27 21h6" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <div class="brand-name">Mid Tenn Tire &amp; Auto</div>
+        <div class="brand-sub">Hendersonville, TN · 30+ Years</div>
+      </div>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#services">Auto Repair</a>
+      <a href="#tires">Tires &amp; Brands</a>
+      <a href="#capabilities">All Services</a>
+      <a href="#visit">Hours &amp; Location</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="tel:6159915420">Call (615) 991-5420</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="#services">Auto Repair</a>
+    <a href="#tires">Tires &amp; Brands</a>
+    <a href="#capabilities">All Services</a>
+    <a href="#visit">Hours &amp; Location</a>
+    <a class="btn btn-primary" href="tel:6159915420">Call (615) 991-5420</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Hendersonville · Goodlettsville · Gallatin</div>
+        <h1>Over 30 years of dependable tires &amp; auto repair on Main Street.</h1>
+        <p class="hero-lead">From passenger cars and SUVs to medium trucks, hybrids, and diesel engines—our mechanics deliver honest estimates, Hunter alignments, lift kits, and competitively priced tires.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:6159915420">Call for an Estimate: (615) 991-5420</a>
+          <a class="btn btn-secondary" href="mailto:joe@midtenntire.com">Email Joe &amp; Team</a>
+        </div>
+        <div class="hero-metrics">
+          <div>
+            <div class="m-num">30+ Years</div>
+            <div class="m-lbl">Sumner County experience</div>
+          </div>
+          <div>
+            <div class="m-num">Mon–Fri</div>
+            <div class="m-lbl">7:30 AM – 5:00 PM</div>
+          </div>
+          <div>
+            <div class="m-num">All Makes</div>
+            <div class="m-lbl">Cars, Trucks, Hybrids &amp; Diesel</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="garage-card">
+        <div class="g-top">
+          <div class="g-title">One-Stop Tire &amp; Service Shop</div>
+          <span class="g-badge">731 W Main St</span>
+        </div>
+        <div class="g-art">
+          <svg viewBox="0 0 420 205" fill="none" role="img" aria-label="Precision tire and alignment schematic illustration">
+            <rect x="14" y="16" width="176" height="173" rx="14" fill="#1B202B"/>
+            <circle cx="102" cy="102" r="54" stroke="#E5E7EB" stroke-width="11"/>
+            <circle cx="102" cy="102" r="41" stroke="#374151" stroke-width="2" stroke-dasharray="6 6"/>
+            <circle cx="102" cy="102" r="24" fill="#2A3140" stroke="#9CA3AF" stroke-width="2"/>
+            <circle cx="102" cy="102" r="8" fill="#C4252B"/>
+            <path d="M102 62v16M102 126v16M62 102h16M126 102h16" stroke="#9CA3AF" stroke-width="2.5" stroke-linecap="round"/>
+
+            <rect x="206" y="16" width="200" height="80" rx="14" fill="#1B202B"/>
+            <text x="224" y="42" fill="#9CA3AF" font-family="Inter,sans-serif" font-size="11" font-weight="600">HUNTER ALIGNMENTS</text>
+            <path d="M224 68h164" stroke="#374151" stroke-width="3" stroke-linecap="round"/>
+            <path d="M242 68h88" stroke="#C4252B" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="330" cy="68" r="5" fill="#FFFFFF"/>
+
+            <rect x="206" y="109" width="200" height="80" rx="14" fill="#1B202B"/>
+            <text x="224" y="135" fill="#9CA3AF" font-family="Inter,sans-serif" font-size="11" font-weight="600">SPECIALTY FITMENTS</text>
+            <text x="224" y="159" fill="#FFFFFF" font-family="Sora,sans-serif" font-size="14" font-weight="600">Lift Kits · Wheels</text>
+            <text x="224" y="176" fill="#CBD5E1" font-family="Inter,sans-serif" font-size="10.8">Passenger · Farm · Commercial</text>
+          </svg>
+        </div>
+        <div class="g-info">
+          <div class="g-box">
+            <div class="g-k">Direct Phone</div>
+            <div class="g-v">(615) 991-5420</div>
+          </div>
+          <div class="g-box">
+            <div class="g-k">Payments</div>
+            <div class="g-v">Cash · Visa · Mastercard</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Core Garage Services</div>
+        <h2>Complete automotive care under one Hendersonville roof.</h2>
+        <p class="section-sub">Qualified mechanics, modern diagnostic equipment, and straightforward estimates before any work begins.</p>
+      </div>
+      <div class="services-grid">
+        <article class="svc">
+          <div class="svc-ico">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <h3>Tires &amp; Custom Wheels</h3>
+          <p>Competitively priced passenger, light-truck, commercial, farm, and industrial tires plus custom wheel packages.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-ico">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
+          </div>
+          <h3>Hunter Alignments &amp; Lift Kits</h3>
+          <p>Precision Hunter wheel alignments, suspension work, and professional lift kit installations built to track true.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-ico">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Brake Repair &amp; Inspection</h3>
+          <p>Brake inspections, rotor replacement, front disc brake repair, and parking brake adjustments for confident stopping.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-ico">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3>Hybrid &amp; Diesel Repair</h3>
+          <p>Specialized hybrid vehicle service alongside diesel diagnostics, glow plug replacement, and drivability troubleshooting.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-ico">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3>Transmission &amp; Drivetrain</h3>
+          <p>Transmission work, CV axle &amp; joint replacement, 4WD transfer case service, and differential fluid &amp; repair.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-ico">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Oil Changes &amp; Maintenance</h3>
+          <p>Lube, oil &amp; filter changes, belts &amp; hoses, A/C &amp; heating service, and OBD-II engine diagnostics to keep you rolling.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tires" class="brands-band">
+    <div class="wrap brands-layout">
+      <div>
+        <div class="kicker">Trusted Tire Brands</div>
+        <h2>Top tire manufacturers stocked and sourced for every road.</h2>
+        <p class="section-sub">Whether you need quiet highway touring tires, rugged light-truck tread, or heavy-duty farm and commercial rubber, we'll fit the right set for your vehicle and budget.</p>
+        <div class="tire-cats">
+          <div class="t-cat"><strong>Passenger &amp; Light Truck</strong><span>Cars, minivans, SUVs &amp; pickups</span></div>
+          <div class="t-cat"><strong>Specialty &amp; Heavy Duty</strong><span>Commercial, farm &amp; industrial</span></div>
+        </div>
+      </div>
+      <div class="brand-chips" aria-label="Tire brands carried">
+        <span class="b-chip">Goodyear</span>
+        <span class="b-chip">Toyo</span>
+        <span class="b-chip">MICHELIN</span>
+        <span class="b-chip">Continental</span>
+        <span class="b-chip">BFGoodrich</span>
+        <span class="b-chip">Bridgestone</span>
+        <span class="b-chip">Yokohama</span>
+        <span class="b-chip">Cooper</span>
+        <span class="b-chip">Firestone</span>
+        <span class="b-chip">Falken</span>
+        <span class="b-chip">General</span>
+        <span class="b-chip">Hankook</span>
+        <span class="b-chip">Dunlop</span>
+        <span class="b-chip">Kumho</span>
+        <span class="b-chip">Mastercraft</span>
+        <span class="b-chip">Kelly</span>
+        <span class="b-chip">Uniroyal</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="capabilities">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Full Repair Menu</div>
+        <h2>Every system inspected and repaired in-house.</h2>
+      </div>
+      <div class="repair-cols">
+        <div class="r-item"><span class="r-dot"></span>Axle &amp; CV Joint Repair</div>
+        <div class="r-item"><span class="r-dot"></span>Belts &amp; Hoses</div>
+        <div class="r-item"><span class="r-dot"></span>Brake Repair</div>
+        <div class="r-item"><span class="r-dot"></span>A/C &amp; Heating Systems</div>
+        <div class="r-item"><span class="r-dot"></span>Cooling &amp; Radiator</div>
+        <div class="r-item"><span class="r-dot"></span>Diesel Engine Repair</div>
+        <div class="r-item"><span class="r-dot"></span>Differential &amp; 4WD</div>
+        <div class="r-item"><span class="r-dot"></span>Electrical &amp; Lighting</div>
+        <div class="r-item"><span class="r-dot"></span>Engine Diagnostics</div>
+        <div class="r-item"><span class="r-dot"></span>Exhaust &amp; Catalytic</div>
+        <div class="r-item"><span class="r-dot"></span>Glass Repair &amp; Replace</div>
+        <div class="r-item"><span class="r-dot"></span>High-Performance Repair</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" style="padding-top:16px">
+    <div class="wrap">
+      <div class="visit-box">
+        <div>
+          <div class="kicker" style="color:#FCA5A5">Visit Our Hendersonville Shop</div>
+          <h2>Need tires or a reliable repair estimate?</h2>
+          <p>Stop by our West Main Street shop or give us a call during weekday business hours. Proudly serving Hendersonville, Goodlettsville, Gallatin, and surrounding Middle Tennessee communities.</p>
+          <div class="hero-actions" style="margin-bottom:0">
+            <a class="btn btn-primary" href="tel:6159915420">Call (615) 991-5420</a>
+            <a class="btn btn-dark" href="mailto:joe@midtenntire.com">Email joe@midtenntire.com</a>
+          </div>
+        </div>
+        <div class="shop-card">
+          <div>
+            <div class="s-k">Address</div>
+            <div class="s-v">731 West Main Street, Hendersonville, TN 37075</div>
+          </div>
+          <div>
+            <div class="s-k">Hours</div>
+            <div class="s-v">Monday – Friday · 7:30 AM – 5:00 PM (Sat–Sun Closed)</div>
+          </div>
+          <div>
+            <div class="s-k">Phone &amp; Email</div>
+            <div class="s-v">(615) 991-5420 · joe@midtenntire.com</div>
+          </div>
+          <div>
+            <div class="s-k">Payments Accepted</div>
+            <div class="s-v">Cash, Visa &amp; Mastercard</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <strong style="color:#fff;font-family:var(--display);font-size:17px">Mid Tenn Tire &amp; Auto Service</strong>
+      <div>731 West Main Street, Hendersonville, TN 37075 · (615) 991-5420 · joe@midtenntire.com</div>
+    </div>
+    <div class="foot-note">Custom Homepage Redesign Preview — Prepared for Mid Tenn Tire &amp; Auto Service. All business details sourced from midtenntire.com.</div>
+  </div>
+</footer>
+
+<div class="sticky-bar" id="stickyBar" aria-label="Quick contact actions">
+  <a class="sticky-call" href="tel:6159915420">Call (615) 991-5420</a>
+  <a class="sticky-email" href="mailto:joe@midtenntire.com">Email Us</a>
+</div>
+
+<script>
+const menuBtn = document.getElementById('menuBtn');
+const mobileNav = document.getElementById('mobileNav');
+if (menuBtn && mobileNav) {
+  menuBtn.addEventListener('click', () => {
+    const open = mobileNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+  });
+  mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    mobileNav.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }));
+}
+const stickyBar = document.getElementById('stickyBar');
+window.addEventListener('scroll', () => {
+  if (!stickyBar) return;
+  stickyBar.classList.toggle('show', window.scrollY > 320);
+}, { passive: true });
+</script>
+</body>
+</html>

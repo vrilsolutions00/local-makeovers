@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 42'%3E%3Crect width='42' height='42' rx='12' fill='%231B2A4A'/%3E%3Ccircle cx='21' cy='21' r='7' fill='%231B7A8C'/%3E%3C/svg%3E">
+<title>Goodlettsville Animal Hospital — Small Animal Vet Since 1972 (Homepage Redesign Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --indigo:#1B2A4A; --indigo-2:#273C66; --teal:#1B7A8C; --teal-hover:#156271; --teal-soft:#E9F4F6;
+  --cream:#FBF9F5; --surface:#FFFFFF; --sage:#EEF5F4; --ink:#1D2736; --muted:#566376;
+  --line:rgba(27,42,74,.09);
+  --display:'Newsreader',Georgia,serif; --body:'DM Sans',system-ui,sans-serif;
+  --shadow:0 2px 10px rgba(27,42,74,.04), 0 16px 38px rgba(27,42,74,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--cream);font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+svg{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+/* Preview banner */
+.preview-bar{background:var(--indigo);color:rgba(255,255,255,.86);font-size:13px;padding:9px 16px;text-align:center}
+.preview-bar strong{color:#fff;font-weight:600}
+
+/* Header */
+header{position:sticky;top:0;z-index:40;background:rgba(251,249,245,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;height:78px;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand-name{font-family:var(--display);font-size:21px;font-weight:600;color:var(--indigo);line-height:1.12;letter-spacing:-.01em}
+.brand-sub{font-size:11.5px;color:var(--teal);font-weight:600;letter-spacing:.07em;text-transform:uppercase;margin-top:2px}
+.nav-links{display:flex;align-items:center;gap:28px;font-size:15px;font-weight:500;color:var(--muted)}
+.nav-links a:hover{color:var(--indigo)}
+.nav-cta{display:flex;align-items:center;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .16s ease,background .16s ease;cursor:pointer;border:none;white-space:nowrap}
+.btn:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.btn-primary{background:var(--teal);color:#fff;box-shadow:0 6px 20px rgba(27,122,140,.22)}
+.btn-primary:hover{background:var(--teal-hover);transform:translateY(-1px)}
+.btn-outline{background:var(--surface);color:var(--indigo);border:1px solid var(--line)}
+.btn-outline:hover{background:var(--teal-soft);border-color:rgba(27,122,140,.28)}
+.btn-light{background:#fff;color:var(--indigo)}
+.btn-light:hover{background:#F1F5F9}
+.menu-btn{display:none;flex-shrink:0;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;align-items:center;justify-content:center;color:var(--indigo);cursor:pointer}
+.mobile-nav{display:none;padding:12px 24px 20px;border-top:1px solid var(--line);background:var(--surface)}
+.mobile-nav.open{display:flex;flex-direction:column;gap:12px}
+.mobile-nav a{padding:8px 0;font-weight:500;color:var(--indigo)}
+
+/* Hero */
+.hero{padding:64px 0 76px;background:radial-gradient(840px 480px at 90% 10%,rgba(27,122,140,.09),transparent 62%),var(--cream)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--teal-soft);color:var(--teal);font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px;margin-bottom:20px}
+h1{font-family:var(--display);font-size:clamp(38px,4.5vw,56px);line-height:1.08;letter-spacing:-.02em;color:var(--indigo);margin:0 0 20px;font-weight:600}
+h1 em{font-style:italic;color:var(--teal);font-weight:500}
+.hero-lead{font-size:18px;color:var(--muted);max-width:540px;margin:0 0 32px;line-height:1.68}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.trust-line{display:flex;flex-wrap:wrap;gap:24px;padding-top:22px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+.trust-line strong{color:var(--indigo);font-weight:600}
+
+/* Hero visual */
+.hero-panel{background:var(--surface);border-radius:24px;padding:28px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.hero-art{background:linear-gradient(150deg,#EEF6F7 0%,#F9F6F0 100%);border-radius:16px;padding:22px;margin-bottom:20px}
+.hours-mini{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.h-chip{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.h-chip-k{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--teal);font-weight:700;margin-bottom:3px}
+.h-chip-v{font-size:14px;font-weight:600;color:var(--indigo)}
+
+/* Sections */
+section{padding:84px 0}
+.section-head{max-width:650px;margin-bottom:44px}
+.kicker{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--teal);margin-bottom:10px}
+h2{font-family:var(--display);font-size:clamp(30px,3.3vw,42px);line-height:1.14;letter-spacing:-.015em;color:var(--indigo);margin:0 0 14px;font-weight:600}
+.section-sub{color:var(--muted);margin:0;font-size:16.5px}
+
+/* Services */
+.services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.svc-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:var(--shadow)}
+.svc-ico{width:44px;height:44px;border-radius:12px;background:var(--teal-soft);color:var(--teal);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.svc-card h3{font-family:var(--display);font-size:22px;font-weight:600;color:var(--indigo);margin:0 0 8px}
+.svc-card p{margin:0;font-size:15px;color:var(--muted);line-height:1.62}
+
+/* Team */
+.team-band{background:var(--sage);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.doc-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.doc-top{display:flex;align-items:center;gap:14px}
+.doc-av{width:48px;height:48px;border-radius:50%;background:var(--indigo);color:#fff;font-family:var(--display);font-size:18px;font-weight:600;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.doc-name{font-family:var(--display);font-size:20px;font-weight:600;color:var(--indigo);line-height:1.2}
+.doc-role{font-size:13px;color:var(--teal);font-weight:600}
+.doc-bio{margin:0;font-size:14.5px;color:var(--muted);line-height:1.6}
+.doc-card.care-anchor{background:var(--indigo);color:#fff;border-color:transparent;justify-content:space-between}
+.doc-card.care-anchor .doc-name{color:#fff}
+.doc-card.care-anchor .doc-bio{color:rgba(255,255,255,.82)}
+
+/* Reviews */
+.rev-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.rev-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.rev-quote{margin:0;font-size:15.5px;color:var(--ink);line-height:1.68}
+.rev-author{font-size:14px;font-weight:700;color:var(--indigo)}
+.rev-tag{font-size:12.5px;color:var(--muted)}
+
+/* Visit & Hours */
+.visit-box{background:var(--indigo);color:#fff;border-radius:24px;padding:52px;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;box-shadow:0 24px 54px rgba(27,42,74,.16)}
+.visit-box h2{color:#fff;margin-bottom:12px}
+.visit-box p{color:rgba(255,255,255,.8);margin:0 0 26px}
+.hours-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:26px}
+.hours-card h3{font-family:var(--display);font-size:21px;margin:0 0 14px;color:#fff;font-weight:500}
+.h-row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:14.5px}
+.h-row:last-child{border-bottom:none}
+.h-day{color:rgba(255,255,255,.78)}
+.h-time{font-weight:600;color:#fff;text-align:right}
+
+/* Footer */
+footer{background:#121D34;color:rgba(255,255,255,.74);padding:40px 0 56px;font-size:14px}
+.foot-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot-note{padding-top:16px;font-size:13px;color:rgba(255,255,255,.55)}
+
+.sticky-bar{display:none}
+
+@media (max-width:960px){
+  .hero-grid,.visit-box{grid-template-columns:1fr;gap:36px}
+  .services-grid,.team-grid,.rev-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nav-links,.nav-cta{display:none}
+  .menu-btn{display:inline-flex}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .nav-row{gap:12px}
+  .brand-name{font-size:17px}
+  .brand-sub{font-size:10.5px}
+  .visit-box .btn-light{font-size:13.5px;padding:0 16px}
+  .hero{padding:40px 0 52px}
+  section{padding:56px 0}
+  .services-grid,.team-grid,.rev-grid,.hours-mini{grid-template-columns:1fr}
+  .visit-box{padding:32px 24px}
+  body{padding-bottom:76px}
+  .sticky-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(27,42,74,.96);backdrop-filter:blur(12px);padding:10px 14px;gap:10px;border-top:1px solid rgba(255,255,255,.12);transform:translateY(100%);transition:transform .25s ease}
+  .sticky-bar.show{transform:translateY(0)}
+  .sticky-bar a{flex:1;min-height:44px;border-radius:999px;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:14.5px}
+  .sticky-call{background:var(--teal);color:#fff}
+  .sticky-email{background:rgba(255,255,255,.12);color:#fff}
+}
+</style>
+</head>
+<body>
+
+<div class="preview-bar">Custom Homepage Redesign Preview — Prepared for <strong>Goodlettsville Animal Hospital</strong></div>
+
+<header>
+  <div class="wrap nav-row">
+    <a class="brand" href="#top" aria-label="Goodlettsville Animal Hospital Home">
+      <svg width="42" height="42" viewBox="0 0 42 42" fill="none" aria-hidden="true">
+        <rect width="42" height="42" rx="12" fill="#1B2A4A"/>
+        <path d="M21 31.5s-9.5-5.7-9.5-12.6a5.4 5.4 0 0 1 9.5-3.5 5.4 5.4 0 0 1 9.5 3.5c0 6.9-9.5 12.6-9.5 12.6Z" fill="#1B7A8C"/>
+        <circle cx="17.5" cy="18.8" r="1.5" fill="#FBF9F5"/>
+        <circle cx="21" cy="17.4" r="1.5" fill="#FBF9F5"/>
+        <circle cx="24.5" cy="18.8" r="1.5" fill="#FBF9F5"/>
+        <path d="M18.4 23.2c0-1.4 1.2-2.4 2.6-2.4s2.6 1 2.6 2.4c0 1.2-1.1 1.9-2.6 1.9s-2.6-.7-2.6-1.9Z" fill="#FBF9F5"/>
+      </svg>
+      <div>
+        <div class="brand-name">Goodlettsville Animal Hospital</div>
+        <div class="brand-sub">Serving Pets Since 1972</div>
+      </div>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#team">Veterinarians</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Hours &amp; Visit</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="tel:6158591277">Call (615) 859-1277</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="#services">Services</a>
+    <a href="#team">Veterinarians</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#visit">Hours &amp; Visit</a>
+    <a class="btn btn-primary" href="tel:6158591277">Call (615) 859-1277</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="pill">Now Accepting New Patients · Main Street, Goodlettsville</div>
+        <h1>Compassionate veterinary care for <em>every stage</em> of your pet's life.</h1>
+        <p class="hero-lead">Since 1972, Goodlettsville Animal Hospital has been a full-service small animal hospital caring for dogs and cats across Goodlettsville, Hendersonville, Madison, and Nashville.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:6158591277">Book by Phone: (615) 859-1277</a>
+          <a class="btn btn-outline" href="mailto:goodlettsvilleanimal@gmail.com">Email Our Team</a>
+        </div>
+        <div class="trust-line">
+          <span><strong>5 Veterinarians</strong> on staff</span>
+          <span><strong>Early 6:30 AM</strong> weekday drop-off</span>
+          <span><strong>CareCredit</strong> accepted</span>
+        </div>
+      </div>
+
+      <div class="hero-panel">
+        <div class="hero-art">
+          <svg viewBox="0 0 420 220" fill="none" role="img" aria-label="Warm veterinary clinic illustration with dog and cat silhouettes">
+            <rect x="16" y="16" width="388" height="188" rx="16" fill="#FFFFFF"/>
+            <circle cx="132" cy="112" r="64" fill="#E9F4F6"/>
+            <circle cx="292" cy="108" r="56" fill="#F6EFE4"/>
+            <!-- Stylized dog silhouette -->
+            <path d="M108 152v-36c0-14 10-24 24-24h8c12 0 22 9 23 21l3 39h-58Z" fill="#1B2A4A"/>
+            <circle cx="132" cy="84" r="20" fill="#1B2A4A"/>
+            <path d="M114 76c-7 2-11 10-9 18 5 1 11-3 13-9l-4-9Z" fill="#273C66"/>
+            <path d="M150 76c7 2 11 10 9 18-5 1-11-3-13-9l4-9Z" fill="#273C66"/>
+            <circle cx="125" cy="82" r="2.2" fill="#FBF9F5"/>
+            <circle cx="139" cy="82" r="2.2" fill="#FBF9F5"/>
+            <ellipse cx="132" cy="90" rx="4" ry="2.8" fill="#1B7A8C"/>
+            <!-- Stylized cat silhouette -->
+            <path d="M266 152v-28c0-13 10-23 24-23h4c14 0 24 10 24 23v28h-52Z" fill="#1B7A8C"/>
+            <circle cx="292" cy="88" r="17" fill="#1B7A8C"/>
+            <path d="M277 77l3-13 10 9-13 4ZM307 77l-3-13-10 9 13 4Z" fill="#156271"/>
+            <circle cx="286" cy="87" r="2" fill="#FBF9F5"/>
+            <circle cx="298" cy="87" r="2" fill="#FBF9F5"/>
+            <!-- Heart emblem between them -->
+            <path d="M212 118s-14-8.5-14-18.5a8 8 0 0 1 14-5.2 8 8 0 0 1 14 5.2c0 10-14 18.5-14 18.5Z" fill="#D97B59"/>
+            <rect x="150" y="170" width="120" height="22" rx="11" fill="#1B2A4A"/>
+            <text x="210" y="185" text-anchor="middle" fill="#FFFFFF" font-family="DM Sans,sans-serif" font-size="11" font-weight="600">WE CARE · EST. 1972</text>
+          </svg>
+        </div>
+        <div class="hours-mini">
+          <div class="h-chip">
+            <div class="h-chip-k">Location</div>
+            <div class="h-chip-v">603 S Main St, Goodlettsville</div>
+          </div>
+          <div class="h-chip">
+            <div class="h-chip-k">Extended Evenings</div>
+            <div class="h-chip-v">Mon &amp; Thu until 8:00 PM</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Full-Service Small Animal Care</div>
+        <h2>Everything your pet needs under one caring roof.</h2>
+        <p class="section-sub">Our doctors treat your pets like family—combining preventive wellness, modern diagnostics, surgery, dentistry, and boarding in a clean, welcoming hospital.</p>
+      </div>
+      <div class="services-grid">
+        <article class="svc-card">
+          <div class="svc-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          </div>
+          <h3>Puppy, Kitten &amp; Routine Care</h3>
+          <p>Preventive checkups, vaccinations, microchipping, nutrition guidance, and lifelong wellness exams tailored to each age.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3>Veterinary Surgery &amp; Spay/Neuter</h3>
+          <p>Thoughtful surgical care, spaying and neutering, and tailored pain management to keep recovery calm and comfortable.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
+          </div>
+          <h3>Veterinary Dentistry</h3>
+          <p>Thorough oral exams and dental care to protect your dog or cat's teeth, gums, and overall long-term health.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </div>
+          <h3>Diagnostics &amp; Urgent Care</h3>
+          <p>In-house veterinary diagnostics and prompt urgent care when an unexpected injury or sudden illness happens.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3>Pet Boarding</h3>
+          <p>Clean, comfortable boarding backed by a veterinary team you already know and trust while you're away.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+          </div>
+          <h3>Flexible CareCredit Financing</h3>
+          <p>We accept CareCredit so you can say yes to routine checkups or unexpected procedures immediately and pay over time.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" class="team-band">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Meet Our Veterinarians</div>
+        <h2>Five dedicated doctors who know Goodlettsville families.</h2>
+        <p class="section-sub">From decades of community leadership to fresh evidence-based training, our team builds lasting relationships with every pet owner.</p>
+      </div>
+      <div class="team-grid">
+        <article class="doc-card">
+          <div class="doc-top">
+            <div class="doc-av">TG</div>
+            <div>
+              <div class="doc-name">Dr. Todd Gross</div>
+              <div class="doc-role">Co-Owner · DVM, Univ. of Tennessee</div>
+            </div>
+          </div>
+          <p class="doc-bio">Joined Goodlettsville Animal Hospital in 1997 and became co-owner in 2004. MTSU Animal Science graduate raised on Signal Mountain.</p>
+        </article>
+        <article class="doc-card">
+          <div class="doc-top">
+            <div class="doc-av">AP</div>
+            <div>
+              <div class="doc-name">Dr. Amanda Porter</div>
+              <div class="doc-role">Veterinarian · DVM, Ohio State</div>
+            </div>
+          </div>
+          <p class="doc-bio">Over two decades in small animal medicine with a focus on preventive care, internal medicine, and local shelter spay/neuter support.</p>
+        </article>
+        <article class="doc-card">
+          <div class="doc-top">
+            <div class="doc-av">HG</div>
+            <div>
+              <div class="doc-name">Dr. Haley Geissler</div>
+              <div class="doc-role">Veterinarian · DVM, Colorado State</div>
+            </div>
+          </div>
+          <p class="doc-bio">Started at GAH as a veterinary assistant before earning her DVM in 2024 and returning home to care for local families.</p>
+        </article>
+        <article class="doc-card">
+          <div class="doc-top">
+            <div class="doc-av">PU</div>
+            <div>
+              <div class="doc-name">Dr. Paige Ulrich</div>
+              <div class="doc-role">Veterinarian · DVM, Univ. of Illinois</div>
+            </div>
+          </div>
+          <p class="doc-bio">Belmont University graduate with a passion for small animal medicine and building warm, long-term client relationships.</p>
+        </article>
+        <article class="doc-card">
+          <div class="doc-top">
+            <div class="doc-av">MM</div>
+            <div>
+              <div class="doc-name">Dr. Molli Motroni</div>
+              <div class="doc-role">Veterinarian · DVM, Tufts University</div>
+            </div>
+          </div>
+          <p class="doc-bio">Dedicated to helping pet owners make informed decisions while strengthening the human-animal bond every visit.</p>
+        </article>
+        <article class="doc-card care-anchor">
+          <div>
+            <div class="doc-name" style="margin-bottom:8px">New to Goodlettsville?</div>
+            <p class="doc-bio">We're accepting new patients from Goodlettsville, Hendersonville, Madison, Nashville, and beyond. Call our front desk to schedule your first wellness visit.</p>
+          </div>
+          <div>
+            <a class="btn btn-light" href="tel:6158591277">Call (615) 859-1277</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Kind Words From Our Clients</div>
+        <h2>Trusted by local pet owners for generations.</h2>
+      </div>
+      <div class="rev-grid">
+        <blockquote class="rev-card" style="margin:0">
+          <p class="rev-quote">“The best, most amazing team! The wonderful people at Goodlettsville Animal Hospital have been seeing and taking amazing care of my dog for over 6 years. They've gone out of their way to provide exceptional care on multiple occasions.”</p>
+          <div>
+            <div class="rev-author">Brian B.</div>
+            <div class="rev-tag">Client of 6+ years</div>
+          </div>
+        </blockquote>
+        <blockquote class="rev-card" style="margin:0">
+          <p class="rev-quote">“Great location, parking is easy, hospital itself is very clean and does not have the typical funky smells vet offices have. I bring my Aussie here for all his needs. My pet had an injured paw recently and they saw him immediately.”</p>
+          <div>
+            <div class="rev-author">Jennifer S.</div>
+            <div class="rev-tag">Goodlettsville Pet Owner</div>
+          </div>
+        </blockquote>
+        <blockquote class="rev-card" style="margin:0">
+          <p class="rev-quote">“These guys are great!!! Took my American bully in as my wife had a medical emergency… they were extremely kind and understanding of my situation. Thankful for finding them.”</p>
+          <div>
+            <div class="rev-author">Shane G.</div>
+            <div class="rev-tag">Local Client</div>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" style="padding-top:20px">
+    <div class="wrap">
+      <div class="visit-box">
+        <div>
+          <div class="kicker" style="color:#93D5E1">Ready To Visit?</div>
+          <h2>Easy Main Street access &amp; convenient weekday hours.</h2>
+          <p>Located at 603 S Main St. in Goodlettsville, TN 37072 with easy parking and early 6:30 AM opening Monday through Friday.</p>
+          <div class="hero-actions" style="margin-bottom:0">
+            <a class="btn btn-primary" href="tel:6158591277">Call (615) 859-1277</a>
+            <a class="btn btn-light" href="mailto:goodlettsvilleanimal@gmail.com">goodlettsvilleanimal@gmail.com</a>
+          </div>
+        </div>
+        <div class="hours-card">
+          <h3>Hospital Hours</h3>
+          <div class="h-row"><span class="h-day">Monday &amp; Thursday</span><span class="h-time">6:30 AM – 8:00 PM</span></div>
+          <div class="h-row"><span class="h-day">Tuesday, Wednesday &amp; Friday</span><span class="h-time">6:30 AM – 6:00 PM</span></div>
+          <div class="h-row"><span class="h-day">Saturday</span><span class="h-time">8:00 AM – 4:00 PM</span></div>
+          <div class="h-row"><span class="h-day">Sunday</span><span class="h-time">Closed</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <strong style="color:#fff;font-family:var(--display);font-size:18px">Goodlettsville Animal Hospital</strong>
+      <div>603 S Main St., Goodlettsville, TN 37072 · (615) 859-1277 · goodlettsvilleanimal@gmail.com</div>
+    </div>
+    <div class="foot-note">Custom Homepage Redesign Preview — Prepared for Goodlettsville Animal Hospital. All business details sourced from goodlettsvilleanimal.com.</div>
+  </div>
+</footer>
+
+<div class="sticky-bar" id="stickyBar" aria-label="Quick contact actions">
+  <a class="sticky-call" href="tel:6158591277">Call (615) 859-1277</a>
+  <a class="sticky-email" href="mailto:goodlettsvilleanimal@gmail.com">Email Us</a>
+</div>
+
+<script>
+const menuBtn = document.getElementById('menuBtn');
+const mobileNav = document.getElementById('mobileNav');
+if (menuBtn && mobileNav) {
+  menuBtn.addEventListener('click', () => {
+    const open = mobileNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+  });
+  mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    mobileNav.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }));
+}
+const stickyBar = document.getElementById('stickyBar');
+window.addEventListener('scroll', () => {
+  if (!stickyBar) return;
+  stickyBar.classList.toggle('show', window.scrollY > 320);
+}, { passive: true });
+</script>
+</body>
+</html>
