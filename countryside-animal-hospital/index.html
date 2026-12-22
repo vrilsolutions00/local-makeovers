@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Countryside Animal Hospital — Veterinarian in Mt. Juliet, TN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F8F6F0;
+    --surface:#FFFFFF;
+    --tint:#EFECE2;
+    --ink:#1D292B;
+    --muted:#516164;
+    --teal:#2D6A74;
+    --teal-dark:#215058;
+    --teal-soft:#E6F1F3;
+    --amber:#C58536;
+    --amber-soft:#FBF3E7;
+    --line:rgba(29,41,43,.09);
+    --shadow:0 2px 10px rgba(29,41,43,.05);
+    --shadow-lg:0 18px 40px rgba(29,41,43,.08);
+    --radius:14px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.58;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  svg{display:block;flex-shrink:0}
+  a{color:inherit;text-decoration:none}
+  .container{width:100%;max-width:1180px;margin:0 auto;padding:0 24px}
+
+  /* Preview Banner */
+  .preview-bar{background:#1D292B;color:rgba(255,255,255,.88);font-size:13px;padding:9px 16px;text-align:center;letter-spacing:.01em}
+  .preview-bar strong{color:#FFFFFF;font-weight:600}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:40;background:rgba(248,246,240,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px}
+  .brand{display:flex;align-items:center;gap:12px;min-width:0}
+  .brand-mark{width:42px;height:42px;border-radius:11px;background:var(--teal);display:grid;place-items:center;color:#fff;box-shadow:0 4px 12px rgba(45,106,116,.22)}
+  .brand-text{display:flex;flex-direction:column;line-height:1.15}
+  .brand-name{font-family:'Newsreader',Georgia,serif;font-size:20px;font-weight:600;color:var(--ink);letter-spacing:-.01em}
+  .brand-sub{font-size:12px;color:var(--muted);font-weight:500}
+  nav.desktop-nav{display:flex;align-items:center;gap:26px}
+  nav.desktop-nav a{font-size:14px;font-weight:600;color:var(--muted);transition:color .18s}
+  nav.desktop-nav a:hover{color:var(--teal)}
+  .nav-cta{display:flex;align-items:center;gap:10px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:14px;padding:11px 20px;border-radius:999px;transition:all .18s;cursor:pointer;white-space:nowrap;border:1px solid transparent}
+  .btn-primary{background:var(--teal);color:#FFFFFF;box-shadow:0 4px 14px rgba(45,106,116,.22)}
+  .btn-primary:hover{background:var(--teal-dark);transform:translateY(-1px)}
+  .btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line);box-shadow:var(--shadow)}
+  .btn-ghost:hover{border-color:rgba(45,106,116,.35);color:var(--teal)}
+
+  /* Hero */
+  .hero{padding:56px 0 64px}
+  .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--teal);background:var(--teal-soft);padding:6px 14px;border-radius:999px;margin-bottom:18px}
+  h1{font-family:'Newsreader',Georgia,serif;font-size:clamp(36px,4.5vw,54px);line-height:1.08;letter-spacing:-.02em;margin:0 0 18px;font-weight:600;color:var(--ink)}
+  .hero p.lead{font-size:17px;color:var(--muted);margin:0 0 28px;max-width:540px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:32px}
+  .hero-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-top:24px;border-top:1px solid var(--line)}
+  .meta-item strong{display:block;font-size:15px;font-weight:700;color:var(--ink);margin-bottom:2px}
+  .meta-item span{font-size:13px;color:var(--muted)}
+
+  .hero-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow-lg)}
+  .hero-art{width:100%;border-radius:16px;overflow:hidden;background:linear-gradient(160deg,#E8F2F3 0%,#F3EFE4 100%);margin-bottom:18px}
+  .walkin-pill{display:flex;align-items:flex-start;gap:12px;padding:14px 16px;border-radius:12px;background:var(--amber-soft);border:1px solid rgba(197,133,54,.2)}
+  .walkin-pill svg{color:var(--amber);margin-top:2px}
+  .walkin-pill strong{display:block;font-size:14px;color:var(--ink);margin-bottom:2px}
+  .walkin-pill span{font-size:13px;color:var(--muted);line-height:1.45}
+
+  /* Sections */
+  section{padding:64px 0}
+  .section-alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .section-head{max-width:640px;margin-bottom:36px}
+  .section-kicker{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+  h2{font-family:'Newsreader',Georgia,serif;font-size:clamp(28px,3.2vw,38px);line-height:1.15;letter-spacing:-.015em;margin:0 0 12px;font-weight:600}
+  .section-head p{margin:0;color:var(--muted);font-size:16px}
+
+  /* Services Grid */
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .service-card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:transform .18s,box-shadow .18s}
+  .service-card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+  .svc-icon{width:44px;height:44px;border-radius:11px;background:var(--teal-soft);color:var(--teal);display:grid;place-items:center;margin-bottom:16px}
+  .service-card h3{font-size:18px;font-weight:700;margin:0 0 8px;color:var(--ink)}
+  .service-card p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.55}
+
+  /* Boarding & Pharmacy Split */
+  .split-banner{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .feature-box{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:32px;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+  .feature-box.teal-box{background:var(--teal);color:#FFFFFF;border-color:transparent}
+  .feature-box.teal-box p{color:rgba(255,255,255,.86)}
+  .feature-box h3{font-family:'Newsreader',Georgia,serif;font-size:26px;line-height:1.2;margin:0 0 10px;font-weight:600}
+  .feature-box p{margin:0;font-size:15px;color:var(--muted);line-height:1.6}
+  .feature-box .btn-light{background:#FFFFFF;color:var(--teal-dark);align-self:flex-start}
+  .feature-box .btn-light:hover{background:#F3F8F9}
+
+  /* Team Grid */
+  .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .team-card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .doc-badge{display:inline-block;font-size:12px;font-weight:600;color:var(--teal);background:var(--teal-soft);padding:4px 10px;border-radius:999px;margin-bottom:12px}
+  .team-card h3{font-family:'Newsreader',Georgia,serif;font-size:21px;margin:0 0 4px;font-weight:600}
+  .team-role{font-size:13px;font-weight:600;color:var(--amber);margin-bottom:10px}
+  .team-card p{margin:0;font-size:14px;color:var(--muted);line-height:1.55}
+
+  /* Contact & Hours */
+  .contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:stretch}
+  .info-panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:32px;box-shadow:var(--shadow)}
+  .info-list{display:grid;gap:18px;margin-top:20px}
+  .info-row{display:flex;gap:14px;align-items:flex-start}
+  .info-icon{width:38px;height:38px;border-radius:10px;background:var(--teal-soft);color:var(--teal);display:grid;place-items:center}
+  .info-row strong{display:block;font-size:14px;color:var(--ink);margin-bottom:2px}
+  .info-row span,.info-row a{font-size:15px;color:var(--muted)}
+  .info-row a:hover{color:var(--teal)}
+
+  .hours-panel{background:var(--tint);border:1px solid var(--line);border-radius:18px;padding:32px;display:flex;flex-direction:column;justify-content:space-between}
+  .hours-list{display:grid;gap:12px;margin:18px 0 22px}
+  .hours-row{display:flex;justify-content:space-between;gap:16px;padding-bottom:12px;border-bottom:1px solid var(--line);font-size:15px}
+  .hours-row:last-child{border-bottom:0;padding-bottom:0}
+  .hours-row span:first-child{font-weight:600;color:var(--ink)}
+  .hours-row span:last-child{color:var(--muted);text-align:right}
+  .hours-note{font-size:13.5px;color:var(--muted);background:var(--surface);padding:14px 16px;border-radius:12px;border:1px solid var(--line)}
+
+  /* Footer */
+  footer{padding:36px 0 44px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
+  .footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
+  .footer-preview{font-size:12.5px;color:var(--muted);opacity:.88}
+
+  /* Mobile Sticky Bar */
+  .mobile-bar{display:none}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:32px}
+    .services-grid,.team-grid{grid-template-columns:repeat(2,1fr)}
+    .split-banner,.contact-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:760px){
+    .container{padding:0 18px}
+    nav.desktop-nav{display:none}
+    .nav-inner{min-height:64px;padding:10px 0}
+    .brand-name{font-size:16.5px;line-height:1.15}
+    .brand-sub{display:none}
+    .nav-cta .btn{padding:9px 14px;font-size:13px}
+    .hero{padding:32px 0 44px}
+    .hero-meta{grid-template-columns:1fr;gap:12px}
+    .services-grid,.team-grid{grid-template-columns:1fr}
+    section{padding:44px 0}
+    .feature-box,.info-panel,.hours-panel{padding:24px}
+    body{padding-bottom:76px}
+    .mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(29,41,43,.08);transform:translateY(110%);transition:transform .25s ease}
+    .mobile-bar.visible{transform:translateY(0)}
+    .mobile-bar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 10px;border-radius:11px;font-size:14px;font-weight:700}
+    .mobile-bar .m-call{background:var(--teal);color:#FFFFFF}
+    .mobile-bar .m-email{background:var(--tint);color:var(--ink)}
+  }
+</style>
+</head>
+<body>
+<div class="preview-bar"><strong>Custom Homepage Redesign Preview</strong> — Prepared for Countryside Animal Hospital (Mt. Juliet, TN)</div>
+
+<header>
+  <div class="container nav-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4.5 0-8-3-8-7 0-2.5 1.8-4.5 4-5.2.8-.3 1.4-1 1.7-1.8C10.3 5.2 11.1 4 12 4s1.7 1.2 2.3 3c.3.8.9 1.5 1.7 1.8 2.2.7 4 2.7 4 5.2 0 4-3.5 7-8 7Z"/><circle cx="7.5" cy="7.5" r="1.5"/><circle cx="16.5" cy="7.5" r="1.5"/><circle cx="12" cy="13.5" r="1.5"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">Countryside Animal Hospital</span>
+        <span class="brand-sub">Mt. Juliet, Tennessee · Est. 2007</span>
+      </span>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#boarding">Boarding &amp; Pharmacy</a>
+      <a href="#team">Our Team</a>
+      <a href="#visit">Hours &amp; Location</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="tel:6157586406">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        (615) 758-6406
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          49 Nonaville Rd · Mt. Juliet, TN
+        </div>
+        <h1>Compassionate medicine and surgery for Mt. Juliet pets.</h1>
+        <p class="lead">Founded by Dr. Robert and Cathy Parsley in 2007, Countryside Animal Hospital combines dedicated nursing care, modern diagnostics, and five experienced veterinarians in a warm, welcoming clinic.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:6157586406">Call (615) 758-6406</a>
+          <a class="btn btn-ghost" href="mailto:countrysidemj@gmail.com">Email Our Clinic</a>
+        </div>
+        <div class="hero-meta">
+          <div class="meta-item">
+            <strong>Mon–Fri 7:30–6:00</strong>
+            <span>Early drop-off friendly</span>
+          </div>
+          <div class="meta-item">
+            <strong>5 Veterinarians</strong>
+            <span>Full-service medical team</span>
+          </div>
+          <div class="meta-item">
+            <strong>On-Site Boarding</strong>
+            <span>Spacious pet facilities</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 480 300" fill="none" xmlns="http://www.w3.org/2000/svg" width="100%">
+            <rect width="480" height="300" fill="#EAF2F3"/>
+            <circle cx="388" cy="64" r="36" fill="#F8E7C8"/>
+            <path d="M0 228C96 196 192 204 288 220C362 232 426 220 480 206V300H0V228Z" fill="#D4DFD1"/>
+            <path d="M0 250C120 228 240 242 360 252C412 256 452 250 480 242V300H0V250Z" fill="#B6CBB5"/>
+            <!-- Clinic silhouette inspired by 49 Nonaville Rd -->
+            <path d="M116 146L240 82L364 146V236H116V146Z" fill="#FFFFFF" stroke="#2D6A74" stroke-width="2.5"/>
+            <path d="M98 152L240 76L382 152" stroke="#215058" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="194" y="132" width="92" height="36" rx="4" fill="#6F8C74" opacity=".28"/>
+            <rect x="218" y="176" width="44" height="60" rx="4" fill="#2D6A74"/>
+            <rect x="142" y="172" width="42" height="34" rx="4" fill="#E6F1F3" stroke="#2D6A74" stroke-width="2"/>
+            <rect x="296" y="172" width="42" height="34" rx="4" fill="#E6F1F3" stroke="#2D6A74" stroke-width="2"/>
+            <line x1="163" y1="172" x2="163" y2="206" stroke="#2D6A74" stroke-width="1.6"/>
+            <line x1="317" y1="172" x2="317" y2="206" stroke="#2D6A74" stroke-width="1.6"/>
+            <!-- Heart emblem on gable -->
+            <path d="M240 124C240 124 226 115 226 107C226 103 229 100 233 100C236 100 238.5 102 240 104.5C241.5 102 244 100 247 100C251 100 254 103 254 107C254 115 240 124 240 124Z" fill="#C58536"/>
+            <!-- Gentle trees -->
+            <circle cx="72" cy="192" r="24" fill="#5D8770"/>
+            <rect x="69" y="210" width="6" height="28" rx="3" fill="#6B5B4B"/>
+            <circle cx="412" cy="196" r="22" fill="#4E7B6C"/>
+            <rect x="409" y="212" width="6" height="26" rx="3" fill="#6B5B4B"/>
+          </svg>
+        </div>
+        <div class="walkin-pill">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <div>
+            <strong>Walk-ins welcome for sick &amp; injured pets</strong>
+            <span>Availability depends on daily staffing—please call (615) 758-6406 before coming in for instructions.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-kicker">Veterinary Services</div>
+        <h2>Complete medical, surgical &amp; preventive care under one roof</h2>
+        <p>From routine puppy and kitten vaccinations to complex internal medicine, dentistry, and soft-tissue surgery, our clinic is equipped to advocate for your pet at every stage of life.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg></div>
+          <h3>Medical Services</h3>
+          <p>Experienced doctors and modern diagnostic facilities equipped to evaluate and treat a wide range of medical conditions, including urgent sick visits.</p>
+        </article>
+        <article class="service-card">
+          <div class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>Preventive Services</h3>
+          <p>Year-round protection against heartworms, fleas, ticks, and internal or external parasites tailored to your pet's Middle Tennessee lifestyle.</p>
+        </article>
+        <article class="service-card">
+          <div class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div>
+          <h3>Wellness &amp; Vaccinations</h3>
+          <p>Regular nose-to-tail exams and customized vaccination programs—the simplest, most cost-effective way to keep dogs and cats thriving.</p>
+        </article>
+        <article class="service-card">
+          <div class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></div>
+          <h3>Surgical Services</h3>
+          <p>Careful surgical care performed by our experienced veterinary team with a focus on patient comfort, safety, and clear post-op recovery guidance.</p>
+        </article>
+        <article class="service-card">
+          <div class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+          <h3>Anesthesia &amp; Monitoring</h3>
+          <p>Attentive nursing care and dedicated patient monitoring before, during, and after every procedure so your pet stays safe and comfortable.</p>
+        </article>
+        <article class="service-card">
+          <div class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+          <h3>Pet Boarding</h3>
+          <p>Comfortable, spacious boarding facilities right here at the hospital so you can travel with peace of mind knowing veterinary care is on site.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="boarding">
+    <div class="container">
+      <div class="split-banner">
+        <div class="feature-box teal-box">
+          <div>
+            <h3>Going out of town? Reserve comfortable boarding.</h3>
+            <p>Countryside Animal Hospital offers spacious, well-cared-for boarding facilities staffed by our familiar clinic team. Call ahead to reserve dates for your dog or cat.</p>
+          </div>
+          <a class="btn btn-light" href="tel:6157586406">Call to Reserve: (615) 758-6406</a>
+        </div>
+        <div class="feature-box">
+          <div>
+            <h3>Convenient Pharmacy &amp; Pet Health Support</h3>
+            <p>Whether you need prescription refills, parasite preventives, or guidance from our team—including our licensed Pharmacy Technician office manager—we make ongoing care straightforward.</p>
+          </div>
+          <a class="btn btn-ghost" href="mailto:countrysidemj@gmail.com">Email countrysidemj@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-kicker">Meet Our Doctors</div>
+        <h2>Local veterinarians who know your pets by name</h2>
+        <p>Our doctors bring decades of combined Middle Tennessee clinical experience—plus a genuine love for the families and animals of Mt. Juliet.</p>
+      </div>
+      <div class="team-grid">
+        <article class="team-card">
+          <span class="doc-badge">Founder · Est. 2007</span>
+          <h3>Dr. Robert Parsley</h3>
+          <div class="team-role">DVM · Auburn University '03</div>
+          <p>Originally from Eastern Kentucky, Dr. Parsley opened Countryside Animal Hospital in 2007 and runs the practice alongside his wife Cathy, a former human nurse who oversees daily operations.</p>
+        </article>
+        <article class="team-card">
+          <span class="doc-badge">Joined 2013</span>
+          <h3>Dr. David Lewis</h3>
+          <div class="team-role">DVM · Auburn University '09</div>
+          <p>From Lexington, Kentucky, Dr. Lewis brings over a decade of care to Countryside families. Outside the clinic, he enjoys woodworking, fishing, and time with his four dogs and three cats.</p>
+        </article>
+        <article class="team-card">
+          <span class="doc-badge">Middle TN Vet</span>
+          <h3>Dr. Lucas Lacher</h3>
+          <div class="team-role">DVM · University of Tennessee '17</div>
+          <p>A UT Vet School graduate who has practiced across Middle Tennessee, Dr. Lacher shares his home with an Australian Shepherd mix named Logan and a ball python named Monty.</p>
+        </article>
+        <article class="team-card">
+          <span class="doc-badge">Internal Medicine</span>
+          <h3>Dr. Lauren Williams</h3>
+          <div class="team-role">DVM · Neurology &amp; Internal Medicine</div>
+          <p>Originally from Pikeville, Kentucky, Dr. Williams enjoys working through complex cases and helping pet owners clearly understand their pet's health.</p>
+        </article>
+        <article class="team-card">
+          <span class="doc-badge">Mt. Juliet Native</span>
+          <h3>Dr. Caroline Koudelka</h3>
+          <div class="team-role">DVM ("Dr. K") · Univ. of Minnesota</div>
+          <p>A longtime Mt. Juliet native returning home to serve her community, with special interests in preventive care, dentistry, surgery, and pocket pet medicine.</p>
+        </article>
+        <article class="team-card">
+          <span class="doc-badge">Joined 2008</span>
+          <h3>Gerri</h3>
+          <div class="team-role">Office Manager &amp; Licensed Pharmacy Tech</div>
+          <p>With decades in veterinary care and active Pharmacy Technician licensure, Gerri keeps our clinic's medication standards and client service running smoothly every day.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="info-panel">
+          <div class="section-kicker">Visit Us in Mt. Juliet</div>
+          <h2>Schedule an appointment or give us a call</h2>
+          <div class="info-list">
+            <div class="info-row">
+              <div class="info-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div><strong>Address</strong><span>49 Nonaville Rd., Mt. Juliet, TN 37122</span></div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+              <div><strong>Phone &amp; Fax</strong><a href="tel:6157586406">(615) 758-6406</a> · <span>Fax: (615) 758-6324</span></div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+              <div><strong>Email</strong><a href="mailto:countrysidemj@gmail.com">countrysidemj@gmail.com</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hours-panel">
+          <div>
+            <div class="section-kicker">Clinic Hours</div>
+            <h2>When we're here for you</h2>
+            <div class="hours-list">
+              <div class="hours-row"><span>Monday – Friday</span><span>7:30 AM – 6:00 PM</span></div>
+              <div class="hours-row"><span>Saturday</span><span>8:00 AM – 12:00 PM (select Saturdays)</span></div>
+              <div class="hours-row"><span>Sunday</span><span>Closed</span></div>
+            </div>
+          </div>
+          <div class="hours-note">
+            <strong>Holiday &amp; Saturday notice:</strong> We are open on select Saturdays—please call (615) 758-6406 to confirm weekend availability or walk-in urgent care capacity.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div><strong>Countryside Animal Hospital</strong> · 49 Nonaville Rd., Mt. Juliet, TN 37122 · (615) 758-6406</div>
+    <div class="footer-preview">Custom Homepage Redesign Preview — Prepared for Countryside Animal Hospital</div>
+  </div>
+</footer>
+
+<div class="mobile-bar" id="mobileBar" aria-label="Quick contact actions">
+  <a class="m-call" href="tel:6157586406">Call (615) 758-6406</a>
+  <a class="m-email" href="mailto:countrysidemj@gmail.com">Email Clinic</a>
+</div>
+
+<script>
+  const bar = document.getElementById('mobileBar');
+  const toggleBar = () => bar && bar.classList.toggle('visible', window.scrollY > 180);
+  window.addEventListener('scroll', toggleBar, { passive: true });
+  toggleBar();
+</script>
+</body>
+</html>

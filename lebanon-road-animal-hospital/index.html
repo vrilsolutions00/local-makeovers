@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lebanon Road Animal Hospital — Hermitage, TN Veterinarian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FCFBFE;
+    --surface:#FFFFFF;
+    --tint:#F3EFF8;
+    --ink:#1F1B29;
+    --muted:#5A5368;
+    --plum:#4C2470;
+    --plum-dark:#381854;
+    --plum-soft:#EFE8F7;
+    --berry:#9E3867;
+    --berry-soft:#FAEBF2;
+    --line:rgba(31,27,41,.09);
+    --shadow:0 2px 10px rgba(31,27,41,.05);
+    --shadow-lg:0 20px 44px rgba(56,24,84,.11);
+    --radius:14px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.58;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  svg{display:block;flex-shrink:0}
+  a{color:inherit;text-decoration:none}
+  .container{width:100%;max-width:1180px;margin:0 auto;padding:0 24px}
+
+  .preview-bar{background:#231433;color:rgba(255,255,255,.88);font-size:13px;padding:9px 16px;text-align:center}
+  .preview-bar strong{color:#FFFFFF;font-weight:600}
+
+  header{position:sticky;top:0;z-index:40;background:rgba(252,251,254,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand-crest{width:42px;height:42px;border-radius:50%;background:linear-gradient(140deg,var(--plum),var(--berry));color:#fff;display:grid;place-items:center;font-family:'Lora',Georgia,serif;font-weight:700;font-size:14px;letter-spacing:.03em;box-shadow:0 4px 12px rgba(76,36,112,.22)}
+  .brand-name{font-family:'Lora',Georgia,serif;font-size:19px;font-weight:700;color:var(--ink);line-height:1.15}
+  .brand-sub{font-size:12px;color:var(--muted);display:block;margin-top:2px}
+  nav.desktop-nav{display:flex;align-items:center;gap:24px}
+  nav.desktop-nav a{font-size:14px;font-weight:600;color:var(--muted);transition:color .18s}
+  nav.desktop-nav a:hover{color:var(--plum)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:14px;padding:11px 20px;border-radius:10px;transition:all .18s;white-space:nowrap;border:1px solid transparent}
+  .btn-plum{background:var(--plum);color:#FFFFFF;box-shadow:0 4px 14px rgba(76,36,112,.22)}
+  .btn-plum:hover{background:var(--plum-dark);transform:translateY(-1px)}
+  .btn-outline{background:var(--surface);color:var(--plum);border-color:rgba(76,36,112,.24)}
+  .btn-outline:hover{background:var(--plum-soft)}
+
+  /* Hero */
+  .hero{padding:48px 0 60px}
+  .hero-shell{display:grid;grid-template-columns:1.08fr .92fr;gap:36px;align-items:stretch}
+  .hero-copy{display:flex;flex-direction:column;justify-content:center}
+  .badge-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--plum-soft);color:var(--plum)}
+  .pill.berry{background:var(--berry-soft);color:var(--berry)}
+  h1{font-family:'Lora',Georgia,serif;font-size:clamp(34px,4.2vw,50px);line-height:1.1;letter-spacing:-.02em;margin:0 0 18px;font-weight:700}
+  .hero-copy p{font-size:16.5px;color:var(--muted);margin:0 0 26px;max-width:540px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+
+  .hero-panel{background:linear-gradient(155deg,#3C1B5B 0%,#582A7E 60%,#7A3166 100%);color:#FFFFFF;border-radius:22px;padding:30px;box-shadow:var(--shadow-lg);display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+  .hero-svg-wrap{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:18px}
+  .quick-facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .qf{background:rgba(255,255,255,.1);border-radius:12px;padding:14px 16px}
+  .qf strong{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:rgba(255,255,255,.72);margin-bottom:4px}
+  .qf span{font-size:14.5px;font-weight:600;color:#FFFFFF}
+
+  /* Trust Pillars */
+  .pillars{padding:0 0 56px}
+  .pillars-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .pillar{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+  .pillar-num{font-family:'Lora',Georgia,serif;font-size:28px;font-weight:700;color:var(--plum);margin-bottom:6px;line-height:1}
+  .pillar h3{font-size:16px;font-weight:700;margin:0 0 6px}
+  .pillar p{margin:0;font-size:14px;color:var(--muted)}
+
+  section{padding:60px 0}
+  .section-tint{background:var(--tint);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .section-head{max-width:650px;margin-bottom:34px}
+  .kicker{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--berry);margin-bottom:8px}
+  h2{font-family:'Lora',Georgia,serif;font-size:clamp(27px,3.1vw,36px);line-height:1.18;letter-spacing:-.015em;margin:0 0 10px}
+  .section-head p{margin:0;color:var(--muted)}
+
+  /* Services */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .svc-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+  .svc-card h3{font-size:17px;font-weight:700;margin:0 0 8px;color:var(--ink)}
+  .svc-card p{margin:0;font-size:14px;color:var(--muted);line-height:1.55}
+  .svc-tag{display:inline-block;font-size:11.5px;font-weight:700;color:var(--plum);background:var(--plum-soft);padding:3px 9px;border-radius:6px;margin-bottom:10px}
+
+  /* Reviews */
+  .reviews-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .review-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+  .review-card h3{font-family:'Lora',Georgia,serif;font-size:18px;margin:0 0 8px;color:var(--plum)}
+  .review-card p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.6}
+  .reviewer{font-size:13.5px;font-weight:700;color:var(--ink)}
+
+  /* Team */
+  .team-wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .staff-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .staff-card strong{display:block;font-family:'Lora',Georgia,serif;font-size:17px;margin-bottom:3px;color:var(--ink)}
+  .staff-card span{font-size:13px;color:var(--berry);font-weight:600}
+
+  /* Contact */
+  .contact-box{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:34px;box-shadow:var(--shadow-lg);display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+  .contact-rows{display:grid;gap:14px;margin-top:18px}
+  .c-row{display:flex;gap:12px;align-items:baseline;font-size:15px;flex-wrap:wrap}
+  .c-row a,.c-row span{overflow-wrap:anywhere}
+  .c-row strong{min-width:86px;color:var(--ink)}
+  .c-row a{color:var(--plum);font-weight:600}
+  .hours-card{background:var(--tint);border-radius:14px;padding:24px}
+  .hours-card h3{font-family:'Lora',Georgia,serif;font-size:20px;margin:0 0 14px}
+  .h-line{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+  .h-line:last-of-type{border-bottom:0}
+
+  footer{padding:34px 0 42px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+  .footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center}
+  .mobile-bar{display:none}
+
+  @media (max-width:1024px){
+    .hero-shell,.contact-box{grid-template-columns:1fr}
+    .svc-grid,.pillars-grid{grid-template-columns:repeat(2,1fr)}
+    .team-wrap{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:760px){
+    .container{padding:0 18px}
+    nav.desktop-nav{display:none}
+    .nav-inner{min-height:64px;padding:10px 0}
+    .brand-name{font-size:16px;line-height:1.15}
+    .brand-sub{display:none}
+    .c-row{flex-direction:column;gap:2px}
+    .btn{padding:9px 14px;font-size:13px}
+    .hero{padding:28px 0 40px}
+    .hero-panel{padding:22px}
+    .quick-facts,.pillars-grid,.svc-grid,.reviews-grid,.team-wrap{grid-template-columns:1fr}
+    section{padding:44px 0}
+    .contact-box{padding:24px}
+    body{padding-bottom:76px}
+    .mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(31,27,41,.09);transform:translateY(110%);transition:transform .25s ease}
+    .mobile-bar.visible{transform:translateY(0)}
+    .mobile-bar a{display:flex;align-items:center;justify-content:center;padding:12px 10px;border-radius:10px;font-size:14px;font-weight:700}
+    .mobile-bar .m-call{background:var(--plum);color:#FFFFFF}
+    .mobile-bar .m-email{background:var(--plum-soft);color:var(--plum)}
+  }
+</style>
+</head>
+<body>
+<div class="preview-bar"><strong>Custom Homepage Redesign Preview</strong> — Prepared for Lebanon Road Animal Hospital (Hermitage, TN)</div>
+
+<header>
+  <div class="container nav-inner">
+    <a href="#top" class="brand">
+      <span class="brand-crest" aria-hidden="true">LRAH</span>
+      <span>
+        <span class="brand-name">Lebanon Road Animal Hospital</span>
+        <span class="brand-sub">Hermitage · Donelson · Mt. Juliet</span>
+      </span>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#reviews">Testimonials</a>
+      <a href="#team">Our Staff</a>
+      <a href="#contact">Contact &amp; Hours</a>
+    </nav>
+    <a class="btn btn-plum" href="tel:6158833261">(615) 883-3261</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-shell">
+      <div class="hero-copy">
+        <div class="badge-row">
+          <span class="pill">Independently Operated Since 1971</span>
+          <span class="pill berry">Certified Cat Friendly Practice</span>
+        </div>
+        <h1>Long-standing, local veterinary care in Hermitage, TN.</h1>
+        <p>For decades, Lebanon Road Animal Hospital has cared for dogs and cats across Hermitage, Donelson, and Mt. Juliet—combining gentle, personalized medicine with thorough client education.</p>
+        <div class="hero-actions">
+          <a class="btn btn-plum" href="tel:6158833261">Call (615) 883-3261</a>
+          <a class="btn btn-outline" href="mailto:lebanonroadanimalhospital@gmail.com">Email Our Office</a>
+        </div>
+      </div>
+
+      <div class="hero-panel">
+        <div class="hero-svg-wrap" aria-hidden="true">
+          <svg viewBox="0 0 420 190" fill="none" xmlns="http://www.w3.org/2000/svg" width="100%">
+            <circle cx="96" cy="95" r="68" fill="rgba(255,255,255,.10)"/>
+            <circle cx="320" cy="95" r="56" fill="rgba(255,255,255,.08)"/>
+            <!-- Stylized veterinary cross + pet silhouettes -->
+            <rect x="188" y="34" width="44" height="122" rx="12" fill="rgba(255,255,255,.16)"/>
+            <rect x="149" y="73" width="122" height="44" rx="12" fill="rgba(255,255,255,.16)"/>
+            <!-- Dog silhouette left -->
+            <path d="M74 138V114C74 103 82 95 93 95H104C112 95 119 89 122 81L127 68C129 63 136 63 138 68L142 78C149 80 154 86 154 94V101C154 108 148 114 141 114H132V138H118V122H90V138H74Z" fill="#FFFFFF" opacity=".92"/>
+            <!-- Cat silhouette right -->
+            <path d="M276 138V108C276 99 283 92 292 92H303C307 92 311 88 311 83V72L320 80H330L339 72V87C339 95 333 102 325 103V138H312V120H290V138H276Z" fill="#F8D8E6"/>
+            <path d="M339 128C354 128 362 117 360 104C359 98 354 95 350 98" stroke="#F8D8E6" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="quick-facts">
+          <div class="qf">
+            <strong>Office Location</strong>
+            <span>3444 Lebanon Pike #2006, Hermitage</span>
+          </div>
+          <div class="qf">
+            <strong>Clinic Hours</strong>
+            <span>Mon–Fri · 8:00 AM – 5:00 PM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pillars">
+    <div class="container pillars-grid">
+      <div class="pillar">
+        <div class="pillar-num">1971</div>
+        <h3>Locally Owned &amp; Independent</h3>
+        <p>Independently operated since 1971, providing personalized veterinary care rooted right here in our community.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">50+ yrs</div>
+        <h3>Generations of Trusted Care</h3>
+        <p>Trusted by families across Hermitage, Donelson, and Mt. Juliet for thorough, compassionate medicine.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Cat Friendly</div>
+        <h3>Certified Cat Friendly Practice</h3>
+        <p>Specially trained in feline behavioral cues to deliver calmer, lower-stress visits for cats and kittens.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section-tint">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Full-Service Animal Hospital</div>
+        <h2>Compassionate, complete care for dogs and cats</h2>
+        <p>From puppy and kitten wellness visits to diagnostics, dental care, laser therapy, and USDA-accredited international travel certificates.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc-card">
+          <span class="svc-tag">Preventive</span>
+          <h3>Wellness, Puppy &amp; Kitten Care</h3>
+          <p>Comprehensive exams, tailored vaccinations, nutrition guidance, and parasite protection for every life stage—including senior pet care.</p>
+        </article>
+        <article class="svc-card">
+          <span class="svc-tag">Diagnostics</span>
+          <h3>Diagnostic Workups &amp; Imaging</h3>
+          <p>Thorough lab work, urinalysis, fecal testing, and diagnostic imaging to accurately assess your pet's health and guide treatment.</p>
+        </article>
+        <article class="svc-card">
+          <span class="svc-tag">Surgery</span>
+          <h3>Basic Surgeries &amp; Spay/Neuter</h3>
+          <p>Safe, attentive surgical procedures with careful anesthesia protocols and clear at-home recovery support.</p>
+        </article>
+        <article class="svc-card">
+          <span class="svc-tag">Oral &amp; Skin</span>
+          <h3>Dental Care &amp; Dermatology</h3>
+          <p>Canine and feline dentistry alongside allergy and dermatology care to relieve itching, ear infections, and chronic discomfort.</p>
+        </article>
+        <article class="svc-card">
+          <span class="svc-tag">Therapy</span>
+          <h3>Laser Therapy</h3>
+          <p>Gentle, non-invasive laser therapy to support pain management, mobility, and healing for recovering or senior companions.</p>
+        </article>
+        <article class="svc-card">
+          <span class="svc-tag">Pharmacy &amp; Travel</span>
+          <h3>Full Pharmacy &amp; Pet Travel</h3>
+          <p>Complete in-house and online pharmacy for prescriptions and specialty diets, plus USDA-accredited international pet health certificates.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Client Stories</div>
+        <h2>What Hermitage pet parents say</h2>
+      </div>
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div>
+            <h3>Genuine and Kind Team</h3>
+            <p>"Since day one Dr. Cleveland and the veterinary technicians have all been so genuine and kind. You can tell they all truly care for their patients and enjoy what they do. Lola loves coming into the office to visit with the girls and Mindy the cat!"</p>
+          </div>
+          <div class="reviewer">— Maritza S.</div>
+        </article>
+        <article class="review-card">
+          <div>
+            <h3>Staff is Compassionate and Caring</h3>
+            <p>"I love that they work me in when I have a sick pet. I appreciate that the staff knows me. They take an interest in my animals and know them by name. The staff is compassionate and caring. They get me in and out in a timely manner."</p>
+          </div>
+          <div class="reviewer">— Judy H.</div>
+        </article>
+        <article class="review-card">
+          <div>
+            <h3>Everyone Was Very Gracious</h3>
+            <p>"Everyone was very gracious and handled the situation with care. We couldn't have asked for a better experience under such difficult circumstances."</p>
+          </div>
+          <div class="reviewer">— Marc &amp; Beverly</div>
+        </article>
+        <article class="review-card">
+          <div>
+            <h3>The Staff is Very Caring</h3>
+            <p>"The staff is very caring and they treated my Gordy with affection and great care."</p>
+          </div>
+          <div class="reviewer">— Kathie M.</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" class="section-tint">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Meet Our Skilled Team</div>
+        <h2>Dedicated doctors &amp; veterinary staff</h2>
+      </div>
+      <div class="team-wrap">
+        <div class="staff-card"><strong>Dr. Wyatt Cleveland</strong><span>Veterinarian</span></div>
+        <div class="staff-card"><strong>Dr. Brenda Arras</strong><span>Veterinarian</span></div>
+        <div class="staff-card"><strong>Amanda Daves</strong><span>Lead Veterinary Assistant</span></div>
+        <div class="staff-card"><strong>Amanda Stanley</strong><span>Veterinary Assistant</span></div>
+        <div class="staff-card"><strong>Shae Jaco</strong><span>Patient Assistant</span></div>
+        <div class="staff-card"><strong>Kaye Mitchell</strong><span>Receptionist</span></div>
+        <div class="staff-card"><strong>Danielle Van De Griek</strong><span>Receptionist</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <div>
+          <div class="kicker">Contact Lebanon Road Animal Hospital</div>
+          <h2>We're right here on Lebanon Pike</h2>
+          <p style="color:var(--muted);margin:0">Call to schedule a wellness exam, ask about our Certified Cat Friendly visits, or reach out by email.</p>
+          <div class="contact-rows">
+            <div class="c-row"><strong>Address</strong><span>3444 Lebanon Pike #2006, Hermitage, TN 37076</span></div>
+            <div class="c-row"><strong>Phone</strong><a href="tel:6158833261">(615) 883-3261</a></div>
+            <div class="c-row"><strong>Email</strong><a href="mailto:lebanonroadanimalhospital@gmail.com">lebanonroadanimalhospital@gmail.com</a></div>
+          </div>
+        </div>
+        <div class="hours-card">
+          <h3>Hospital Hours</h3>
+          <div class="h-line"><span>Monday – Friday</span><span>8:00 AM – 5:00 PM</span></div>
+          <div class="h-line"><span>Saturday – Sunday</span><span>Closed</span></div>
+          <p style="font-size:13.5px;color:var(--muted);margin:14px 0 0">Proudly serving pet families in Hermitage, Donelson, and Mt. Juliet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div><strong>Lebanon Road Animal Hospital</strong> · 3444 Lebanon Pike #2006, Hermitage, TN 37076 · (615) 883-3261</div>
+    <div>Custom Homepage Redesign Preview — Prepared for Lebanon Road Animal Hospital</div>
+  </div>
+</footer>
+
+<div class="mobile-bar" id="mobileBar" aria-label="Quick contact actions">
+  <a class="m-call" href="tel:6158833261">Call (615) 883-3261</a>
+  <a class="m-email" href="mailto:lebanonroadanimalhospital@gmail.com">Email Office</a>
+</div>
+
+<script>
+  const bar = document.getElementById('mobileBar');
+  const toggleBar = () => bar && bar.classList.toggle('visible', window.scrollY > 180);
+  window.addEventListener('scroll', toggleBar, { passive: true });
+  toggleBar();
+</script>
+</body>
+</html>

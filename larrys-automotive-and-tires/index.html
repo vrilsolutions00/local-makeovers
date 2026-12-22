@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Larry's Automotive and Tires — Auto Repair &amp; Tire Shop in Clarksville, TN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F6F7F9;
+    --surface:#FFFFFF;
+    --dark:#13171E;
+    --dark-2:#1C222D;
+    --ink:#141923;
+    --muted:#525D6E;
+    --red:#C62828;
+    --red-dark:#A21E1E;
+    --red-soft:#FDECEC;
+    --line:rgba(20,25,35,.09);
+    --shadow:0 2px 10px rgba(20,25,35,.05);
+    --shadow-lg:0 20px 44px rgba(10,14,22,.16);
+    --radius:14px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'DM Sans',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.58;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  svg{display:block;flex-shrink:0}
+  a{color:inherit;text-decoration:none}
+  .container{width:100%;max-width:1180px;margin:0 auto;padding:0 24px}
+
+  .preview-bar{background:#0D1016;color:rgba(255,255,255,.86);font-size:13px;padding:9px 16px;text-align:center;border-bottom:1px solid rgba(255,255,255,.08)}
+  .preview-bar strong{color:#FFFFFF;font-weight:600}
+
+  header{position:sticky;top:0;z-index:40;background:rgba(19,23,30,.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.09);color:#FFFFFF}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand-mark{width:40px;height:40px;border-radius:10px;background:var(--red);display:grid;place-items:center;color:#FFFFFF}
+  .brand-name{font-family:'Space Grotesk',system-ui,sans-serif;font-size:19px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+  .brand-sub{display:block;font-size:12px;color:rgba(255,255,255,.68);margin-top:2px}
+  nav.desktop-nav{display:flex;align-items:center;gap:26px}
+  nav.desktop-nav a{font-size:14px;font-weight:600;color:rgba(255,255,255,.78);transition:color .18s}
+  nav.desktop-nav a:hover{color:#FFFFFF}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:14px;padding:11px 20px;border-radius:10px;transition:all .18s;white-space:nowrap;border:1px solid transparent}
+  .btn-red{background:var(--red);color:#FFFFFF;box-shadow:0 4px 14px rgba(198,40,40,.28)}
+  .btn-red:hover{background:var(--red-dark);transform:translateY(-1px)}
+  .btn-dark-ghost{background:rgba(255,255,255,.08);color:#FFFFFF;border-color:rgba(255,255,255,.18)}
+  .btn-dark-ghost:hover{background:rgba(255,255,255,.14)}
+
+  /* Hero */
+  .hero{background:linear-gradient(155deg,#13171E 0%,#1E2532 100%);color:#FFFFFF;padding:56px 0 68px;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:42px;align-items:center}
+  .hero-tag{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#FCA5A5;background:rgba(198,40,40,.18);border:1px solid rgba(252,165,165,.22);padding:6px 13px;border-radius:999px;margin-bottom:18px}
+  h1{font-family:'Space Grotesk',system-ui,sans-serif;font-size:clamp(36px,4.5vw,54px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px}
+  .hero p.lead{font-size:17px;color:rgba(255,255,255,.78);margin:0 0 28px;max-width:540px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+  .hero-strip{display:flex;flex-wrap:wrap;gap:18px;font-size:13.5px;color:rgba(255,255,255,.74);padding-top:20px;border-top:1px solid rgba(255,255,255,.12)}
+  .hero-strip span{display:inline-flex;align-items:center;gap:6px}
+
+  .shop-card{background:var(--dark-2);border:1px solid rgba(255,255,255,.11);border-radius:20px;padding:26px;box-shadow:var(--shadow-lg)}
+  .shop-svg{background:linear-gradient(145deg,#11151C,#232A38);border-radius:14px;padding:18px;margin-bottom:18px;border:1px solid rgba(255,255,255,.07)}
+  .shop-rows{display:grid;gap:12px}
+  .shop-row{display:flex;justify-content:space-between;gap:12px;font-size:14px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.08)}
+  .shop-row:last-child{border-bottom:0;padding-bottom:0}
+  .shop-row span:first-child{color:rgba(255,255,255,.65)}
+  .shop-row span:last-child{font-weight:600;color:#FFFFFF;text-align:right}
+
+  /* Sections */
+  section{padding:64px 0}
+  .section-white{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .section-head{max-width:640px;margin-bottom:36px}
+  .kicker{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+  h2{font-family:'Space Grotesk',system-ui,sans-serif;font-size:clamp(28px,3.2vw,38px);line-height:1.12;letter-spacing:-.02em;margin:0 0 10px}
+  .section-head p{margin:0;color:var(--muted)}
+
+  /* Services Grid */
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .svc-card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:transform .18s,box-shadow .18s}
+  .svc-card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+  .svc-icon{width:44px;height:44px;border-radius:11px;background:var(--red-soft);color:var(--red);display:grid;place-items:center;margin-bottom:16px}
+  .svc-card h3{font-family:'Space Grotesk',system-ui,sans-serif;font-size:19px;margin:0 0 8px}
+  .svc-card p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.55}
+
+  /* Trust Band */
+  .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .trust-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;box-shadow:var(--shadow)}
+  .trust-item strong{display:block;font-family:'Space Grotesk',system-ui,sans-serif;font-size:17px;margin-bottom:5px;color:var(--ink)}
+  .trust-item span{font-size:14px;color:var(--muted)}
+
+  /* Reviews */
+  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .review-card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+  .stars{display:flex;gap:3px;color:#D97706;margin-bottom:10px}
+  .review-card p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.6}
+  .reviewer{font-weight:700;font-size:14px;color:var(--ink)}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:26px}
+  .contact-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:32px;box-shadow:var(--shadow)}
+  .contact-list{display:grid;gap:16px;margin-top:20px}
+  .c-item strong{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+  .c-item a,.c-item span{font-size:16px;font-weight:600;color:var(--ink)}
+  .c-item a:hover{color:var(--red)}
+  .hours-dark{background:var(--dark);color:#FFFFFF;border-radius:18px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+  .hours-dark h3{font-family:'Space Grotesk',system-ui,sans-serif;font-size:24px;margin:0 0 14px}
+  .h-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:15px}
+  .h-row:last-of-type{border-bottom:0}
+  .h-row span:last-child{color:rgba(255,255,255,.78)}
+
+  footer{padding:34px 0 42px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+  .footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center}
+  .mobile-bar{display:none}
+
+  @media (max-width:1024px){
+    .hero-grid,.contact-grid{grid-template-columns:1fr}
+    .services-grid,.reviews-grid{grid-template-columns:repeat(2,1fr)}
+    .trust-grid{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:760px){
+    .container{padding:0 18px}
+    nav.desktop-nav{display:none}
+    .nav-inner{min-height:64px;padding:10px 0}
+    .brand-name{font-size:16px;line-height:1.15}
+    .brand-sub{display:none}
+    .hero-strip{gap:8px 16px}
+    .hero-strip .sep{display:none}
+    .btn{padding:9px 14px;font-size:13px}
+    .hero{padding:36px 0 48px}
+    .services-grid,.reviews-grid,.trust-grid{grid-template-columns:1fr}
+    section{padding:46px 0}
+    .contact-card,.hours-dark{padding:24px}
+    body{padding-bottom:76px}
+    .mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px;background:rgba(19,23,30,.97);backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.1);transform:translateY(110%);transition:transform .25s ease}
+    .mobile-bar.visible{transform:translateY(0)}
+    .mobile-bar a{display:flex;align-items:center;justify-content:center;padding:12px 10px;border-radius:10px;font-size:14px;font-weight:700}
+    .mobile-bar .m-call{background:var(--red);color:#FFFFFF}
+    .mobile-bar .m-email{background:rgba(255,255,255,.12);color:#FFFFFF}
+  }
+</style>
+</head>
+<body>
+<div class="preview-bar"><strong>Custom Homepage Redesign Preview</strong> — Prepared for Larry's Automotive and Tires (Clarksville, TN)</div>
+
+<header>
+  <div class="container nav-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="3" x2="12" y2="9"/><line x1="12" y1="15" x2="12" y2="21"/><line x1="3" y1="12" x2="9" y2="12"/><line x1="15" y1="12" x2="21" y2="12"/></svg>
+      </span>
+      <span>
+        <span class="brand-name">Larry's Automotive &amp; Tires</span>
+        <span class="brand-sub">420 Dover Rd · Clarksville, TN</span>
+      </span>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#why-larrys">Why Larry's</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Hours &amp; Location</a>
+    </nav>
+    <a class="btn btn-red" href="tel:9312660032">(931) 266-0032</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-tag">Locally Owned · Clarksville, TN</div>
+        <h1>Honest auto repair &amp; tire service on Dover Road.</h1>
+        <p class="lead">Built on a reputation of trust, upfront pricing, and fast, dependable workmanship. From diagnostics, brakes, and engine swaps to new tires, custom rims, and bring-your-own-parts installation.</p>
+        <div class="hero-actions">
+          <a class="btn btn-red" href="tel:9312660032">Call (931) 266-0032</a>
+          <a class="btn btn-dark-ghost" href="mailto:automotiveandtire@gmail.com">Email the Shop</a>
+        </div>
+        <div class="hero-strip">
+          <span>Mon–Fri 8 AM – 5 PM</span>
+          <span class="sep">·</span>
+          <span>Open Saturdays 8 AM – 1 PM</span>
+          <span class="sep">·</span>
+          <span>Bring Your Own Parts Welcome</span>
+        </div>
+      </div>
+
+      <div class="shop-card">
+        <div class="shop-svg" aria-hidden="true">
+          <svg viewBox="0 0 400 180" fill="none" xmlns="http://www.w3.org/2000/svg" width="100%">
+            <!-- Modern wheel & diagnostic motif -->
+            <circle cx="110" cy="90" r="62" fill="#181E29" stroke="#364152" stroke-width="10"/>
+            <circle cx="110" cy="90" r="40" fill="#232B3A" stroke="#C62828" stroke-width="3"/>
+            <circle cx="110" cy="90" r="14" fill="#C62828"/>
+            <line x1="110" y1="50" x2="110" y2="76" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+            <line x1="110" y1="104" x2="110" y2="130" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+            <line x1="70" y1="90" x2="96" y2="90" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+            <line x1="124" y1="90" x2="150" y2="90" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+            <!-- Service readout lines -->
+            <rect x="206" y="42" width="164" height="22" rx="6" fill="rgba(255,255,255,.08)"/>
+            <rect x="216" y="49" width="96" height="8" rx="4" fill="#C62828"/>
+            <rect x="206" y="78" width="164" height="22" rx="6" fill="rgba(255,255,255,.08)"/>
+            <rect x="216" y="85" width="128" height="8" rx="4" fill="#E2E8F0"/>
+            <rect x="206" y="114" width="164" height="22" rx="6" fill="rgba(255,255,255,.08)"/>
+            <rect x="216" y="121" width="110" height="8" rx="4" fill="#94A3B8"/>
+          </svg>
+        </div>
+        <div class="shop-rows">
+          <div class="shop-row"><span>Location</span><span>420 Dover Rd, Clarksville, TN 37042</span></div>
+          <div class="shop-row"><span>Phone</span><span>(931) 266-0032</span></div>
+          <div class="shop-row"><span>Email</span><span>automotiveandtire@gmail.com</span></div>
+          <div class="shop-row"><span>Saturday Hours</span><span>8:00 AM – 1:00 PM</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section-white">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Our Services</div>
+        <h2>Complete mechanical, tire &amp; custom installation care</h2>
+        <p>Comprehensive solutions for every car need, ensuring your vehicle runs at its best—whether it's routine maintenance or heavy-duty drivetrain repair.</p>
+      </div>
+      <div class="services-grid">
+        <article class="svc-card">
+          <div class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+          <h3>General Auto Repair</h3>
+          <p>From engine diagnostics to electrical issues, our mechanics handle repairs with precision and honesty to keep your vehicle running like new.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div>
+          <h3>Oil Change &amp; Maintenance</h3>
+          <p>Quick oil changes, fluid checks, and scheduled maintenance to protect your engine and keep you safely on Clarksville roads.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div>
+          <h3>Engines, Brakes &amp; Transmission</h3>
+          <p>From brake jobs and wheel hubs to engine swaps and full transmission rebuilds—heavy-duty repairs done right.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></div>
+          <h3>Tires &amp; Rims</h3>
+          <p>New tires, custom rims, and expert installation in one place—matched to your vehicle, driving style, and budget.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/></svg></div>
+          <h3>Audio Installation</h3>
+          <p>Upgrade your ride with stereos, speakers, amps, and subwoofers installed with clean wiring and professional precision.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+          <h3>Bring Your Own Parts</h3>
+          <p>Already have the parts? No problem. We'll install your customer-provided components with the same care and expertise as our own.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why-larrys">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Who We Are</div>
+        <h2>Clarksville's go-to shop for honest automotive care</h2>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-item"><strong>Locally Owned</strong><span>Independent Clarksville shop committed to keeping your vehicle—and your business—moving.</span></div>
+        <div class="trust-item"><strong>Upfront Pricing</strong><span>Straightforward estimates and clear communication before work begins.</span></div>
+        <div class="trust-item"><strong>BYO Parts Friendly</strong><span>Bring your own parts and let our technicians handle the installation cleanly.</span></div>
+        <div class="trust-item"><strong>Saturday Hours</strong><span>Open Saturdays 8 AM – 1 PM so you don't have to miss work for repairs.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="section-white">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">What Our Customers Say</div>
+        <h2>5-star feedback from Clarksville drivers</h2>
+      </div>
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div>
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"The owner is friendly, knowledgeable, and personable so please let's help his business grow! We need more businesses with integrity and morals here in Clarksville like Larry's Automotive and Tires!"</p>
+          </div>
+          <div class="reviewer">— Michael Miller</div>
+        </article>
+        <article class="review-card">
+          <div>
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"Great customer service, good and upfront pricing. Even noticed how the technicians took extra steps to make sure the customers were happy."</p>
+          </div>
+          <div class="reviewer">— Jay Cook</div>
+        </article>
+        <article class="review-card">
+          <div>
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"Came in for a wheel hub issue and they solved it that morning and for a fair price. They helped me out immensely. Thanks for your help!"</p>
+          </div>
+          <div class="reviewer">— Patrick Gorman</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="kicker">Book Your Service</div>
+          <h2>Stop by Dover Road or call today</h2>
+          <div class="contact-list">
+            <div class="c-item"><strong>Physical Address</strong><span>420 Dover Rd, Clarksville, TN 37042</span></div>
+            <div class="c-item"><strong>Phone</strong><a href="tel:9312660032">(931) 266-0032</a></div>
+            <div class="c-item"><strong>Email</strong><a href="mailto:automotiveandtire@gmail.com">automotiveandtire@gmail.com</a></div>
+          </div>
+        </div>
+        <div class="hours-dark">
+          <div>
+            <div class="kicker" style="color:#FCA5A5">Business Hours</div>
+            <h3>When the bays are open</h3>
+            <div class="h-row"><span>Monday – Friday</span><span>8:00 AM – 5:00 PM</span></div>
+            <div class="h-row"><span>Saturday</span><span>8:00 AM – 1:00 PM</span></div>
+            <div class="h-row"><span>Sunday</span><span>Closed</span></div>
+          </div>
+          <a class="btn btn-red" href="tel:9312660032" style="align-self:flex-start">Call (931) 266-0032</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div><strong>Larry's Automotive and Tires</strong> · 420 Dover Rd, Clarksville, TN 37042 · (931) 266-0032</div>
+    <div>Custom Homepage Redesign Preview — Prepared for Larry's Automotive and Tires</div>
+  </div>
+</footer>
+
+<div class="mobile-bar" id="mobileBar" aria-label="Quick contact actions">
+  <a class="m-call" href="tel:9312660032">Call (931) 266-0032</a>
+  <a class="m-email" href="mailto:automotiveandtire@gmail.com">Email Shop</a>
+</div>
+
+<script>
+  const bar = document.getElementById('mobileBar');
+  const toggleBar = () => bar && bar.classList.toggle('visible', window.scrollY > 180);
+  window.addEventListener('scroll', toggleBar, { passive: true });
+  toggleBar();
+</script>
+</body>
+</html>
