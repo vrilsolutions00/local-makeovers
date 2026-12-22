@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230B1F3A'/%3E%3Cpath d='M22 9L12 22h7l-1 9 10-13h-7l1-9z' fill='%23E25822'/%3E%3C/svg%3E">
+<title>CB Mechanical — Licensed HVAC, Plumbing, Gas &amp; Electrical in Middle TN (Homepage Redesign Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B1F3A; --navy-soft:#132D52; --cobalt:#1A56B0; --cobalt-soft:#EBF2FC;
+  --ember:#E25822; --ember-hover:#C94918; --ember-soft:#FDF1EC;
+  --bg:#F6F8FB; --surface:#FFFFFF; --ink:#102136; --muted:#52647A;
+  --line:rgba(11,31,58,.09);
+  --display:'Space Grotesk',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif;
+  --shadow:0 2px 8px rgba(11,31,58,.04), 0 16px 36px rgba(11,31,58,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--bg);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+svg{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+/* Preview banner */
+.preview-bar{background:var(--navy);color:rgba(255,255,255,.86);font-size:13px;padding:9px 16px;text-align:center}
+.preview-bar strong{color:#fff;font-weight:600}
+
+/* Header */
+header{position:sticky;top:0;z-index:40;background:rgba(246,248,251,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-name{font-family:var(--display);font-size:20px;font-weight:700;letter-spacing:-.02em;color:var(--navy);line-height:1.1}
+.brand-sub{font-size:12px;color:var(--muted);font-weight:500}
+nav{display:flex;align-items:center;gap:28px}
+nav a{font-size:14.5px;font-weight:500;color:var(--muted);transition:color .18s}
+nav a:hover{color:var(--navy)}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--ember);color:#fff;padding:11px 18px;border-radius:10px;font-size:14px;font-weight:600;transition:background .18s,transform .15s;white-space:nowrap}
+.nav-cta:hover{background:var(--ember-hover);transform:translateY(-1px)}
+
+/* Hero */
+.hero{padding:64px 0 72px;background:radial-gradient(circle at 85% 15%, rgba(26,86,176,.08), transparent 45%), var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--cobalt);background:var(--cobalt-soft);padding:6px 14px;border-radius:999px;margin-bottom:20px}
+.eyebrow-dot{width:8px;height:8px;border-radius:50%;background:var(--ember)}
+h1{font-family:var(--display);font-size:48px;line-height:1.08;letter-spacing:-.03em;color:var(--navy);margin:0 0 20px}
+.hero-lead{font-size:17.5px;color:var(--muted);max-width:540px;margin:0 0 28px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:32px}
+.btn-primary{display:inline-flex;align-items:center;gap:9px;background:var(--ember);color:#fff;padding:14px 24px;border-radius:10px;font-size:15.5px;font-weight:600;transition:background .18s,transform .15s}
+.btn-primary:hover{background:var(--ember-hover);transform:translateY(-1px)}
+.btn-secondary{display:inline-flex;align-items:center;gap:9px;background:var(--surface);color:var(--navy);padding:14px 22px;border-radius:10px;font-size:15.5px;font-weight:600;border:1px solid var(--line);transition:border-color .18s,background .18s}
+.btn-secondary:hover{border-color:rgba(11,31,58,.24);background:#fff}
+.trust-strip{display:flex;flex-wrap:wrap;gap:20px;padding-top:24px;border-top:1px solid var(--line)}
+.trust-item{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--navy)}
+.trust-item svg{color:var(--cobalt);flex-shrink:0}
+
+/* Hero Visual Card */
+.hero-card{background:var(--surface);border-radius:18px;padding:28px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.hc-title{font-family:var(--display);font-size:16px;font-weight:700;color:var(--navy)}
+.hc-badge{font-size:12px;font-weight:600;color:var(--ember);background:var(--ember-soft);padding:5px 11px;border-radius:999px;white-space:nowrap}
+.trade-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:20px}
+.trade-tile{background:var(--bg);border-radius:12px;padding:16px;display:flex;align-items:flex-start;gap:12px}
+.trade-icon{width:38px;height:38px;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;color:var(--cobalt);flex-shrink:0;box-shadow:0 2px 6px rgba(11,31,58,.06)}
+.trade-tile h3{font-family:var(--display);font-size:15px;margin:0 0 3px;color:var(--navy)}
+.trade-tile p{font-size:12.5px;color:var(--muted);margin:0;line-height:1.4}
+.hc-footer{background:var(--navy);color:#fff;border-radius:12px;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hc-footer-label{font-size:12px;color:rgba(255,255,255,.72);display:block}
+.hc-footer-phone{font-family:var(--display);font-size:19px;font-weight:700;color:#fff}
+.hc-footer-pill{font-size:12.5px;font-weight:600;background:rgba(255,255,255,.12);padding:7px 12px;border-radius:8px;white-space:nowrap}
+
+/* Sections */
+section{padding:72px 0}
+.sec-white{background:var(--surface)}
+.sec-head{max-width:640px;margin-bottom:40px}
+.sec-kicker{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cobalt);margin-bottom:8px}
+h2{font-family:var(--display);font-size:34px;line-height:1.15;letter-spacing:-.025em;color:var(--navy);margin:0 0 12px}
+.sec-lead{font-size:16.5px;color:var(--muted);margin:0}
+
+/* Services Grid */
+.services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.svc-card{background:var(--bg);border-radius:16px;padding:28px;border:1px solid var(--line);transition:transform .18s,box-shadow .18s}
+.svc-card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.svc-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.svc-title{display:flex;align-items:center;gap:12px}
+.svc-ico{width:42px;height:42px;border-radius:11px;background:var(--surface);color:var(--cobalt);display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(11,31,58,.05)}
+.svc-card h3{font-family:var(--display);font-size:21px;margin:0;color:var(--navy)}
+.svc-tag{font-size:12px;font-weight:600;color:var(--muted);background:var(--surface);padding:4px 10px;border-radius:999px;border:1px solid var(--line)}
+.svc-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}
+.svc-list li{font-size:14.5px;color:var(--ink);display:flex;align-items:flex-start;gap:8px}
+.svc-list li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ember);margin-top:9px;flex-shrink:0}
+
+/* Why + Areas */
+.split-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+.panel{background:var(--surface);border-radius:16px;padding:32px;border:1px solid var(--line);box-shadow:0 2px 10px rgba(11,31,58,.03)}
+.panel h3{font-family:var(--display);font-size:22px;color:var(--navy);margin:0 0 12px}
+.panel p{color:var(--muted);margin:0 0 20px;font-size:15.5px}
+.pillar-list{display:grid;gap:12px}
+.pillar{display:flex;align-items:flex-start;gap:12px;padding:12px 14px;background:var(--bg);border-radius:10px}
+.pillar svg{color:var(--cobalt);margin-top:2px;flex-shrink:0}
+.pillar strong{display:block;font-size:14.5px;color:var(--navy)}
+.pillar span{font-size:13.5px;color:var(--muted)}
+.area-chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{background:var(--bg);color:var(--navy);font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px;border:1px solid var(--line)}
+
+/* Reviews */
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.rev-card{background:var(--bg);border-radius:16px;padding:28px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between}
+.rev-tag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--ember);margin-bottom:10px}
+.rev-quote{font-size:15px;color:var(--ink);margin:0 0 20px;line-height:1.65}
+.rev-author{font-weight:700;font-size:14.5px;color:var(--navy)}
+.rev-role{font-size:13px;color:var(--muted)}
+
+/* CTA Band */
+.cta-band{background:var(--navy);color:#fff;border-radius:20px;padding:48px 44px;display:flex;align-items:center;justify-content:space-between;gap:32px}
+.cta-band h2{color:#fff;margin:0 0 10px;font-size:32px}
+.cta-band p{color:rgba(255,255,255,.78);margin:0;max-width:560px}
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px;flex-shrink:0}
+.btn-light{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);color:#fff;padding:14px 20px;border-radius:10px;font-size:15px;font-weight:600;border:1px solid rgba(255,255,255,.18);transition:background .18s}
+.btn-light:hover{background:rgba(255,255,255,.2)}
+
+/* Footer */
+footer{padding:40px 0 48px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.foot-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.foot-preview{margin-top:18px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+
+/* Mobile sticky bar */
+.cta-short{display:none}
+.mobile-bar{display:none}
+
+@media(max-width:960px){
+  .hero-grid,.services-grid,.split-grid,.reviews-grid{grid-template-columns:1fr}
+  .cta-band{flex-direction:column;align-items:flex-start;padding:36px 28px}
+  h1{font-size:38px}
+  nav{display:none}
+}
+@media(max-width:640px){
+  .wrap{padding:0 20px}
+  .nav-row{height:66px;gap:12px}
+  .brand{min-width:0;flex-shrink:1;gap:10px}
+  .brand svg{width:34px;height:34px;flex-shrink:0}
+  .brand-name{font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .brand-sub{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .nav-cta{padding:9px 13px;font-size:13.5px;flex-shrink:0}
+  .cta-num{display:none}
+  .cta-short{display:inline}
+  .hero{padding:40px 0 48px}
+  section{padding:52px 0}
+  h1{font-size:32px}
+  h2{font-size:27px}
+  .trade-grid,.svc-list{grid-template-columns:1fr}
+  .hc-footer{flex-direction:column;align-items:flex-start}
+  body{padding-bottom:76px}
+  .mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(11,31,58,.08);transform:translateY(110%);transition:transform .24s ease}
+  .mobile-bar.show{transform:translateY(0)}
+  .mobile-bar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:10px;font-size:14.5px;font-weight:600}
+  .mb-call{background:var(--ember);color:#fff}
+  .mb-email{background:var(--navy);color:#fff}
+}
+</style>
+</head>
+<body>
+<div class="preview-bar"><strong>Custom Homepage Redesign Preview</strong> — Prepared for CB Mechanical (Nashville &amp; Middle TN)</div>
+
+<header>
+  <div class="wrap nav-row">
+    <a href="#" class="brand">
+      <svg width="38" height="38" viewBox="0 0 38 38" fill="none" aria-hidden="true">
+        <rect width="38" height="38" rx="10" fill="#0B1F3A"/>
+        <path d="M9 19L19 10L29 19V29H22V23H16V29H9V19Z" fill="#1A56B0" fill-opacity=".55"/>
+        <path d="M21 9L13 20H19L17 29L26 17H20L21 9Z" fill="#E25822"/>
+      </svg>
+      <div>
+        <div class="brand-name">CB Mechanical</div>
+        <div class="brand-sub">CMC Mechanical Licensed · Middle TN</div>
+      </div>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#why">Why CB Mechanical</a>
+      <a href="#areas">Service Areas</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
+    <a href="tel:2059668432" class="nav-cta">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="cta-num">(205) 966-8432
+    </span><span class="cta-short">Call</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><span class="eyebrow-dot"></span>24/7 Emergency Service · Residential &amp; Commercial</div>
+        <h1>One licensed team for HVAC, plumbing, gas &amp; electrical.</h1>
+        <p class="hero-lead">CMC Mechanical licensed expertise serving homes and businesses across Nashville and Middle Tennessee — with complete system installs, dependable repairs, and preventive maintenance agreements.</p>
+        <div class="hero-actions">
+          <a href="tel:2059668432" class="btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call 24/7: (205) 966-8432
+          </a>
+          <a href="mailto:cbmechanicaltn@gmail.com?subject=Service%20Request%20-%20CB%20Mechanical" class="btn-secondary">
+            Request Service by Email
+          </a>
+        </div>
+        <div class="trust-strip">
+          <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>CMC Mechanical Licensed</div>
+          <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Always On Time</div>
+          <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Insured &amp; Bonded</div>
+        </div>
+      </div>
+
+      <div class="hero-card" aria-label="CB Mechanical multi-trade overview">
+        <div class="hero-card-top">
+          <div class="hc-title">Multi-Trade Mechanical Contracting</div>
+          <span class="hc-badge">24/7 Emergency</span>
+        </div>
+        <div class="trade-grid">
+          <div class="trade-tile">
+            <div class="trade-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93 4.93 19.07"/></svg></div>
+            <div><h3>HVAC Systems</h3><p>Residential &amp; commercial installs, repairs &amp; maintenance</p></div>
+          </div>
+          <div class="trade-tile">
+            <div class="trade-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div>
+            <div><h3>Plumbing &amp; Gas</h3><p>Tankless heaters, filtration, drains &amp; gas lines</p></div>
+          </div>
+          <div class="trade-tile">
+            <div class="trade-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+            <div><h3>Electrical</h3><p>Wiring, EV chargers, generators &amp; surge protection</p></div>
+          </div>
+          <div class="trade-tile">
+            <div class="trade-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="4" y1="10" x2="20" y2="10"/><line x1="8" y1="6" x2="8.01" y2="6"/></svg></div>
+            <div><h3>Appliance Repair</h3><p>All brands, home units &amp; commercial walk-ins</p></div>
+          </div>
+        </div>
+        <div class="hc-footer">
+          <div>
+            <span class="hc-footer-label">Direct Dispatch · Greater Nashville</span>
+            <a href="tel:2059668432" class="hc-footer-phone">205-966-8432</a>
+          </div>
+          <a href="mailto:cbmechanicaltn@gmail.com" class="hc-footer-pill">cbmechanicaltn@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="sec-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Full-Scope Services</div>
+        <h2>Every major system in your home or business, handled right.</h2>
+        <p class="sec-lead">Instead of juggling four separate contractors, call one CMC Mechanical licensed team built for fast diagnostics and clean workmanship.</p>
+      </div>
+      <div class="services-grid">
+        <div class="svc-card">
+          <div class="svc-head">
+            <div class="svc-title">
+              <div class="svc-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93 4.93 19.07"/></svg></div>
+              <h3>HVAC</h3>
+            </div>
+            <span class="svc-tag">Residential &amp; Commercial</span>
+          </div>
+          <ul class="svc-list">
+            <li>Complete System Installs</li>
+            <li>Service &amp; Repairs</li>
+            <li>Maintenance Agreements</li>
+            <li>24/7 Emergency Calls</li>
+          </ul>
+        </div>
+
+        <div class="svc-card">
+          <div class="svc-head">
+            <div class="svc-title">
+              <div class="svc-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div>
+              <h3>Plumbing &amp; Gas Lines</h3>
+            </div>
+            <span class="svc-tag">Residential</span>
+          </div>
+          <ul class="svc-list">
+            <li>Whole Home Filtration</li>
+            <li>Water Heaters &amp; Tankless</li>
+            <li>Plumbing Fixture Installs</li>
+            <li>Drain Cleaning &amp; Repairs</li>
+            <li>Gas Line Install &amp; Repairs</li>
+            <li>Maintenance Agreements</li>
+          </ul>
+        </div>
+
+        <div class="svc-card">
+          <div class="svc-head">
+            <div class="svc-title">
+              <div class="svc-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+              <h3>Electrical</h3>
+            </div>
+            <span class="svc-tag">Residential</span>
+          </div>
+          <ul class="svc-list">
+            <li>Complete Wiring Systems</li>
+            <li>Electric Vehicle Chargers</li>
+            <li>Generators</li>
+            <li>Surge Protectors</li>
+            <li>Light Fixtures, Outlets &amp; Plugs</li>
+            <li>Troubleshooting</li>
+          </ul>
+        </div>
+
+        <div class="svc-card">
+          <div class="svc-head">
+            <div class="svc-title">
+              <div class="svc-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="4" y1="10" x2="20" y2="10"/></svg></div>
+              <h3>Appliance Repair</h3>
+            </div>
+            <span class="svc-tag">All Brands · Home &amp; Commercial</span>
+          </div>
+          <ul class="svc-list">
+            <li>Refrigerators</li>
+            <li>Stoves &amp; Ranges</li>
+            <li>Dishwashers</li>
+            <li>Washers &amp; Dryers</li>
+            <li>Commercial Walk-Ins</li>
+            <li>Commercial Reach-Ins</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap split-grid">
+      <div class="panel">
+        <div class="sec-kicker">Why Choose CB Mechanical</div>
+        <h3>Priority service, honest pricing, and on-time arrival.</h3>
+        <p>At CB Mechanical, we take pride in delivering highest-priority service to homeowners and commercial clients across Greater Tennessee — professional, knowledgeable, and always on time.</p>
+        <div class="pillar-list">
+          <div class="pillar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <div><strong>Licensed, Insured &amp; Bonded</strong><span>CMC Mechanical license covering HVAC, plumbing, gas, and electrical work.</span></div>
+          </div>
+          <div class="pillar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <div><strong>24/7 Emergency Response</strong><span>Fast help when heating, cooling, plumbing, or power can't wait until morning.</span></div>
+          </div>
+          <div class="pillar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>
+            <div><strong>Small Business Fair Pricing</strong><span>Direct communication and educational guidance without big-company markups.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="areas" class="panel">
+        <div class="sec-kicker">Coverage Across Middle Tennessee</div>
+        <h3>Serving Nashville and surrounding communities.</h3>
+        <p>Residential and commercial service calls dispatched across Davidson, Wilson, Sumner, Williamson, and Rutherford counties.</p>
+        <div class="area-chips">
+          <span class="chip">Nashville</span>
+          <span class="chip">Mount Juliet</span>
+          <span class="chip">Hermitage</span>
+          <span class="chip">Donelson</span>
+          <span class="chip">Brentwood</span>
+          <span class="chip">Franklin</span>
+          <span class="chip">Hendersonville</span>
+          <span class="chip">Gallatin</span>
+          <span class="chip">Lebanon</span>
+          <span class="chip">Nolensville</span>
+          <span class="chip">Murfreesboro</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="sec-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Client Reviews</div>
+        <h2>Trusted by Nashville homeowners and local Realtors.</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="rev-card">
+          <div>
+            <div class="rev-tag">Professional</div>
+            <p class="rev-quote">"As a local Realtor I constantly have clients that need services and to be able to call one person that is licensed in plumbing, electrical, and HVACs is a dream come true! Clint is professional and educational in helping my clients... He's a one stop shop in major components of your home."</p>
+          </div>
+          <div>
+            <div class="rev-author">Cayla Cook</div>
+            <div class="rev-role">Local Realtor</div>
+          </div>
+        </div>
+        <div class="rev-card">
+          <div>
+            <div class="rev-tag">Fair Pricing</div>
+            <p class="rev-quote">"I would highly recommend Clint over all the major plumbing companies in Nashville. He's responsive, does great work and is small business with fair pricing."</p>
+          </div>
+          <div>
+            <div class="rev-author">Sheri Vaughan</div>
+            <div class="rev-role">Nashville Client</div>
+          </div>
+        </div>
+        <div class="rev-card">
+          <div>
+            <div class="rev-tag">A True Pro</div>
+            <p class="rev-quote">"You can always count on Clint for exceptional home repair. Knowledgeable, skilled, hard-working, and honest — a true pro. I highly recommend them for all your HVAC, plumbing or other needs."</p>
+          </div>
+          <div>
+            <div class="rev-author">D. Seitz</div>
+            <div class="rev-role">Middle TN Client</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>Need service for your home or business?</h2>
+          <p>Call anytime for 24/7 emergency dispatch or email us to schedule an install, repair, or maintenance agreement.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="tel:2059668432" class="btn-primary">Call (205) 966-8432</a>
+          <a href="mailto:cbmechanicaltn@gmail.com" class="btn-light">Email cbmechanicaltn@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <div><strong style="color:var(--navy)">CB Mechanical</strong> · CMC Mechanical License · Insured &amp; Bonded · Serving the Nashville, TN Area</div>
+      <div><a href="tel:2059668432">(205) 966-8432</a> · <a href="mailto:cbmechanicaltn@gmail.com">cbmechanicaltn@gmail.com</a></div>
+    </div>
+    <div class="foot-preview">Custom Homepage Redesign Preview — Prepared exclusively for CB Mechanical using verified information from cbmechanicaltn.com.</div>
+  </div>
+</footer>
+
+<div class="mobile-bar" id="mobileBar">
+  <a href="tel:2059668432" class="mb-call">Call (205) 966-8432</a>
+  <a href="mailto:cbmechanicaltn@gmail.com" class="mb-email">Email Us</a>
+</div>
+<script>
+const bar = document.getElementById('mobileBar');
+const onScroll = () => bar.classList.toggle('show', window.scrollY > 260);
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+</script>
+</body>
+</html>

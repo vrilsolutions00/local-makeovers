@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%2315181E'/%3E%3Ccircle cx='20' cy='20' r='10' stroke='%23C42029' stroke-width='3.5' fill='none'/%3E%3Ccircle cx='20' cy='20' r='3.5' fill='%23FFFFFF'/%3E%3C/svg%3E">
+<title>Hendersonville Muffler &amp; Brakes — Full-Service Auto Repair in Hendersonville, TN (Homepage Redesign Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --charcoal:#15181E; --charcoal-2:#232833; --crimson:#C42029; --crimson-hover:#A51921; --crimson-soft:#FDEEEF;
+  --bg:#F6F6F4; --surface:#FFFFFF; --ink:#171B22; --muted:#57606E;
+  --line:rgba(21,24,30,.09);
+  --display:'Outfit',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif;
+  --shadow:0 2px 8px rgba(21,24,30,.04), 0 18px 40px rgba(21,24,30,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--bg);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+svg{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+/* Preview bar */
+.preview-bar{background:var(--charcoal);color:rgba(255,255,255,.86);font-size:13px;padding:9px 16px;text-align:center}
+.preview-bar strong{color:#fff;font-weight:600}
+
+/* Header */
+header{position:sticky;top:0;z-index:40;background:rgba(246,246,244,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-name{font-family:var(--display);font-size:20px;font-weight:700;letter-spacing:-.02em;color:var(--charcoal);line-height:1.1}
+.brand-sub{font-size:12px;color:var(--muted);font-weight:500}
+nav{display:flex;align-items:center;gap:28px}
+nav a{font-size:14.5px;font-weight:500;color:var(--muted);transition:color .18s}
+nav a:hover{color:var(--charcoal)}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--crimson);color:#fff;padding:11px 18px;border-radius:10px;font-size:14px;font-weight:600;transition:background .18s,transform .15s;white-space:nowrap}
+.nav-cta:hover{background:var(--crimson-hover);transform:translateY(-1px)}
+
+/* Hero */
+.hero{padding:64px 0 72px;background:radial-gradient(circle at 86% 18%, rgba(196,32,41,.07), transparent 44%), var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--crimson);background:var(--crimson-soft);padding:6px 14px;border-radius:999px;margin-bottom:20px}
+h1{font-family:var(--display);font-size:48px;line-height:1.07;letter-spacing:-.03em;color:var(--charcoal);margin:0 0 20px}
+.hero-lead{font-size:17px;color:var(--muted);max-width:540px;margin:0 0 28px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:28px}
+.btn-primary{display:inline-flex;align-items:center;gap:9px;background:var(--crimson);color:#fff;padding:14px 24px;border-radius:10px;font-size:15.5px;font-weight:600;transition:background .18s,transform .15s}
+.btn-primary:hover{background:var(--crimson-hover);transform:translateY(-1px)}
+.btn-secondary{display:inline-flex;align-items:center;gap:9px;background:var(--surface);color:var(--charcoal);padding:14px 22px;border-radius:10px;font-size:15.5px;font-weight:600;border:1px solid var(--line);transition:border-color .18s}
+.btn-secondary:hover{border-color:rgba(21,24,30,.28)}
+.info-strip{display:flex;flex-wrap:wrap;gap:22px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.info-strip strong{color:var(--charcoal)}
+
+/* Inspection Card */
+.shop-card{background:var(--surface);border-radius:20px;padding:30px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.sc-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.sc-title{font-family:var(--display);font-size:18px;font-weight:700;color:var(--charcoal)}
+.sc-badge{font-size:12px;font-weight:700;color:var(--crimson);background:var(--crimson-soft);padding:5px 11px;border-radius:999px;white-space:nowrap}
+.offer-box{background:var(--charcoal);color:#fff;border-radius:14px;padding:20px 22px;margin-bottom:18px}
+.offer-kicker{font-size:11.5px;text-transform:uppercase;letter-spacing:.1em;color:#F38B90;font-weight:700;margin-bottom:6px}
+.offer-box h3{font-family:var(--display);font-size:22px;margin:0 0 6px}
+.offer-box p{margin:0;font-size:14px;color:rgba(255,255,255,.8)}
+.promise-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+.promise{background:var(--bg);border-radius:12px;padding:14px}
+.promise strong{display:block;font-family:var(--display);font-size:15px;color:var(--charcoal);margin-bottom:3px}
+.promise span{font-size:13px;color:var(--muted);line-height:1.4;display:block}
+.sc-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;color:var(--muted)}
+.sc-foot strong{color:var(--charcoal)}
+
+/* Sections */
+section{padding:72px 0}
+.sec-white{background:var(--surface)}
+.sec-head{max-width:650px;margin-bottom:40px}
+.sec-kicker{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--crimson);margin-bottom:8px}
+h2{font-family:var(--display);font-size:35px;line-height:1.14;letter-spacing:-.025em;color:var(--charcoal);margin:0 0 12px}
+.sec-lead{font-size:16.5px;color:var(--muted);margin:0}
+
+/* Featured Services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:28px}
+.svc-card{background:var(--bg);border-radius:16px;padding:26px;border:1px solid var(--line);transition:transform .18s,box-shadow .18s}
+.svc-card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.svc-ico{width:42px;height:42px;border-radius:11px;background:var(--surface);color:var(--crimson);display:flex;align-items:center;justify-content:center;margin-bottom:16px;box-shadow:0 2px 6px rgba(21,24,30,.05)}
+.svc-card h3{font-family:var(--display);font-size:19px;margin:0 0 8px;color:var(--charcoal)}
+.svc-card p{font-size:14.5px;color:var(--muted);margin:0}
+
+.more-box{background:var(--bg);border-radius:16px;padding:24px 28px;border:1px solid var(--line)}
+.more-title{font-family:var(--display);font-size:16px;font-weight:700;color:var(--charcoal);margin:0 0 14px}
+.more-chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{background:var(--surface);color:var(--charcoal);font-size:13.5px;font-weight:500;padding:7px 13px;border-radius:999px;border:1px solid var(--line)}
+
+/* Process */
+.steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step-card{background:var(--surface);border-radius:16px;padding:24px;border:1px solid var(--line)}
+.step-num{font-family:var(--display);font-size:28px;font-weight:700;color:var(--crimson);margin-bottom:10px;line-height:1}
+.step-card h3{font-family:var(--display);font-size:17px;margin:0 0 6px;color:var(--charcoal)}
+.step-card p{font-size:14px;color:var(--muted);margin:0}
+
+/* Reviews */
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev-card{background:var(--bg);border-radius:16px;padding:28px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between}
+.rev-stars{color:var(--crimson);font-size:14px;letter-spacing:.12em;margin-bottom:12px}
+.rev-quote{font-size:15px;color:var(--ink);margin:0 0 18px}
+.rev-author{font-weight:700;font-size:14.5px;color:var(--charcoal)}
+.rev-city{font-size:13px;color:var(--muted)}
+
+/* CTA Band */
+.cta-band{background:var(--charcoal);color:#fff;border-radius:20px;padding:46px 42px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.cta-band h2{color:#fff;margin:0 0 8px;font-size:32px}
+.cta-band p{color:rgba(255,255,255,.78);margin:0;max-width:540px}
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px;flex-shrink:0}
+.btn-ghost{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.11);color:#fff;padding:14px 20px;border-radius:10px;font-size:15px;font-weight:600;border:1px solid rgba(255,255,255,.18)}
+
+/* Footer */
+footer{padding:40px 0 48px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.foot-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+.foot-preview{margin-top:18px;padding-top:18px;border-top:1px solid var(--line);font-size:13px}
+
+.cta-short{display:none}
+.mobile-bar{display:none}
+
+@media(max-width:960px){
+  .hero-grid,.svc-grid,.rev-grid{grid-template-columns:1fr}
+  .steps-grid{grid-template-columns:1fr 1fr}
+  .cta-band{flex-direction:column;align-items:flex-start;padding:34px 26px}
+  h1{font-size:38px}
+  nav{display:none}
+}
+@media(max-width:640px){
+  .wrap{padding:0 20px}
+  .nav-row{height:66px;gap:12px}
+  .brand{min-width:0;flex-shrink:1;gap:10px}
+  .brand svg{width:34px;height:34px;flex-shrink:0}
+  .brand-name{font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .brand-sub{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .nav-cta{padding:9px 13px;font-size:13.5px;flex-shrink:0}
+  .cta-num{display:none}
+  .cta-short{display:inline}
+  .hero{padding:40px 0 48px}
+  section{padding:52px 0}
+  h1{font-size:32px}
+  h2{font-size:27px}
+  .promise-grid,.steps-grid{grid-template-columns:1fr}
+  .sc-foot{flex-direction:column;align-items:flex-start}
+  body{padding-bottom:76px}
+  .mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(21,24,30,.08);transform:translateY(110%);transition:transform .24s ease}
+  .mobile-bar.show{transform:translateY(0)}
+  .mobile-bar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:10px;font-size:14.5px;font-weight:600}
+  .mb-call{background:var(--crimson);color:#fff}
+  .mb-email{background:var(--charcoal);color:#fff}
+}
+</style>
+</head>
+<body>
+<div class="preview-bar"><strong>Custom Homepage Redesign Preview</strong> — Prepared for Hendersonville Muffler &amp; Brakes</div>
+
+<header>
+  <div class="wrap nav-row">
+    <a href="#" class="brand">
+      <svg width="38" height="38" viewBox="0 0 38 38" fill="none" aria-hidden="true">
+        <rect width="38" height="38" rx="10" fill="#15181E"/>
+        <circle cx="19" cy="19" r="9.5" stroke="#C42029" stroke-width="3"/>
+        <circle cx="19" cy="19" r="3" fill="#FFFFFF"/>
+        <path d="M19 9.5V13M19 25V28.5M9.5 19H13M25 19H28.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <div class="brand-name">Hendersonville Muffler &amp; Brakes</div>
+        <div class="brand-sub">531 W Main St · Hendersonville, TN</div>
+      </div>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#process">How It Works</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Hours &amp; Location</a>
+    </nav>
+    <a href="tel:6158221455" class="nav-cta">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="cta-num">(615) 822-1455
+    </span><span class="cta-short">Call</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Over 12 Years of Quality Auto Repair · Hendersonville</div>
+        <h1>Honest brakes, exhaust &amp; full-service auto repair.</h1>
+        <p class="hero-lead">Fast, reliable diagnostics and repair on West Main Street — backed by upfront estimates, OEM factory parts warranty, and a no-charge start, stop, and steering inspection.</p>
+        <div class="hero-actions">
+          <a href="tel:6158221455" class="btn-primary">Schedule Service · (615) 822-1455</a>
+          <a href="mailto:hvillemuffler@gmail.com?subject=Appointment%20Request%20-%20Hendersonville%20Muffler%20%26%20Brakes" class="btn-secondary">Email for a Quote</a>
+        </div>
+        <div class="info-strip">
+          <span><strong>Hours:</strong> Mon–Fri 7:30 AM – 4:00 PM</span>
+          <span><strong>Address:</strong> 531 W Main St, Hendersonville</span>
+        </div>
+      </div>
+
+      <div class="shop-card">
+        <div class="sc-top">
+          <div class="sc-title">Multi-Point Vehicle Inspection</div>
+          <span class="sc-badge">No Charge</span>
+        </div>
+        <div class="offer-box">
+          <div class="offer-kicker">Complimentary Safety Check</div>
+          <h3>Start, Stop &amp; Steering Check</h3>
+          <p>Bring your vehicle in for a no-charge inspection of your battery, brakes, and steering components with clear, upfront pricing before any work begins.</p>
+        </div>
+        <div class="promise-grid">
+          <div class="promise">
+            <strong>Fair, Upfront Pricing</strong>
+            <span>Transparent estimates before we turn a wrench.</span>
+          </div>
+          <div class="promise">
+            <strong>OEM Factory Parts</strong>
+            <span>Backed by OEM factory parts warranty for peace of mind.</span>
+          </div>
+        </div>
+        <div class="sc-foot">
+          <span><strong>Mon–Fri:</strong> 7:30 AM – 4:00 PM</span>
+          <span>Closed Saturday &amp; Sunday</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="sec-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Full-Service Auto Repair</div>
+        <h2>Complete maintenance and repair under one roof.</h2>
+        <p class="sec-lead">Whether your check-engine light just turned on or you need routine brakes, oil, or tires, we diagnose accurately and get you back on the road quickly.</p>
+      </div>
+
+      <div class="svc-grid">
+        <div class="svc-card">
+          <div class="svc-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div>
+          <h3>Brakes &amp; Exhaust</h3>
+          <p>Brake repair and replacement, pads, rotors, and muffler service to keep your stopping power safe and quiet.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+          <h3>Engine &amp; Diagnostics</h3>
+          <p>Modern diagnostic equipment to pinpoint check-engine lights, sensors, and full engine repair or replacement.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div>
+          <h3>Oil, Lube &amp; Filters</h3>
+          <p>Routine oil changes, filter swaps, and manufacturer-recommended maintenance for long engine life.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg></div>
+          <h3>Tires &amp; Steering</h3>
+          <p>Tire repair and replacement, rack and pinion maintenance, and power steering pump service.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></div>
+          <h3>Transmission Service</h3>
+          <p>Transmission filter and fluid service and replacement for smooth shifting and long-term reliability.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+          <h3>Batteries, A/C &amp; Cooling</h3>
+          <p>Battery testing and replacement, alternators, starters, A/C repair, radiators, and water pumps.</p>
+        </div>
+      </div>
+
+      <div class="more-box">
+        <div class="more-title">Additional Services We Offer</div>
+        <div class="more-chips">
+          <span class="chip">Air Conditioning (A/C) Repair</span>
+          <span class="chip">Alternator Replacement</span>
+          <span class="chip">Starter Replacement</span>
+          <span class="chip">Water Pump Replacement</span>
+          <span class="chip">Radiator Flush Service</span>
+          <span class="chip">Heater Core Replacement</span>
+          <span class="chip">Oxygen Sensor Replacement</span>
+          <span class="chip">Rack &amp; Pinion Maintenance</span>
+          <span class="chip">Manufacturer Recommended Service</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Simple &amp; Straightforward</div>
+        <h2>How service works at our shop.</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h3>Choose Your Service</h3>
+          <p>Tell us what your car is doing or which maintenance item you need.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h3>Make an Appointment</h3>
+          <p>Call (615) 822-1455 or email us to pick a convenient weekday drop-off.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h3>We Repair Your Vehicle</h3>
+          <p>Upfront estimate first, then fast, dependable work by experienced mechanics.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">04</div>
+          <h3>Pick Up Your Keys</h3>
+          <p>Drive away with confidence and OEM factory parts warranty coverage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="sec-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">What Our Customers Say</div>
+        <h2>Trusted by Sumner County drivers.</h2>
+      </div>
+      <div class="rev-grid">
+        <div class="rev-card">
+          <div>
+            <div class="rev-stars">★★★★★</div>
+            <p class="rev-quote">"Great prices &amp; fantastic customer service! I was blown away with the price and service I got with the installation of my new engine install from Hendersonville Muffler and Brakes. Great people to deal with."</p>
+          </div>
+          <div>
+            <div class="rev-author">David Gray</div>
+            <div class="rev-city">Hendersonville, TN</div>
+          </div>
+        </div>
+        <div class="rev-card">
+          <div>
+            <div class="rev-stars">★★★★★</div>
+            <p class="rev-quote">"Good service — got me in quick and had a fair price, great attitude."</p>
+          </div>
+          <div>
+            <div class="rev-author">Kelly R.</div>
+            <div class="rev-city">Gallatin, TN</div>
+          </div>
+        </div>
+        <div class="rev-card">
+          <div>
+            <div class="rev-stars">★★★★★</div>
+            <p class="rev-quote">"Repair was quick and painless. Dropped off by a friend, came back 1 hour later and my car was ready. Great service."</p>
+          </div>
+          <div>
+            <div class="rev-author">Jenny F.</div>
+            <div class="rev-city">Hendersonville, TN</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>Need brakes, exhaust, or a diagnostic check?</h2>
+          <p>Visit us at 531 W Main St in Hendersonville (Mon–Fri, 7:30 AM – 4:00 PM) or call now to schedule your appointment.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="tel:6158221455" class="btn-primary">Call (615) 822-1455</a>
+          <a href="mailto:hvillemuffler@gmail.com" class="btn-ghost">Email hvillemuffler@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <div><strong style="color:var(--charcoal)">Hendersonville Muffler &amp; Brakes</strong> · 531 W Main St, Hendersonville, TN 37075 · Mon–Fri 7:30 AM – 4:00 PM</div>
+      <div><a href="tel:6158221455">(615) 822-1455</a> · <a href="mailto:hvillemuffler@gmail.com">hvillemuffler@gmail.com</a></div>
+    </div>
+    <div class="foot-preview">Custom Homepage Redesign Preview — Prepared exclusively for Hendersonville Muffler &amp; Brakes using verified information from hendersonvillemufflerandbrakes.com.</div>
+  </div>
+</footer>
+
+<div class="mobile-bar" id="mobileBar">
+  <a href="tel:6158221455" class="mb-call">Call (615) 822-1455</a>
+  <a href="mailto:hvillemuffler@gmail.com" class="mb-email">Email Shop</a>
+</div>
+<script>
+const bar = document.getElementById('mobileBar');
+const onScroll = () => bar.classList.toggle('show', window.scrollY > 260);
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+</script>
+</body>
+</html>

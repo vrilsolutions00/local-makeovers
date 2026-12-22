@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23163832'/%3E%3Ccircle cx='20' cy='10' r='2.5' fill='%238BC37A'/%3E%3Ccircle cx='20' cy='17' r='3.5' fill='%238BC37A'/%3E%3Ccircle cx='20' cy='25' r='3' fill='%238BC37A'/%3E%3Ccircle cx='20' cy='32' r='2' fill='%238BC37A'/%3E%3C/svg%3E">
+<title>Generation Chiropractic — White House, TN Family Chiropractor (Homepage Redesign Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pine:#163832; --pine-2:#204E46; --sage:#3B7A57; --sage-soft:#EAF3EC;
+  --amber:#B67E32; --amber-soft:#FBF4E8;
+  --bg:#FAF8F3; --surface:#FFFFFF; --ink:#1A2B28; --muted:#566965;
+  --line:rgba(22,56,50,.10);
+  --display:'Fraunces',Georgia,serif; --body:'Plus Jakarta Sans',system-ui,sans-serif;
+  --shadow:0 2px 10px rgba(22,56,50,.04), 0 18px 40px rgba(22,56,50,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--bg);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+svg{display:block;max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+
+/* Preview banner */
+.preview-bar{background:var(--pine);color:rgba(255,255,255,.86);font-size:13px;padding:9px 16px;text-align:center}
+.preview-bar strong{color:#fff;font-weight:600}
+
+/* Header */
+header{position:sticky;top:0;z-index:40;background:rgba(250,248,243,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-name{font-family:var(--display);font-size:21px;font-weight:600;color:var(--pine);line-height:1.1}
+.brand-sub{font-size:12px;color:var(--muted);font-weight:500}
+nav{display:flex;align-items:center;gap:28px}
+nav a{font-size:14.5px;font-weight:500;color:var(--muted);transition:color .18s}
+nav a:hover{color:var(--pine)}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--pine);color:#fff;padding:11px 19px;border-radius:999px;font-size:14px;font-weight:600;transition:background .18s,transform .15s;white-space:nowrap}
+.nav-cta:hover{background:var(--pine-2);transform:translateY(-1px)}
+
+/* Hero */
+.hero{padding:64px 0 72px;background:radial-gradient(circle at 82% 20%, rgba(59,122,87,.09), transparent 46%), var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--sage);background:var(--sage-soft);padding:6px 14px;border-radius:999px;margin-bottom:20px}
+h1{font-family:var(--display);font-size:48px;line-height:1.08;letter-spacing:-.02em;color:var(--pine);margin:0 0 20px;font-weight:600}
+.hero-lead{font-size:17px;color:var(--muted);max-width:530px;margin:0 0 28px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:28px}
+.btn-primary{display:inline-flex;align-items:center;gap:9px;background:var(--pine);color:#fff;padding:14px 24px;border-radius:999px;font-size:15px;font-weight:600;transition:background .18s,transform .15s}
+.btn-primary:hover{background:var(--pine-2);transform:translateY(-1px)}
+.btn-secondary{display:inline-flex;align-items:center;gap:9px;background:var(--surface);color:var(--pine);padding:14px 22px;border-radius:999px;font-size:15px;font-weight:600;border:1px solid var(--line);transition:border-color .18s}
+.btn-secondary:hover{border-color:rgba(22,56,50,.28)}
+.meta-row{display:flex;flex-wrap:wrap;gap:22px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.meta-row strong{color:var(--pine)}
+
+/* Hero Card */
+.visit-card{background:var(--surface);border-radius:22px;padding:30px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.vc-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.vc-doctor{font-family:var(--display);font-size:20px;font-weight:600;color:var(--pine)}
+.vc-role{font-size:13px;color:var(--muted)}
+.vc-pill{font-size:12px;font-weight:700;color:var(--amber);background:var(--amber-soft);padding:6px 12px;border-radius:999px;white-space:nowrap}
+.hours-list{display:grid;gap:9px;margin-bottom:22px}
+.hr-row{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;padding:8px 12px;border-radius:10px;background:var(--bg)}
+.hr-day{font-weight:600;color:var(--pine)}
+.hr-time{color:var(--muted);text-align:right}
+.vc-loc{background:var(--pine);color:#fff;border-radius:14px;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.vc-loc small{display:block;color:rgba(255,255,255,.72);font-size:12px}
+.vc-loc strong{font-size:15px;font-weight:600}
+.vc-loc a{background:rgba(255,255,255,.14);color:#fff;padding:8px 14px;border-radius:999px;font-size:13.5px;font-weight:600;white-space:nowrap}
+
+/* Sections */
+section{padding:72px 0}
+.sec-white{background:var(--surface)}
+.sec-head{max-width:650px;margin-bottom:40px}
+.sec-kicker{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--sage);margin-bottom:8px}
+h2{font-family:var(--display);font-size:35px;line-height:1.15;color:var(--pine);margin:0 0 12px;font-weight:600}
+.sec-lead{font-size:16.5px;color:var(--muted);margin:0}
+
+/* Care Tabs / Grid */
+.care-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.care-card{background:var(--bg);border-radius:18px;padding:28px;border:1px solid var(--line)}
+.care-card-head{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.care-ico{width:42px;height:42px;border-radius:12px;background:var(--surface);color:var(--sage);display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(22,56,50,.05)}
+.care-card h3{font-family:var(--display);font-size:21px;margin:0;color:var(--pine);font-weight:600}
+.care-desc{font-size:14.5px;color:var(--muted);margin:0 0 16px}
+.pill-wrap{display:flex;flex-wrap:wrap;gap:8px}
+.pill{background:var(--surface);color:var(--pine);font-size:13.5px;font-weight:500;padding:6px 13px;border-radius:999px;border:1px solid var(--line)}
+
+/* Mission + Symptoms */
+.mission-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:stretch}
+.mission-box{background:var(--pine);color:#fff;border-radius:20px;padding:38px}
+.mission-box .sec-kicker{color:#9AD0A8}
+.mission-box h3{font-family:var(--display);font-size:28px;line-height:1.25;margin:0 0 18px;font-weight:500}
+.mission-box p{color:rgba(255,255,255,.82);font-size:15.5px;margin:0}
+.symp-box{background:var(--surface);border-radius:20px;padding:34px;border:1px solid var(--line)}
+.symp-box h3{font-family:var(--display);font-size:23px;color:var(--pine);margin:0 0 10px;font-weight:600}
+.symp-box p{color:var(--muted);font-size:15px;margin:0 0 18px}
+.symp-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.symp-item{background:var(--bg);padding:10px 14px;border-radius:10px;font-size:14px;font-weight:500;color:var(--pine);display:flex;align-items:center;gap:8px}
+.symp-item::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sage);flex-shrink:0}
+
+/* Testimonials */
+.test-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.test-card{background:var(--bg);border-radius:18px;padding:30px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between}
+.test-quote{font-family:var(--display);font-size:19px;line-height:1.5;color:var(--pine);margin:0 0 20px;font-weight:500}
+.test-name{font-weight:700;font-size:14.5px;color:var(--sage)}
+
+/* CTA */
+.cta-card{background:var(--sage-soft);border-radius:22px;padding:46px 42px;display:flex;align-items:center;justify-content:space-between;gap:28px;border:1px solid rgba(59,122,87,.16)}
+.cta-card h2{font-size:31px;margin:0 0 8px}
+.cta-card p{margin:0;color:var(--muted);max-width:520px}
+.cta-btns{display:flex;flex-wrap:wrap;gap:12px;flex-shrink:0}
+
+/* Footer */
+footer{padding:40px 0 48px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.foot-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+.foot-preview{margin-top:18px;padding-top:18px;border-top:1px solid var(--line);font-size:13px}
+
+.cta-short{display:none}
+.mobile-bar{display:none}
+
+@media(max-width:960px){
+  .hero-grid,.care-grid,.mission-grid,.test-grid{grid-template-columns:1fr}
+  .cta-card{flex-direction:column;align-items:flex-start;padding:34px 26px}
+  h1{font-size:38px}
+  nav{display:none}
+}
+@media(max-width:640px){
+  .wrap{padding:0 20px}
+  .nav-row{height:66px;gap:12px}
+  .brand{min-width:0;flex-shrink:1;gap:10px}
+  .brand svg{width:34px;height:34px;flex-shrink:0}
+  .brand-name{font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .brand-sub{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .nav-cta{padding:9px 13px;font-size:13.5px;flex-shrink:0}
+  .cta-num{display:none}
+  .cta-short{display:inline}
+  .hero{padding:40px 0 48px}
+  section{padding:52px 0}
+  h1{font-size:32px}
+  h2{font-size:27px}
+  .symp-list{grid-template-columns:1fr}
+  .vc-loc{flex-direction:column;align-items:flex-start}
+  body{padding-bottom:76px}
+  .mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px;background:rgba(250,248,243,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(22,56,50,.08);transform:translateY(110%);transition:transform .24s ease}
+  .mobile-bar.show{transform:translateY(0)}
+  .mobile-bar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:999px;font-size:14.5px;font-weight:600}
+  .mb-call{background:var(--pine);color:#fff}
+  .mb-email{background:var(--sage);color:#fff}
+}
+</style>
+</head>
+<body>
+<div class="preview-bar"><strong>Custom Homepage Redesign Preview</strong> — Prepared for Generation Chiropractic (White House, TN)</div>
+
+<header>
+  <div class="wrap nav-row">
+    <a href="#" class="brand">
+      <svg width="38" height="38" viewBox="0 0 38 38" fill="none" aria-hidden="true">
+        <rect width="38" height="38" rx="11" fill="#163832"/>
+        <circle cx="19" cy="9" r="2.2" fill="#9AD0A8"/>
+        <circle cx="19" cy="15.5" r="3.4" fill="#77B887"/>
+        <circle cx="19" cy="23" r="3" fill="#9AD0A8"/>
+        <circle cx="19" cy="29.5" r="2" fill="#C9E6CF"/>
+      </svg>
+      <div>
+        <div class="brand-name">Generation Chiropractic</div>
+        <div class="brand-sub">White House &amp; Gallatin, TN</div>
+      </div>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#care">Chiropractic Care</a>
+      <a href="#mission">Our Mission</a>
+      <a href="#stories">Patient Stories</a>
+      <a href="#hours">Hours &amp; Visit</a>
+    </nav>
+    <a href="tel:6152857970" class="nav-cta">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="cta-num">(615) 285-7970
+    </span><span class="cta-short">Call</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">White House, TN · Family Chiropractic &amp; Wellness</div>
+        <h1>A healthier life for your whole family is within reach.</h1>
+        <p class="hero-lead">Led by Dr. DeAndra Herndon, D.C., Generation Chiropractic cares for White House families with gentle, personalized chiropractic adjustments, prenatal and pediatric care, injury recovery, and massage therapy.</p>
+        <div class="hero-actions">
+          <a href="tel:6152857970" class="btn-primary">Ask About Our New Patient Special</a>
+          <a href="mailto:thegenerationchiro@gmail.com?subject=New%20Patient%20Appointment%20Request" class="btn-secondary">Request Appointment</a>
+        </div>
+        <div class="meta-row">
+          <span><strong>Location:</strong> 520 Hwy 76, Suite #6, White House, TN</span>
+          <span><strong>Also serving:</strong> Gallatin, TN</span>
+        </div>
+      </div>
+
+      <div id="hours" class="visit-card">
+        <div class="vc-head">
+          <div>
+            <div class="vc-doctor">Dr. DeAndra Herndon, D.C.</div>
+            <div class="vc-role">Chiropractor · White House Office</div>
+          </div>
+          <span class="vc-pill">New Patient Special</span>
+        </div>
+        <div class="hours-list">
+          <div class="hr-row"><span class="hr-day">Monday</span><span class="hr-time">8:00 AM – 12:00 PM · 2:00 PM – 6:00 PM</span></div>
+          <div class="hr-row"><span class="hr-day">Tuesday</span><span class="hr-time">10:00 AM – 12:00 PM · 2:00 PM – 5:00 PM</span></div>
+          <div class="hr-row"><span class="hr-day">Wednesday</span><span class="hr-time">8:00 AM – 12:00 PM · 2:00 PM – 6:00 PM</span></div>
+          <div class="hr-row"><span class="hr-day">Thursday</span><span class="hr-time">10:00 AM – 12:00 PM · 2:00 PM – 5:00 PM</span></div>
+          <div class="hr-row"><span class="hr-day">Friday</span><span class="hr-time">8:00 AM – 12:00 PM</span></div>
+          <div class="hr-row"><span class="hr-day">Sat – Sun</span><span class="hr-time">Closed</span></div>
+        </div>
+        <div class="vc-loc">
+          <div>
+            <small>White House Clinic</small>
+            <strong>520 Hwy 76 Suite #6, White House, TN 37188</strong>
+          </div>
+          <a href="tel:6152857970">(615) 285-7970</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="care" class="sec-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">How We Help</div>
+        <h2>Chiropractic care for every stage of life.</h2>
+        <p class="sec-lead">From chronic headaches and sciatica to pregnancy support, kids' wellness, and injury recovery, we design care plans tailored to your body.</p>
+      </div>
+      <div class="care-grid">
+        <div class="care-card">
+          <div class="care-card-head">
+            <div class="care-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M8 7h8M9 12h6M8 17h8"/></svg></div>
+            <h3>Spine &amp; Relief Care</h3>
+          </div>
+          <p class="care-desc">Targeted adjustments to relieve spinal nerve pressure and restore comfortable movement.</p>
+          <div class="pill-wrap">
+            <span class="pill">Back Pain</span>
+            <span class="pill">Neck Pain</span>
+            <span class="pill">Headaches &amp; Migraines</span>
+            <span class="pill">Sciatica</span>
+            <span class="pill">Scoliosis</span>
+          </div>
+        </div>
+
+        <div class="care-card">
+          <div class="care-card-head">
+            <div class="care-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <h3>Family, Kids &amp; Pregnancy</h3>
+          </div>
+          <p class="care-desc">Gentle, supportive wellness care designed for growing children, expectant mothers, and active families.</p>
+          <div class="pill-wrap">
+            <span class="pill">Chiropractic Care for Kids</span>
+            <span class="pill">Pregnancy Care</span>
+            <span class="pill">Wellness Care</span>
+            <span class="pill">Massage Therapy</span>
+          </div>
+        </div>
+
+        <div class="care-card">
+          <div class="care-card-head">
+            <div class="care-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <h3>Injury Recovery</h3>
+          </div>
+          <p class="care-desc">Focused evaluation and conservative recovery plans after auto, work, or disc-related injuries.</p>
+          <div class="pill-wrap">
+            <span class="pill">Disc Injury</span>
+            <span class="pill">Whiplash</span>
+            <span class="pill">Work Injury</span>
+            <span class="pill">Vertigo</span>
+          </div>
+        </div>
+
+        <div class="care-card">
+          <div class="care-card-head">
+            <div class="care-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></div>
+            <h3>Extremities &amp; Joint Care</h3>
+          </div>
+          <p class="care-desc">Beyond the spine — addressing nerve irritation and joint tension in your arms, wrists, shoulders, and legs.</p>
+          <div class="pill-wrap">
+            <span class="pill">Arm &amp; Leg Pain</span>
+            <span class="pill">Carpal Tunnel</span>
+            <span class="pill">Shoulder Pain</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="mission">
+    <div class="wrap mission-grid">
+      <div class="mission-box">
+        <div class="sec-kicker">Our Mission Statement</div>
+        <h3>"Treating every patient like family — and making a lasting impact for generations to come."</h3>
+        <p>Our mission at Generation Chiropractic - White House is to treat every patient like family and make a positive improvement in their emotional, spiritual, and physical health. We are dedicated to serving the families of the community and helping your body restore its natural, healthy function.</p>
+      </div>
+      <div class="symp-box">
+        <h3>Common Symptoms We See</h3>
+        <p>Physical, emotional, and chemical stress can cause spinal misalignments (subluxations) that put pressure on nerves. Patients visit our White House office for support with:</p>
+        <div class="symp-list">
+          <div class="symp-item">Neck &amp; Back Pain</div>
+          <div class="symp-item">Headaches &amp; Migraines</div>
+          <div class="symp-item">Sciatica</div>
+          <div class="symp-item">Tingling &amp; Numbness</div>
+          <div class="symp-item">Vertigo</div>
+          <div class="symp-item">Fibromyalgia</div>
+          <div class="symp-item">Tinnitus</div>
+          <div class="symp-item">Allergies &amp; Asthma</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" class="sec-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Patient Testimonials</div>
+        <h2>Real relief, shared by White House patients.</h2>
+      </div>
+      <div class="test-grid">
+        <div class="test-card">
+          <p class="test-quote">"I no longer have pain radiating into my legs, I am able to work more, and I am taking fewer medications. I also feel so relaxed after every adjustment!"</p>
+          <div class="test-name">— Hollie · White House Patient</div>
+        </div>
+        <div class="test-card">
+          <p class="test-quote">"I would get a headache just about every day and now I only get one when I am tired. I no longer suffer from back pain... Now, I can sleep on my sides and stay asleep all night! I am so glad we found Generation Chiropractic!"</p>
+          <div class="test-name">— Kristina · White House Patient</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-card">
+        <div>
+          <h2>Ready to schedule your first visit?</h2>
+          <p>Call our White House office to ask about our New Patient Special Offer or send us an email and our team will follow up right away.</p>
+        </div>
+        <div class="cta-btns">
+          <a href="tel:6152857970" class="btn-primary">Call (615) 285-7970</a>
+          <a href="mailto:thegenerationchiro@gmail.com" class="btn-secondary">Email Our Office</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <div><strong style="color:var(--pine)">Generation Chiropractic — White House</strong> · 520 Hwy 76 Suite #6, White House, TN 37188</div>
+      <div><a href="tel:6152857970">(615) 285-7970</a> · <a href="mailto:thegenerationchiro@gmail.com">thegenerationchiro@gmail.com</a></div>
+    </div>
+    <div class="foot-preview">Custom Homepage Redesign Preview — Prepared exclusively for Generation Chiropractic using verified information from generationchirowh.com.</div>
+  </div>
+</footer>
+
+<div class="mobile-bar" id="mobileBar">
+  <a href="tel:6152857970" class="mb-call">Call (615) 285-7970</a>
+  <a href="mailto:thegenerationchiro@gmail.com" class="mb-email">Email Office</a>
+</div>
+<script>
+const bar = document.getElementById('mobileBar');
+const onScroll = () => bar.classList.toggle('show', window.scrollY > 260);
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+</script>
+</body>
+</html>
