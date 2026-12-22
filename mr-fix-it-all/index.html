@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mr. Fix It All — Commercial &amp; Residential Maintenance | Goodlettsville &amp; Nashville, TN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F7F6F3;
+    --surface:#FFFFFF;
+    --surface-tint:#F0EEE9;
+    --ink:#141C24;
+    --muted:#52606D;
+    --brand:#9E2631;
+    --brand-dark:#7D1C25;
+    --brand-soft:#FDF2F3;
+    --slate:#1A2530;
+    --amber:#C88424;
+    --line:rgba(20,28,36,.09);
+    --shadow:0 2px 10px rgba(20,28,36,.06);
+    --shadow-lg:0 16px 40px rgba(20,28,36,.08);
+    --radius:12px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img,svg{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:100%;max-width:1184px;margin:0 auto;padding:0 24px}
+
+  /* Preview Banner */
+  .preview-bar{background:var(--slate);color:#E6ECF2;font-size:13px;padding:10px 16px;text-align:center;letter-spacing:.01em}
+  .preview-bar span{opacity:.82}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:40;background:rgba(247,246,243,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav-row{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+  .brand{display:flex;align-items:center;gap:12px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:19px;letter-spacing:-.02em;color:var(--ink)}
+  .brand-sub{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;margin-top:1px}
+  nav{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:600;color:var(--muted)}
+  nav a:hover{color:var(--ink)}
+  .nav-cta{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:10px;background:var(--brand);color:#fff;font-size:14px;font-weight:600;min-height:44px;white-space:nowrap;flex-shrink:0;transition:background .18s ease,transform .18s ease}
+  .nav-cta:hover{background:var(--brand-dark);transform:translateY(-1px)}
+
+  /* Hero */
+  .hero{padding:64px 0 72px}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--brand);background:var(--brand-soft);padding:6px 12px;border-radius:999px;margin-bottom:20px}
+  h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0;letter-spacing:-.025em;line-height:1.12}
+  h1{font-size:clamp(34px,4.4vw,52px);color:var(--ink);margin-bottom:20px}
+  .hero-lead{font-size:18px;color:var(--muted);margin:0 0 28px;max-width:540px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:32px}
+  .btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:10px;background:var(--brand);color:#fff;font-weight:600;font-size:15px;min-height:48px;transition:background .18s ease,transform .18s ease}
+  .btn-primary:hover{background:var(--brand-dark);transform:translateY(-1px)}
+  .btn-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:10px;background:var(--surface);color:var(--ink);font-weight:600;font-size:15px;min-height:48px;border:1px solid var(--line);box-shadow:var(--shadow);transition:border-color .18s ease}
+  .btn-secondary:hover{border-color:rgba(20,28,36,.24)}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:24px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+  .hero-meta strong{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+  .hero-visual{background:var(--surface);border-radius:18px;padding:24px;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+
+  /* Sections */
+  section{padding:64px 0}
+  .sec-head{max-width:640px;margin-bottom:40px}
+  .sec-kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--brand);margin-bottom:10px}
+  h2{font-size:clamp(26px,3vw,36px);margin-bottom:12px}
+  .sec-head p{margin:0;color:var(--muted);font-size:16px}
+
+  /* Service Categories */
+  .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+  .card{background:var(--surface);border-radius:var(--radius);padding:28px;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .card-icon{width:44px;height:44px;border-radius:10px;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .card h3{font-size:21px;margin-bottom:8px}
+  .card p{margin:0 0 18px;color:var(--muted);font-size:15px}
+  .tag-list{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+  .tag-list li{font-size:13px;font-weight:500;color:var(--ink);background:var(--surface-tint);padding:6px 11px;border-radius:8px}
+
+  /* Trust & Associations */
+  .trust-band{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .trust-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+  .trust-item{padding:20px;border-radius:var(--radius);background:var(--bg);border:1px solid var(--line)}
+  .trust-item strong{display:block;font-family:'Space Grotesk',sans-serif;font-size:15px;margin-bottom:4px;color:var(--ink)}
+  .trust-item span{font-size:13px;color:var(--muted)}
+
+  /* Service Area */
+  .area-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+  .area-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .area-pills span{padding:8px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:14px;font-weight:600;color:var(--ink)}
+  .info-panel{background:var(--slate);color:#F3F6FA;border-radius:16px;padding:32px}
+  .info-panel h3{color:#fff;font-size:22px;margin-bottom:12px}
+  .info-panel p{color:#C6D1DC;margin:0 0 24px;font-size:15px}
+  .info-line{display:flex;align-items:flex-start;gap:12px;margin-bottom:14px;font-size:15px;color:#E6ECF2}
+  .info-line:last-child{margin-bottom:0}
+
+  /* CTA Band */
+  .cta-band{background:var(--brand);color:#fff;border-radius:18px;padding:44px 40px;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+  .cta-band h2{color:#fff;margin-bottom:8px}
+  .cta-band p{margin:0;color:rgba(255,255,255,.88);max-width:540px}
+  .cta-actions{display:flex;flex-wrap:wrap;gap:12px}
+  .btn-white{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:10px;background:#fff;color:var(--brand);font-weight:700;font-size:15px;min-height:48px}
+  .btn-outline-white{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:10px;border:1px solid rgba(255,255,255,.45);color:#fff;font-weight:600;font-size:15px;min-height:48px}
+
+  /* Footer */
+  footer{padding:36px 0 96px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+  .foot-row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:12px}
+  .foot-note{font-size:13px;color:#6E7B88}
+
+  /* Mobile Sticky */
+  .mobile-sticky{display:none;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px 14px;gap:10px;transform:translateY(110%);transition:transform .22s ease}
+  .mobile-sticky.show{transform:translateY(0)}
+  .mobile-sticky a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:10px;font-weight:700;font-size:14px}
+  .ms-call{background:var(--brand);color:#fff}
+  .ms-mail{background:var(--surface-tint);color:var(--ink)}
+
+  @media (max-width: 960px){
+    .hero-grid,.area-grid{grid-template-columns:1fr;gap:32px}
+    .trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (max-width: 720px){
+    nav,.brand-sub{display:none}
+    .nav-row{height:64px}
+    .brand{font-size:17px}
+    .nav-cta{padding:8px 13px;font-size:13px;min-height:40px}
+    .hero{padding:40px 0 48px}
+    section{padding:48px 0}
+    .grid-2,.trust-grid{grid-template-columns:1fr}
+    .cta-band{padding:32px 24px}
+    .mobile-sticky{display:flex}
+  }
+</style>
+</head>
+<body>
+<div class="preview-bar">Custom Homepage Redesign Preview — <span>Prepared for Mr. Fix It All</span></div>
+
+<header>
+  <div class="wrap nav-row">
+    <a class="brand" href="#top" aria-label="Mr. Fix It All home">
+      <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <rect width="36" height="36" rx="9" fill="#9E2631"/>
+        <path d="M11 24.5L21.5 14M23.5 10.5C21.8 10.1 20 10.7 18.8 12.1C17.8 13.3 17.6 14.9 18.1 16.3L10.5 23.9C9.8 24.6 9.8 25.8 10.5 26.5C11.2 27.2 12.4 27.2 13.1 26.5L20.7 18.9C22.1 19.4 23.7 19.2 24.9 18.2C26.3 17 26.9 15.2 26.5 13.5L24.1 15.9L21.1 12.9L23.5 10.5Z" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Mr. Fix It All<span class="brand-sub">Goodlettsville &amp; Nashville, TN</span></span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#area">Service Area</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="tel:6156433366">(615) 643-3366</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Commercial &amp; Residential Maintenance</div>
+        <h1>One dependable crew for repairs, remodeling, and property upkeep.</h1>
+        <p class="hero-lead">No job too big or small. From routine maintenance and restaurant service calls to store remodels and emergency restoration, Mr. Fix It All keeps Middle Tennessee properties running smoothly.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="tel:6156433366">Call (615) 643-3366</a>
+          <a class="btn-secondary" href="mailto:service@mrfixitall.com">Email service@mrfixitall.com</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>Goodlettsville Base</strong>203 Graves Rd, TN 37072</div>
+          <div><strong>Commercial &amp; Home</strong>Full-service trade crew</div>
+          <div><strong>Emergency Ready</strong>Board-up &amp; water restoration</div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Property maintenance overview illustration">
+        <svg viewBox="0 0 480 380" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Commercial and residential maintenance fleet and services graphic">
+          <rect width="480" height="380" rx="12" fill="#F7F6F3"/>
+          <!-- Soft architectural backdrop -->
+          <rect x="28" y="34" width="210" height="170" rx="10" fill="#E9E5DD"/>
+          <rect x="44" y="54" width="44" height="34" rx="4" fill="#FFFFFF"/>
+          <rect x="102" y="54" width="44" height="34" rx="4" fill="#FFFFFF"/>
+          <rect x="160" y="54" width="44" height="34" rx="4" fill="#FFFFFF"/>
+          <rect x="44" y="102" width="44" height="34" rx="4" fill="#FFFFFF"/>
+          <rect x="102" y="102" width="44" height="34" rx="4" fill="#FFFFFF"/>
+          <rect x="160" y="102" width="44" height="34" rx="4" fill="#FFFFFF"/>
+          <rect x="102" y="152" width="44" height="52" rx="4" fill="#9E2631"/>
+
+          <!-- Residential roofline -->
+          <path d="M254 114L352 46L450 114V204H254V114Z" fill="#EFECE6"/>
+          <path d="M244 118L352 42L460 118" stroke="#1A2530" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="288" y="124" width="42" height="38" rx="4" fill="#FFFFFF"/>
+          <rect x="372" y="124" width="42" height="38" rx="4" fill="#FFFFFF"/>
+          <rect x="336" y="154" width="32" height="50" rx="3" fill="#C88424"/>
+
+          <!-- Ground line -->
+          <rect x="28" y="204" width="424" height="6" rx="3" fill="#D9D3C7"/>
+
+          <!-- Service Van (brand crimson) -->
+          <rect x="92" y="226" width="212" height="86" rx="12" fill="#9E2631"/>
+          <path d="M304 244H356L382 276V312H304V244Z" fill="#7D1C25"/>
+          <path d="M312 252H348L368 276H312V252Z" fill="#DCE6F0"/>
+          <rect x="108" y="248" width="160" height="12" rx="4" fill="#FFFFFF" fill-opacity=".92"/>
+          <rect x="108" y="268" width="114" height="8" rx="3" fill="#F4C7CB"/>
+          <rect x="108" y="284" width="84" height="8" rx="3" fill="#F4C7CB" fill-opacity=".7"/>
+          <!-- Roof ladder rack -->
+          <rect x="104" y="216" width="186" height="6" rx="3" fill="#1A2530"/>
+          <rect x="128" y="222" width="6" height="6" fill="#1A2530"/>
+          <rect x="260" y="222" width="6" height="6" fill="#1A2530"/>
+          <!-- Wheels -->
+          <circle cx="152" cy="312" r="22" fill="#1A2530"/>
+          <circle cx="152" cy="312" r="10" fill="#D9DFE6"/>
+          <circle cx="332" cy="312" r="22" fill="#1A2530"/>
+          <circle cx="332" cy="312" r="10" fill="#D9DFE6"/>
+
+          <!-- Status pill -->
+          <rect x="30" y="346" width="420" height="10" rx="5" fill="#E6E1D8"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">What We Handle</div>
+        <h2>Complete maintenance, repair, and remodeling under one roof.</h2>
+        <p>Whether it is a recurring commercial checklist, restaurant upkeep, or a major home repair, our crew handles every trade cleanly and reliably.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9h.01M9 13h.01M9 17h.01"/></svg>
+          </div>
+          <h3>Commercial &amp; Storefront Care</h3>
+          <p>Trusted by retail locations, restaurants, and commercial properties across Middle Tennessee and Southern Kentucky.</p>
+          <ul class="tag-list">
+            <li>Store Remodels</li>
+            <li>Store Closings</li>
+            <li>Restaurant Maintenance</li>
+            <li>Storefront Power Washing</li>
+            <li>Parking Lot Striping</li>
+            <li>Re-Lamping</li>
+            <li>Commercial Janitorial</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3>Mechanical &amp; Trade Repairs</h3>
+          <p>Preventative maintenance and skilled troubleshooting to prevent costly downtime and keep systems working safely.</p>
+          <ul class="tag-list">
+            <li>Electrical Work</li>
+            <li>Plumbing</li>
+            <li>HVAC Preventative Maintenance</li>
+            <li>Lighting Installation</li>
+            <li>Maintenance / Filter Service</li>
+            <li>Fixture Repair &amp; Install</li>
+            <li>Home Warranty Repairs</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3H6a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3h12a3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+          </div>
+          <h3>Interior Finishes &amp; Remodeling</h3>
+          <p>Clean, durable interior work for homes, offices, and storefronts—from small punch lists to full room updates.</p>
+          <ul class="tag-list">
+            <li>Carpentry</li>
+            <li>Painting &amp; Drywall / Sheetrock</li>
+            <li>Ceilings</li>
+            <li>VCT, Ceramic Tile &amp; Carpet</li>
+            <li>Tile &amp; Grout Cleaning</li>
+            <li>Residential Janitorial</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Exterior, Structural &amp; Emergency</h3>
+          <p>Fast response when unexpected damage hits, plus exterior protection built to withstand Tennessee weather.</p>
+          <ul class="tag-list">
+            <li>Emergency Work</li>
+            <li>Board-Up Services</li>
+            <li>Water Damage Dry-Up</li>
+            <li>Damage Restoration</li>
+            <li>Roofing &amp; Waterproofing</li>
+            <li>Concrete &amp; Masonry</li>
+            <li>Doors &amp; Gates</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="credentials" class="trust-band">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Community &amp; Industry Standing</div>
+        <h2>Backed by trusted Middle Tennessee organizations.</h2>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-item">
+          <strong>Better Business Bureau</strong>
+          <span>Recognized BBB member</span>
+        </div>
+        <div class="trust-item">
+          <strong>Goodlettsville Chamber</strong>
+          <span>Active local Chamber of Commerce member</span>
+        </div>
+        <div class="trust-item">
+          <strong>HBAMT Member</strong>
+          <span>Home Builders Association of Middle Tennessee</span>
+        </div>
+        <div class="trust-item">
+          <strong>HBAT Member</strong>
+          <span>Home Builders Association of Tennessee</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="area">
+    <div class="wrap area-grid">
+      <div>
+        <div class="sec-kicker">Where We Work</div>
+        <h2>Based in Goodlettsville, serving Middle TN &amp; Bowling Green, KY.</h2>
+        <p style="color:var(--muted);margin:0">Our fleet dispatches directly from Goodlettsville to handle residential repairs, commercial properties, and restaurant maintenance across the region.</p>
+        <div class="area-pills">
+          <span>Goodlettsville</span>
+          <span>Nashville</span>
+          <span>Greenbrier</span>
+          <span>Hendersonville</span>
+          <span>Gallatin</span>
+          <span>Brentwood</span>
+          <span>Franklin</span>
+          <span>Bowling Green, KY</span>
+        </div>
+      </div>
+      <div class="info-panel">
+        <h3>Direct Dispatch &amp; Office</h3>
+        <p>Need a repair estimate, commercial maintenance plan, or emergency board-up? Reach our team directly.</p>
+        <div class="info-line"><strong>Phone:</strong> <a href="tel:6156433366">(615) 643-3366</a></div>
+        <div class="info-line"><strong>Email:</strong> <a href="mailto:service@mrfixitall.com">service@mrfixitall.com</a></div>
+        <div class="info-line"><strong>Address:</strong> 203 Graves Rd, Goodlettsville, TN 37072</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:16px">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>Have a repair list or commercial project?</h2>
+          <p>Give the crew at Mr. Fix It All a call or send an email—no job is too big or too small.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn-white" href="tel:6156433366">Call (615) 643-3366</a>
+          <a class="btn-outline-white" href="mailto:service@mrfixitall.com">service@mrfixitall.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <div><strong>Mr. Fix It All</strong> · 203 Graves Rd, Goodlettsville, TN 37072</div>
+      <div>(615) 643-3366 · service@mrfixitall.com</div>
+    </div>
+    <div class="foot-note">Custom homepage redesign preview prepared for Mr. Fix It All. Not an official live website.</div>
+  </div>
+</footer>
+
+<div class="mobile-sticky" id="mobileSticky" aria-label="Quick contact">
+  <a class="ms-call" href="tel:6156433366">Call (615) 643-3366</a>
+  <a class="ms-mail" href="mailto:service@mrfixitall.com">Email Team</a>
+</div>
+<script>
+const bar=document.getElementById('mobileSticky');
+const onScroll=()=>{if(window.scrollY>260){bar.classList.add('show')}else{bar.classList.remove('show')}};
+window.addEventListener('scroll',onScroll,{passive:true});
+onScroll();
+</script>
+</body>
+</html>
