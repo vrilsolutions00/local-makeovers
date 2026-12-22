@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Heavenly Landscaping &amp; Tree Service — Lebanon &amp; Wilson County, TN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FAF9F5;
+    --surface:#FFFFFF;
+    --forest:#153626;
+    --forest-2:#1F4C36;
+    --sage-soft:#EDF4EF;
+    --ink:#18231D;
+    --muted:#526158;
+    --gold:#B87D14;
+    --gold-dark:#96640E;
+    --gold-soft:#FDF6E7;
+    --line:rgba(21,54,38,.1);
+    --shadow:0 2px 12px rgba(21,54,38,.06);
+    --shadow-lg:0 20px 44px rgba(21,54,38,.12);
+    --radius:16px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  svg{display:block;flex-shrink:0}
+  a{color:inherit;text-decoration:none}
+  .container{width:100%;max-width:1180px;margin:0 auto;padding:0 24px}
+
+  .preview-bar{background:var(--forest);color:rgba(255,255,255,.88);font-size:13px;padding:9px 16px;text-align:center}
+  .preview-bar strong{color:#FFFFFF;font-weight:600}
+
+  header{position:sticky;top:0;z-index:40;background:rgba(250,249,245,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:78px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand-mark{width:42px;height:42px;border-radius:12px;background:var(--forest);color:#F3C669;display:grid;place-items:center;flex-shrink:0}
+  .brand-name{font-family:'Fraunces',Georgia,serif;font-size:19px;font-weight:700;color:var(--forest);line-height:1.1}
+  .brand-sub{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+  nav.desktop-nav{display:flex;align-items:center;gap:28px}
+  nav.desktop-nav a{font-size:14.5px;font-weight:600;color:var(--muted);transition:color .18s}
+  nav.desktop-nav a:hover{color:var(--forest)}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:14.5px;padding:12px 22px;border-radius:11px;transition:all .18s;white-space:nowrap;border:1px solid transparent}
+  .btn-forest{background:var(--forest);color:#FFFFFF;box-shadow:0 4px 14px rgba(21,54,38,.2)}
+  .btn-forest:hover{background:var(--forest-2);transform:translateY(-1px)}
+  .btn-gold{background:var(--gold);color:#FFFFFF}
+  .btn-gold:hover{background:var(--gold-dark);transform:translateY(-1px)}
+  .btn-outline{background:#FFFFFF;color:var(--forest);border-color:rgba(21,54,38,.2)}
+  .btn-outline:hover{border-color:var(--forest)}
+
+  .hero{padding:58px 0 68px}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center}
+  .pill{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--forest);background:var(--sage-soft);padding:7px 14px;border-radius:999px;margin-bottom:20px}
+  h1{font-family:'Fraunces',Georgia,serif;font-size:clamp(36px,4.4vw,52px);line-height:1.08;letter-spacing:-.02em;margin:0 0 20px;color:var(--forest);font-weight:700}
+  .hero p.lead{font-size:17px;color:var(--muted);margin:0 0 28px;max-width:540px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+  .discount-strip{display:inline-flex;align-items:center;gap:10px;background:var(--gold-soft);border:1px solid rgba(184,125,20,.25);color:#6B4709;padding:10px 16px;border-radius:12px;font-size:13.5px;font-weight:600}
+
+  .art-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow-lg)}
+  .art-stage{border-radius:15px;overflow:hidden;background:linear-gradient(180deg,#E8F1EB 0%,#F5F2E8 100%);margin-bottom:16px}
+  .art-facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .af-box{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .af-box strong{display:block;font-size:15px;color:var(--forest);margin-bottom:2px}
+  .af-box span{font-size:13px;color:var(--muted)}
+
+  section{padding:68px 0}
+  .section-white{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .section-head{max-width:650px;margin-bottom:38px}
+  .kicker{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  h2{font-family:'Fraunces',Georgia,serif;font-size:clamp(28px,3.2vw,39px);line-height:1.14;letter-spacing:-.015em;margin:0 0 12px;color:var(--forest)}
+  .section-head p{margin:0;color:var(--muted)}
+
+  .dual-services{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .service-col{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:30px}
+  .service-col-head{display:flex;align-items:center;gap:12px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+  .col-badge{width:44px;height:44px;border-radius:12px;background:var(--forest);color:#F3C669;display:grid;place-items:center}
+  .service-col h3{font-family:'Fraunces',Georgia,serif;font-size:23px;margin:0;color:var(--forest)}
+  .svc-list{display:grid;gap:14px}
+  .svc-row{padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+  .svc-row strong{display:block;font-size:15.5px;color:var(--ink);margin-bottom:3px}
+  .svc-row span{font-size:14px;color:var(--muted);line-height:1.5}
+
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .why-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:var(--shadow)}
+  .why-num{font-family:'Fraunces',Georgia,serif;font-size:22px;font-weight:700;color:var(--gold);margin-bottom:8px}
+  .why-card h3{font-size:16.5px;margin:0 0 6px;color:var(--forest)}
+  .why-card p{margin:0;font-size:14px;color:var(--muted);line-height:1.55}
+
+  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .review-card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+  .stars{color:#C88A1E;letter-spacing:2px;font-size:15px;margin-bottom:10px}
+  .review-card p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.62}
+  .reviewer{font-weight:700;font-size:14px;color:var(--forest)}
+
+  .contact-band{background:var(--forest);color:#FFFFFF;border-radius:22px;padding:42px;display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center}
+  .contact-band h2{color:#FFFFFF;margin-bottom:10px}
+  .contact-band p{color:rgba(255,255,255,.8);margin:0 0 22px}
+  .c-box{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:24px;display:grid;gap:14px}
+  .c-line strong{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#F3C669;margin-bottom:2px}
+  .c-line a,.c-line span{font-size:16.5px;font-weight:600;color:#FFFFFF}
+
+  footer{padding:36px 0 44px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+  .footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center}
+  .mobile-bar{display:none}
+
+  @media (max-width:1024px){
+    .hero-grid,.dual-services,.contact-band{grid-template-columns:1fr}
+    .why-grid{grid-template-columns:repeat(2,1fr)}
+    .reviews-grid{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:768px){
+    .nav-inner{min-height:66px;padding:10px 0;gap:10px}
+    .brand{gap:9px;min-width:0}
+    .brand-mark{width:36px;height:36px;border-radius:9px}
+    .brand-name{font-size:15.5px;line-height:1.15}
+    .brand-sub{font-size:11px}
+    header .btn{padding:9px 12px;font-size:12.5px}
+    nav.desktop-nav{display:none}
+    .hero{padding:40px 0 50px}
+    section{padding:50px 0}
+    .why-grid,.reviews-grid,.art-facts{grid-template-columns:1fr}
+    .contact-band{padding:28px 22px}
+    body{padding-bottom:76px}
+    .mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px;background:rgba(21,54,38,.97);backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.14);transform:translateY(100%);transition:transform .25s ease}
+    .mobile-bar.visible{transform:translateY(0)}
+    .mobile-bar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:10px;font-weight:600;font-size:14.5px}
+    .mobile-bar .m-call{background:var(--gold);color:#FFFFFF}
+    .mobile-bar .m-mail{background:rgba(255,255,255,.12);color:#FFFFFF;border:1px solid rgba(255,255,255,.2)}
+  }
+</style>
+</head>
+<body>
+<div class="preview-bar">Custom Homepage Redesign Preview — Prepared for <strong>Heavenly Landscaping and Tree Service</strong> (Lebanon &amp; Wilson County, TN)</div>
+
+<header>
+  <div class="container nav-inner">
+    <a href="#top" class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-7"/><path d="M8 15h8l-3-6h2l-3-6-3 6h2l-3 6Z"/><path d="M5 22h14"/></svg>
+      </div>
+      <div>
+        <span class="brand-name">Heavenly Landscaping &amp; Tree</span>
+        <span class="brand-sub">Lebanon &amp; Wilson County, TN</span>
+      </div>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary">
+      <a href="#services">Tree &amp; Lawn Services</a>
+      <a href="#why-us">Why Choose Us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Estimate</a>
+    </nav>
+    <a href="tel:6155745087" class="btn btn-forest">Call (615) 574-5087</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="pill">Locally Owned by David · Serving All of Middle Tennessee</div>
+        <h1>Safe Tree Removal &amp; Careful Landscaping You Can Count On.</h1>
+        <p class="lead">From hazardous tree removals and storm cleanup to lawn care, mulching, and rock installations, Heavenly Landscaping and Tree Service shows up on time with fair, honest pricing.</p>
+        <div class="hero-actions">
+          <a href="tel:6155745087" class="btn btn-forest">Call (615) 574-5087</a>
+          <a href="mailto:davidhixson2006@yahoo.com?subject=Free%20Estimate%20Request" class="btn btn-outline">Request an Estimate</a>
+        </div>
+        <div class="discount-strip">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          Special discounts for Senior Citizens, First Responders &amp; Military
+        </div>
+      </div>
+
+      <div class="art-card">
+        <div class="art-stage" aria-hidden="true">
+          <svg viewBox="0 0 460 250" style="width:100%;height:auto" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#DCECE2"/>
+                <stop offset="100%" stop-color="#F6F3E8"/>
+              </linearGradient>
+              <linearGradient id="hill1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#2B6547"/>
+                <stop offset="100%" stop-color="#19412D"/>
+              </linearGradient>
+              <linearGradient id="hill2" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#3E805C"/>
+                <stop offset="100%" stop-color="#285D41"/>
+              </linearGradient>
+            </defs>
+            <rect width="460" height="250" fill="url(#sky)"/>
+            <!-- Warm sun -->
+            <circle cx="378" cy="56" r="28" fill="#F6D58E" opacity=".65"/>
+            <circle cx="378" cy="56" r="18" fill="#E8B24B" opacity=".85"/>
+            <!-- Rolling Wilson County hills -->
+            <path d="M0 190 Q120 140 250 175 T460 158 L460 250 L0 250 Z" fill="url(#hill2)"/>
+            <path d="M0 212 Q150 170 310 205 T460 190 L460 250 L0 250 Z" fill="url(#hill1)"/>
+            <!-- Clean stone landscaping border -->
+            <path d="M22 232 Q230 208 438 232" stroke="#D9C7A3" stroke-width="5" stroke-linecap="round" fill="none" opacity=".85"/>
+            <!-- Hero Oak Tree (layered canopy) -->
+            <rect x="132" y="138" width="16" height="62" rx="4" fill="#5A402A"/>
+            <path d="M140 158 L118 134 M140 152 L164 132" stroke="#5A402A" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="140" cy="96" r="46" fill="#18422D"/>
+            <circle cx="106" cy="112" r="30" fill="#235B3F"/>
+            <circle cx="174" cy="112" r="30" fill="#235B3F"/>
+            <circle cx="140" cy="84" r="32" fill="#2F724F"/>
+            <circle cx="128" cy="76" r="14" fill="#469068" opacity=".65"/>
+            <!-- Secondary trimmed evergreen -->
+            <rect x="275" y="158" width="10" height="36" rx="3" fill="#5A402A"/>
+            <polygon points="280,96 250,164 310,164" fill="#1E5238"/>
+            <polygon points="280,104 258,154 302,154" fill="#2B6C4B"/>
+            <!-- Shrubs -->
+            <ellipse cx="222" cy="196" rx="22" ry="13" fill="#2B6B4A"/>
+            <ellipse cx="328" cy="194" rx="26" ry="14" fill="#245B3E"/>
+            <ellipse cx="352" cy="198" rx="18" ry="11" fill="#357A56"/>
+          </svg>
+        </div>
+        <div class="art-facts">
+          <div class="af-box">
+            <strong>Lebanon &amp; Wilson County</strong>
+            <span>Serving all of Middle Tennessee</span>
+          </div>
+          <div class="af-box">
+            <strong>Transparent Estimates</strong>
+            <span>Honest pricing, no hidden fees</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section-white">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Full-Service Care</div>
+        <h2>Tree Services &amp; Landscaping Under One Roof</h2>
+        <p>Whether a storm-damaged limb is leaning over your roof or you're ready to refresh your beds and lawn, our crew has the training and equipment to handle it safely.</p>
+      </div>
+
+      <div class="dual-services">
+        <div class="service-col">
+          <div class="service-col-head">
+            <div class="col-badge" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22v-6"/><path d="M7 16h10l-3.5-6h2.5L12 3 8 10h2.5L7 16Z"/></svg>
+            </div>
+            <h3>Tree Services</h3>
+          </div>
+          <div class="svc-list">
+            <div class="svc-row">
+              <strong>Tree Removal &amp; Hazardous Limbs</strong>
+              <span>Safe, controlled removal of leaning, damaged, or unwanted trees near homes, power lines, and structures.</span>
+            </div>
+            <div class="svc-row">
+              <strong>Tree Trimming, Pruning &amp; Cabling</strong>
+              <span>Healthy canopy shaping, branch clearance, and high-strength cabling &amp; bracing for vulnerable trees.</span>
+            </div>
+            <div class="svc-row">
+              <strong>Stump Grinding &amp; Land Clearing</strong>
+              <span>Powerful stump grinding, root extraction, and efficient lot clearing for new projects.</span>
+            </div>
+            <div class="svc-row">
+              <strong>Emergency Tree &amp; Storm Cleanup</strong>
+              <span>Swift response before and after severe Middle Tennessee storms, plus tree health &amp; disease assessments.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-col">
+          <div class="service-col-head">
+            <div class="col-badge" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <h3>Landscaping Services</h3>
+          </div>
+          <div class="svc-list">
+            <div class="svc-row">
+              <strong>Landscape Design</strong>
+              <span>Personalized outdoor layouts tailored to your yard's slope, shade, and curb appeal goals.</span>
+            </div>
+            <div class="svc-row">
+              <strong>Lawn Care &amp; Maintenance</strong>
+              <span>Mowing, weed removal, lawn aeration, and ongoing care to keep turf lush and tidy.</span>
+            </div>
+            <div class="svc-row">
+              <strong>Mulching, Bed &amp; Rock Installation</strong>
+              <span>Clean garden beds, fresh mulch, and natural or decorative rock accents that elevate your property.</span>
+            </div>
+            <div class="svc-row">
+              <strong>Shrub &amp; Hedge Trimming</strong>
+              <span>Crisp, even shaping for hedges, ornamentals, and foundation plantings all season long.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why-us">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Why Neighbors Call David</div>
+        <h2>We Show Up, Work Clean, and Treat Your Yard Like Our Own</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-num">01</div>
+          <h3>Dependable &amp; On-Time</h3>
+          <p>We show up when we say we will — ready to work and committed to staying on schedule.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">02</div>
+          <h3>Fair, Honest Pricing</h3>
+          <p>Clear, transparent estimates with no surprise add-ons or hidden fees.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">03</div>
+          <h3>Complete Cleanup</h3>
+          <p>From branches to sawdust, we leave your yard neat and protected when the job wraps.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">04</div>
+          <h3>Rooted in Wilson County</h3>
+          <p>Locally owned small business proud to serve our Lebanon and Middle Tennessee neighbors.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="section-white">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Happy Customers</div>
+        <h2>What Local Homeowners Say</h2>
+      </div>
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div>
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"I had several estimates, his was very fair, I expressed the timeline I was working with as I had a broken tree leaning towards my house with bad weather on the way, he was on site within a few days. Not one branch hit my well house, home or large swing set all within 25 feet of the tree. Great crew! Great company."</p>
+          </div>
+          <div class="reviewer">— Steven G.</div>
+        </article>
+        <article class="review-card">
+          <div>
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"My husband and I hired this company to remove trees and stumps from our yard a couple months ago. This company is responsive, professional and THEY SHOW UP! They will be my first call in future too! Thanks David! You guys are awesome!"</p>
+          </div>
+          <div class="reviewer">— Pagean G.</div>
+        </article>
+        <article class="review-card">
+          <div>
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"I had a very last minute request to remove a large branch and two trees before my house went on the market. I was squeezed into their schedule and they were very accommodating ensuring it was completed before the photographer arrived. Thank you so very much."</p>
+          </div>
+          <div class="reviewer">— Susan L.</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact-band">
+        <div>
+          <div class="kicker" style="color:#F3C669">Get an Estimate</div>
+          <h2>Ready to Tackle Your Trees or Yard?</h2>
+          <p>Call David directly for a straightforward estimate anywhere in Lebanon, Wilson County, or Middle Tennessee. Ask about our discounts for Senior Citizens, First Responders, and Military members.</p>
+          <a href="tel:6155745087" class="btn btn-gold">Call (615) 574-5087</a>
+        </div>
+        <div class="c-box">
+          <div class="c-line">
+            <strong>Phone</strong>
+            <a href="tel:6155745087">(615) 574-5087</a>
+          </div>
+          <div class="c-line">
+            <strong>Email</strong>
+            <a href="mailto:davidhixson2006@yahoo.com">davidhixson2006@yahoo.com</a>
+          </div>
+          <div class="c-line">
+            <strong>Service Area</strong>
+            <span>Lebanon, Wilson County &amp; Middle Tennessee</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <span>© Heavenly Landscaping and Tree Service · Lebanon &amp; Wilson County, TN</span>
+    <span>Custom Homepage Redesign Preview — Prepared for Heavenly Landscaping and Tree Service</span>
+  </div>
+</footer>
+
+<div class="mobile-bar" id="mobileBar" aria-label="Quick contact">
+  <a href="tel:6155745087" class="m-call">Call David</a>
+  <a href="mailto:davidhixson2006@yahoo.com" class="m-mail">Email Estimate</a>
+</div>
+
+<script>
+  const bar = document.getElementById('mobileBar');
+  const onScroll = () => {
+    if (window.scrollY > 240) bar.classList.add('visible');
+    else bar.classList.remove('visible');
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+</script>
+</body>
+</html>
