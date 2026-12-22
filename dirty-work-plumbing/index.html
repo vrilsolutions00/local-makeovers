@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dirty Work Plumbing — White House, TN (Homepage Redesign Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --slate:#182026; --slate-2:#243039; --copper:#C85A28; --copper-hover:#AD4A1D;
+  --copper-soft:#FCEBE3; --bg:#F9F8F5; --surface:#FFFFFF; --tint:#EFF2F4;
+  --ink:#182026; --muted:#55626D; --line:rgba(24,32,38,.09);
+  --display:'Space Grotesk',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif;
+  --shadow:0 2px 10px rgba(24,32,38,.05), 0 16px 40px rgba(24,32,38,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--bg);font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+svg{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.025em;line-height:1.08;margin:0}
+h1{font-size:clamp(40px,5.2vw,66px)}
+h2{font-size:clamp(30px,3.5vw,44px)}
+h3{font-size:21px;line-height:1.2}
+p{margin:0}
+.eyebrow{font-family:var(--display);font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--copper)}
+
+.preview{background:var(--slate);color:#DCE3E8;font-size:13.5px}
+.preview .wrap{display:flex;align-items:center;justify-content:center;gap:10px;min-height:40px;text-align:center;padding-top:8px;padding-bottom:8px}
+.preview .dot{width:7px;height:7px;border-radius:50%;background:var(--copper);flex:none}
+
+header.site{position:sticky;top:0;z-index:20;background:rgba(249,248,245,.92);backdrop-filter:saturate(150%) blur(14px);-webkit-backdrop-filter:saturate(150%) blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:80px;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--slate)}
+.brand .mark{width:42px;height:42px;flex:none}
+.brand .name{font-family:var(--display);font-weight:700;font-size:20px;line-height:1.08}
+.brand .name small{display:block;font-family:var(--body);font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+nav.links{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500;color:var(--muted)}
+nav.links a{text-decoration:none;transition:color .2s}
+nav.links a:hover{color:var(--slate)}
+.nav-cta{display:flex;align-items:center;gap:14px}
+.phone-link{font-weight:700;font-size:15px;color:var(--slate);text-decoration:none;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:12px;font-family:var(--body);font-size:15px;font-weight:600;text-decoration:none;transition:transform .15s,background .2s;cursor:pointer;white-space:nowrap}
+.btn-primary{background:var(--copper);color:#fff;box-shadow:0 6px 18px rgba(200,90,40,.24)}
+.btn-primary:hover{background:var(--copper-hover);transform:translateY(-1px)}
+.btn-soft{background:var(--surface);color:var(--slate);border:1px solid var(--line)}
+.btn-soft:hover{background:var(--tint)}
+.menu-btn{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;align-items:center;justify-content:center;color:var(--slate);cursor:pointer}
+.mobile-drawer{display:none;padding:16px 32px 24px;border-top:1px solid var(--line);background:var(--bg)}
+.mobile-drawer.open{display:block}
+.mobile-drawer a{display:block;padding:12px 0;text-decoration:none;font-weight:600;color:var(--slate);border-bottom:1px solid var(--line)}
+.mobile-drawer a:last-child{border-bottom:0}
+
+.hero{padding:64px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}
+.vet-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:var(--copper-soft);color:var(--copper);font-size:13px;font-weight:700}
+.hero h1{margin-top:16px;color:var(--slate)}
+.hero-lead{margin-top:18px;font-size:18px;color:var(--muted);max-width:560px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:24px;font-size:14px;color:var(--muted)}
+.hero-art{background:var(--slate);border-radius:26px;padding:28px;color:#fff;box-shadow:var(--shadow)}
+.hero-strip{margin-top:18px;background:var(--slate-2);border-radius:14px;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hero-strip strong{display:block;font-size:15px}
+.hero-strip span{font-size:13px;color:#B5C1CB}
+.pill-dark{padding:5px 12px;border-radius:999px;background:rgba(200,90,40,.22);color:#F6B394;font-size:12px;font-weight:700;white-space:nowrap}
+
+.pillars{padding:0 0 64px}
+.pillars-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pillar{background:var(--surface);border-radius:20px;padding:28px;box-shadow:var(--shadow)}
+.pillar .num{font-family:var(--display);font-size:13px;font-weight:700;color:var(--copper);margin-bottom:8px}
+.pillar h3{color:var(--slate);margin-bottom:8px}
+.pillar p{font-size:15px;color:var(--muted)}
+
+section.band{padding:72px 0}
+section.band.tinted{background:var(--tint)}
+.sec-head{max-width:650px;margin-bottom:40px}
+.sec-head h2{margin-top:10px;color:var(--slate)}
+.sec-head p{margin-top:12px;color:var(--muted)}
+
+.svc-grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{background:var(--surface);border-radius:20px;padding:26px;box-shadow:var(--shadow)}
+.svc .k{font-family:var(--display);font-size:12px;font-weight:700;color:var(--copper);letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+.svc h3{color:var(--slate);margin-bottom:8px}
+.svc p{font-size:14.5px;color:var(--muted)}
+
+.gary-split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.gary-card{background:var(--slate);color:#EEF2F5;border-radius:26px;padding:40px;box-shadow:var(--shadow)}
+.gary-card h2{color:#fff;margin-top:10px}
+.gary-card p{color:#C3CFD8;margin-top:16px}
+.gary-points{display:grid;gap:12px;margin-top:24px;font-size:15px}
+.gary-points div{display:flex;align-items:center;gap:10px;color:#fff;font-weight:500}
+.gary-points .dot{width:8px;height:8px;border-radius:50%;background:var(--copper);flex:none}
+
+.reviews-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.rev{background:var(--surface);border-radius:20px;padding:26px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
+.rev p{font-size:15px;color:var(--ink)}
+.rev cite{font-style:normal;font-size:13.5px;font-weight:700;color:var(--copper);margin-top:auto}
+
+.cta-band{background:var(--slate);color:#fff;border-radius:28px;padding:48px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
+.cta-band h2{color:#fff;margin-top:8px}
+.cta-band p{color:#C3CFD8;margin-top:10px;max-width:560px}
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px}
+.cta-band .btn-soft{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.18)}
+.cta-band .btn-soft:hover{background:rgba(255,255,255,.16)}
+
+footer{padding:36px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+.preview-foot{background:var(--slate);color:#B8C5CF;text-align:center;font-size:13px;padding:14px 24px}
+.callbar{display:none}
+
+@media (max-width:960px){
+  .hero-grid,.pillars-grid,.svc-grid-3,.gary-split,.reviews-grid{grid-template-columns:1fr}
+  nav.links,.nav-cta{display:none}
+  .menu-btn{display:inline-flex}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .hero{padding:40px 0 48px}
+  section.band{padding:52px 0}
+  .gary-card,.cta-band{padding:28px 24px}
+  .hero-strip{flex-direction:column;align-items:flex-start}
+  body{padding-bottom:80px}
+  .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;gap:10px;padding:10px;border-radius:16px;background:rgba(249,248,245,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 8px 28px rgba(24,32,38,.2);border:1px solid var(--line);transform:translateY(120%);opacity:0;pointer-events:none;transition:transform .25s ease,opacity .25s ease}
+  .callbar.show{transform:translateY(0);opacity:1;pointer-events:auto}
+  .callbar .btn{flex:1;min-height:46px;font-size:14px;padding:0 14px}
+}
+</style>
+</head>
+<body>
+<div class="preview"><div class="wrap"><span class="dot"></span><span>Custom Homepage Redesign Preview — Prepared for Dirty Work Plumbing</span></div></div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <svg class="mark" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+        <rect width="44" height="44" rx="11" fill="#182026"/>
+        <path d="M13 28V18a4 4 0 0 1 4-4h10" stroke="#C85A28" stroke-width="4" stroke-linecap="round"/>
+        <path d="M27 14v12a4 4 0 0 0 4 4" stroke="#EFF2F4" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="13" cy="28" r="3" fill="#EFF2F4"/>
+      </svg>
+      <span class="name">Dirty Work Plumbing<small>Plumbing · Heating &amp; Air · White House, TN</small></span>
+    </a>
+    <nav class="links" aria-label="Primary">
+      <a href="#plumbing">Plumbing</a>
+      <a href="#hvac">Heating &amp; Air</a>
+      <a href="#gary">Meet Gary</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="phone-link" href="tel:+16154771741">(615) 477-1741</a>
+      <a class="btn btn-primary" href="tel:+16154771741">Call Now</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="#plumbing">Plumbing Services</a>
+    <a href="#hvac">Heating &amp; Air</a>
+    <a href="#gary">Meet Gary</a>
+    <a href="#reviews">Customer Reviews</a>
+    <a href="tel:+16154771741">Call (615) 477-1741</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="vet-badge">Veteran-Owned &amp; Operated · White House, TN</span>
+        <h1>Doing that dirty work so you don't have to.</h1>
+        <p class="hero-lead">Full-service residential and light commercial plumbing, heating, and air across Middle Tennessee. No call centers, no runaround—just honest pricing and work done right the first time.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:+16154771741">Call (615) 477-1741</a>
+          <a class="btn btn-soft" href="mailto:DirtyWorkPlumbing@gmail.com">Email Gary</a>
+        </div>
+        <div class="hero-meta">
+          <span>Licensed &amp; Insured</span>
+          <span>·</span>
+          <span>Residential &amp; Light Commercial</span>
+          <span>·</span>
+          <span>White House &amp; Middle TN</span>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <svg viewBox="0 0 460 290" fill="none" role="img" aria-label="Modern copper plumbing and water heater craftsmanship graphic">
+          <rect width="460" height="290" rx="18" fill="#202B33"/>
+          <path d="M46 196 H 170 A 24 24 0 0 0 194 172 V 114 A 24 24 0 0 1 218 90 H 320" stroke="#C85A28" stroke-width="18" stroke-linecap="round"/>
+          <path d="M46 196 H 170 A 24 24 0 0 0 194 172 V 114 A 24 24 0 0 1 218 90 H 320" stroke="#E8885A" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+          <path d="M276 90 V 214 A 20 20 0 0 0 296 234 H 414" stroke="#6E8494" stroke-width="14" stroke-linecap="round"/>
+          <rect x="308" y="58" width="64" height="64" rx="16" fill="#2E3D48" stroke="#C85A28" stroke-width="3"/>
+          <circle cx="340" cy="90" r="14" fill="#C85A28"/>
+          <circle cx="340" cy="90" r="6" fill="#F9F8F5"/>
+          <rect x="78" y="64" width="76" height="86" rx="14" fill="#2E3D48"/>
+          <path d="M116 84c0 0 14 16 14 26a14 14 0 1 1-28 0c0-10 14-26 14-26Z" fill="#56B4D3"/>
+          <rect x="96" y="132" width="40" height="6" rx="3" fill="#C85A28"/>
+        </svg>
+        <div class="hero-strip">
+          <div>
+            <strong>Direct Line to Gary</strong>
+            <span>Tap-to-call (615) 477-1741<br>DirtyWorkPlumbing@gmail.com</span>
+          </div>
+          <span class="pill-dark">White House, TN</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pillars">
+    <div class="wrap pillars-grid">
+      <div class="pillar">
+        <div class="num">01</div>
+        <h3>Veteran-Owned &amp; Local</h3>
+        <p>Based right in White House, TN. When you call, you get a neighbor who shows up on time, respects your home, and stands behind every job.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">02</div>
+        <h3>Licensed, Insured &amp; Accountable</h3>
+        <p>Backed by full licensing and insurance. We do the work right the first time—and if something isn't right, we make it right.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">03</div>
+        <h3>Honest Pricing, No Runaround</h3>
+        <p>Fair, transparent rates you'll know before work begins—backed by a 100% recommendation rate from Middle Tennessee homeowners.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band tinted" id="plumbing">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Plumbing Services</span>
+        <h2>From leaky faucets to full new-build rough-ins.</h2>
+      </div>
+      <div class="svc-grid-3">
+        <article class="svc"><div class="k">01 · Hot Water</div><h3>Water Heater Services</h3><p>Tank and tankless water heater repair, replacement, and installation to keep your hot water running reliably.</p></article>
+        <article class="svc"><div class="k">02 · Fixtures</div><h3>Fixture Repair &amp; Replacement</h3><p>Sinks, faucets, toilets, showers, and bathtubs repaired cleanly or upgraded with new fixtures.</p></article>
+        <article class="svc"><div class="k">03 · Clean Water</div><h3>Water Filtration Systems</h3><p>Whole-home water filtration installation and ongoing service for cleaner, better-tasting water.</p></article>
+        <article class="svc"><div class="k">04 · Diagnostics</div><h3>Leak &amp; Clog Diagnosis</h3><p>Fast troubleshooting and lasting repairs for stubborn leaks and clogs in sinks, toilets, faucets, and tubs.</p></article>
+        <article class="svc"><div class="k">05 · Underground</div><h3>Water &amp; Sewer Lines</h3><p>Underground utility installation, repair, and full replacement for residential water and sewer lines.</p></article>
+        <article class="svc"><div class="k">06 · Construction</div><h3>New Build, Remodel &amp; Gas</h3><p>Complete plumbing rough-ins for new construction and remodels, plus gas line installation, repair, and replacement.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="hvac">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Heating &amp; Air</span>
+        <h2>Year-round comfort for homes and light commercial spaces.</h2>
+      </div>
+      <div class="svc-grid-3">
+        <article class="svc"><div class="k">HVAC · 01</div><h3>Heating &amp; AC Repair</h3><p>Dependable troubleshooting and repair for heating and air conditioning systems across every season.</p></article>
+        <article class="svc"><div class="k">HVAC · 02</div><h3>Duct Work &amp; Mini-Splits</h3><p>Duct repair and replacement plus mini-split installation and service for homes and light commercial spaces.</p></article>
+        <article class="svc"><div class="k">HVAC · 03</div><h3>Routine Maintenance</h3><p>Preventive heating and cooling tune-ups that keep equipment running efficiently and help avoid costly breakdowns.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band tinted" id="gary">
+    <div class="wrap gary-split">
+      <div class="gary-card">
+        <span class="eyebrow" style="color:#F6B394">Meet Gary</span>
+        <h2>Built on military discipline and neighborly trust.</h2>
+        <p>Gary is the owner and operator of Dirty Work Plumbing, proudly serving Middle Tennessee from White House, TN. A U.S. military veteran, Gary brings the same integrity and commitment to every job—whether it's an urgent water heater failure or a full remodel rough-in.</p>
+        <div class="gary-points">
+          <div><span class="dot"></span><span>U.S. Military Veteran-Owned &amp; Operated</span></div>
+          <div><span class="dot"></span><span>No call centers or surprise subcontractors</span></div>
+          <div><span class="dot"></span><span>Clear explanations &amp; upfront pricing</span></div>
+        </div>
+      </div>
+
+      <div class="reviews-grid" id="reviews">
+        <article class="rev">
+          <p>“Gary is amazing. Kind, fair, efficient, and reasonably priced. The Lewis family thanks you a million times over! You’re the guy we will always call on.”</p>
+          <cite>— Natalie L.</cite>
+        </article>
+        <article class="rev">
+          <p>“He fixed my drainage issue in my crawlspace and installed a new tankless hot water heater super quick &amp; for a very reasonable price. Highly recommended!”</p>
+          <cite>— Brady S.</cite>
+        </article>
+        <article class="rev">
+          <p>“Dirty Work responded quickly to our plumbing needs after the ice storm and power outage. Very happy with their services, will use again.”</p>
+          <cite>— Julie P.</cite>
+        </article>
+        <article class="rev">
+          <p>“He responded right away and got my water heater replaced and hooked up in no time. Extremely friendly, super helpful, and explained everything in detail.”</p>
+          <cite>— Leslie S.</cite>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="color:#F6B394">White House &amp; Middle Tennessee</span>
+          <h2>Need a plumber or HVAC tech you can count on?</h2>
+          <p>Call or email Gary directly for straightforward answers and dependable service.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="tel:+16154771741">Call (615) 477-1741</a>
+          <a class="btn btn-soft" href="mailto:DirtyWorkPlumbing@gmail.com">DirtyWorkPlumbing@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Dirty Work Plumbing · White House, TN · (615) 477-1741</span>
+    <span>DirtyWorkPlumbing@gmail.com · Veteran-Owned &amp; Operated</span>
+  </div>
+</footer>
+<div class="preview-foot">Custom Homepage Redesign Preview — Prepared for Dirty Work Plumbing. This is a design concept, not the official website.</div>
+
+<div class="callbar" id="callbar" aria-hidden="true">
+  <a class="btn btn-primary" href="tel:+16154771741">Call (615) 477-1741</a>
+  <a class="btn btn-soft" href="mailto:DirtyWorkPlumbing@gmail.com">Email</a>
+</div>
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn'),dr=document.getElementById('mobileDrawer');
+  if(btn&&dr){btn.addEventListener('click',function(){var o=dr.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false');});}
+  var cb=document.getElementById('callbar');
+  if(!cb)return;
+  function u(){var on=window.scrollY>window.innerHeight*0.55;cb.classList.toggle('show',on);cb.setAttribute('aria-hidden',on?'false':'true');}
+  window.addEventListener('scroll',u,{passive:true});u();
+})();
+</script>
+</body>
+</html>
