@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23122645'/%3E%3Cpath d='M20 9c-4.5 6.2-8 10.2-8 14a8 8 0 1 0 16 0c0-3.8-3.5-7.8-8-14z' fill='%23B51F36'/%3E%3C/svg%3E">
+<title>Southern Brothers Plumbing — Gallatin &amp; Hendersonville, TN Plumbers (Homepage Redesign Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#122645; --navy-deep:#0B1A33; --crimson:#B51F36; --crimson-hover:#96182B; --crimson-soft:#FBECEF;
+  --gold:#C59638; --bg:#FAFBFD; --tint:#F0F4F8; --surface:#FFFFFF; --ink:#122645; --muted:#4E5E75;
+  --line:rgba(18,38,69,.09);
+  --display:'Plus Jakarta Sans',system-ui,sans-serif; --body:'DM Sans',system-ui,sans-serif;
+  --shadow:0 2px 10px rgba(18,38,69,.05), 0 18px 40px rgba(18,38,69,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--bg);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+svg{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+/* Preview banner */
+.preview-bar{background:var(--navy-deep);color:rgba(255,255,255,.86);font-size:13px;padding:9px 16px;text-align:center}
+.preview-bar strong{color:#fff;font-weight:600}
+
+/* Header */
+header{position:sticky;top:0;z-index:40;background:rgba(250,251,253,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-name{font-family:var(--display);font-size:19.5px;font-weight:800;letter-spacing:-.02em;color:var(--navy);line-height:1.1}
+.brand-sub{font-size:12px;color:var(--muted);font-weight:500}
+nav{display:flex;align-items:center;gap:28px}
+nav a{font-size:14.5px;font-weight:500;color:var(--muted);transition:color .18s}
+nav a:hover{color:var(--navy)}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--crimson);color:#fff;font-weight:700;font-size:14px;padding:11px 20px;border-radius:10px;transition:background .18s,transform .18s;white-space:nowrap}
+.nav-cta:hover{background:var(--crimson-hover);transform:translateY(-1px)}
+.cta-short{display:none}
+
+/* Full-bleed Navy Hero */
+.hero{background:radial-gradient(circle at 82% 20%, rgba(181,31,54,.24) 0%, rgba(18,38,69,0) 48%), linear-gradient(135deg, #0E1F3A 0%, #163159 100%);color:#fff;padding:68px 0 76px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.vet-pill{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;letter-spacing:.04em;color:#fff;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.18);padding:7px 14px;border-radius:999px;margin-bottom:20px}
+.vet-star{color:#F2C45A}
+h1{font-family:var(--display);font-size:clamp(36px,4.4vw,52px);line-height:1.08;letter-spacing:-.025em;margin:0 0 18px;color:#fff}
+.hero-lead{font-size:17px;color:rgba(255,255,255,.82);max-width:52ch;margin:0 0 30px}
+.btn-row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:32px}
+.btn-primary{display:inline-flex;align-items:center;gap:9px;background:var(--crimson);color:#fff;font-weight:700;font-size:15px;padding:14px 24px;border-radius:10px;box-shadow:0 8px 22px rgba(181,31,54,.35);transition:background .18s,transform .18s}
+.btn-primary:hover{background:var(--crimson-hover);transform:translateY(-1px)}
+.btn-ghost{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.1);color:#fff;font-weight:600;font-size:15px;padding:14px 22px;border-radius:10px;border:1px solid rgba(255,255,255,.2);transition:background .18s}
+.btn-ghost:hover{background:rgba(255,255,255,.17)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14)}
+.hero-stats strong{display:block;font-family:var(--display);font-size:20px;font-weight:800;color:#fff}
+.hero-stats span{font-size:13px;color:rgba(255,255,255,.72)}
+
+/* Hero Dispatch Card */
+.dispatch-card{background:#fff;color:var(--ink);border-radius:20px;padding:28px;box-shadow:0 24px 54px rgba(6,16,33,.34)}
+.dispatch-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.dispatch-top strong{font-family:var(--display);font-size:17px;color:var(--navy)}
+.live-tag{font-size:12px;font-weight:700;color:var(--crimson);background:var(--crimson-soft);padding:5px 11px;border-radius:999px}
+.quote-mini{background:var(--tint);border-radius:14px;padding:18px 20px;margin-bottom:18px}
+.stars{color:var(--gold);letter-spacing:2px;font-size:14px;margin-bottom:6px}
+.quote-mini p{margin:0 0 8px;font-size:15px;font-weight:500;color:var(--navy)}
+.quote-mini small{font-size:12.5px;color:var(--muted);font-weight:600}
+.dispatch-list{display:grid;gap:10px;font-size:14px}
+.dispatch-list div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px}
+.dispatch-list strong{word-break:break-word}
+.dispatch-list span{color:var(--muted)}
+.dispatch-list strong{color:var(--navy);text-align:right}
+
+/* Sections */
+section{padding:76px 0}
+.section-tint{background:var(--tint)}
+.sec-head{max-width:650px;margin-bottom:44px}
+.sec-kicker{font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--crimson);margin-bottom:10px}
+h2{font-family:var(--display);font-size:clamp(28px,3.2vw,38px);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px;color:var(--navy)}
+.sec-sub{font-size:16.5px;color:var(--muted);margin:0}
+
+/* Services */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc-card{background:#fff;border-radius:16px;padding:28px;border:1px solid var(--line);transition:transform .2s,box-shadow .2s}
+.svc-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.svc-icon{width:46px;height:46px;border-radius:12px;background:var(--tint);display:grid;place-items:center;margin-bottom:18px}
+.svc-card h3{font-family:var(--display);font-size:19px;font-weight:700;margin:0 0 8px;color:var(--navy)}
+.svc-card p{margin:0;color:var(--muted);font-size:14.8px}
+
+/* Values */
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.val-card{background:#fff;border-radius:16px;padding:30px;border:1px solid var(--line)}
+.val-card h3{font-family:var(--display);font-size:20px;margin:0 0 10px;color:var(--navy)}
+.val-card p{margin:0;color:var(--muted);font-size:15px}
+.val-bar{width:36px;height:4px;border-radius:4px;background:var(--crimson);margin-bottom:16px}
+
+/* Testimonials */
+.test-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.test-card{background:#fff;border-radius:18px;padding:32px;border:1px solid var(--line);box-shadow:0 4px 16px rgba(18,38,69,.04)}
+.test-card p{font-size:16.5px;color:var(--navy);margin:0 0 16px;line-height:1.55}
+.test-card cite{font-style:normal;font-size:13.5px;font-weight:700;color:var(--muted)}
+
+/* Service Area + Contact */
+.area-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.city-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.city-pill{background:#fff;border:1px solid var(--line);color:var(--navy);font-weight:600;font-size:14px;padding:9px 16px;border-radius:999px}
+.contact-box{background:var(--navy);color:#fff;border-radius:22px;padding:38px;box-shadow:var(--shadow)}
+.contact-box h3{font-family:var(--display);font-size:25px;margin:0 0 10px;color:#fff}
+.contact-box p{color:rgba(255,255,255,.78);margin:0 0 24px;font-size:15px}
+.c-meta{display:grid;gap:12px;margin-bottom:24px;font-size:14.5px}
+.c-meta div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.12)}
+.c-meta strong{word-break:break-word}
+.c-meta span{color:rgba(255,255,255,.68)}
+.c-meta strong{color:#fff;text-align:right}
+.c-actions{display:flex;flex-wrap:wrap;gap:12px}
+
+/* Footer */
+footer{padding:40px 0 96px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.foot-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.foot-note{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px}
+
+/* Mobile sticky bar */
+.mobile-sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;grid-template-columns:1fr 1fr;gap:10px;background:rgba(11,26,51,.96);backdrop-filter:blur(12px);padding:10px;border-radius:14px;box-shadow:0 12px 32px rgba(6,16,33,.32);transform:translateY(120%);transition:transform .25s ease}
+.mobile-sticky.show{transform:translateY(0)}
+.mobile-sticky a{display:flex;align-items:center;justify-content:center;gap:8px;height:46px;border-radius:10px;font-weight:700;font-size:14.5px}
+.ms-call{background:var(--crimson);color:#fff}
+.ms-mail{background:rgba(255,255,255,.13);color:#fff}
+
+@media (max-width:960px){
+  nav{display:none}
+  .hero-grid,.grid-3,.values-grid,.test-grid,.area-grid{grid-template-columns:1fr}
+  .hero{padding:48px 0 56px}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .nav-cta{padding:9px 14px;font-size:13px}
+  .brand{min-width:0;gap:10px}
+  .brand-name{font-size:16px}
+  .brand-sub{display:none}
+  .cta-full{display:none}
+  .cta-short{display:inline}
+  .nav-cta{padding:9px 13px;font-size:13px}
+  .dispatch-card,.contact-box{padding:24px 20px}
+  .vet-pill{font-size:11.5px;padding:6px 12px}
+  .mobile-sticky{display:grid}
+}
+</style>
+</head>
+<body>
+<div class="preview-bar"><strong>Custom Homepage Redesign Preview</strong> — Prepared for Southern Brothers Plumbing (Gallatin &amp; Hendersonville, TN)</div>
+
+<header>
+  <div class="wrap nav-row">
+    <a class="brand" href="#top">
+      <svg width="42" height="42" viewBox="0 0 42 42" fill="none" aria-hidden="true">
+        <rect width="42" height="42" rx="11" fill="#122645"/>
+        <path d="M21 9C16.2 15.6 12.5 19.8 12.5 24A8.5 8.5 0 1 0 29.5 24C29.5 19.8 25.8 15.6 21 9Z" fill="#B51F36"/>
+        <path d="M17.5 24.5a3.5 3.5 0 0 0 3.5 3.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <div class="brand-name">Southern Brothers Plumbing</div>
+        <div class="brand-sub">Locally Owned · Gallatin &amp; Hendersonville, TN</div>
+      </div>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#values">Why Choose Us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#areas">Areas Served</a>
+    </nav>
+    <a class="nav-cta" href="tel:6156704056" aria-label="Call (615) 670-4056"><span class="cta-full">Call (615) 670-4056</span><span class="cta-short">Call Now</span></a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="vet-pill"><span class="vet-star">★</span> Proud Supporters of Our Local Veterans · 10% Veteran Discount</div>
+        <h1>Service with Honor, Integrity &amp; Pride.</h1>
+        <p class="hero-lead">Locally owned and operated residential and commercial plumbing serving Gallatin, Hendersonville, White House, and Middle Tennessee—done right the first time.</p>
+        <div class="btn-row">
+          <a class="btn-primary" href="tel:6156704056">Call (615) 670-4056</a>
+          <a class="btn-ghost" href="mailto:southernbrothersplumbing@gmail.com">Request Service by Email</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>24/7</strong><span>Emergency Rapid Response</span></div>
+          <div><strong>10% Off</strong><span>Veteran Discount</span></div>
+          <div><strong>Local Crew</strong><span>Gallatin &amp; Sumner County</span></div>
+        </div>
+      </div>
+
+      <aside class="dispatch-card">
+        <div class="dispatch-top">
+          <strong>Direct Local Dispatch</strong>
+          <span class="live-tag">24/7 Emergency Ready</span>
+        </div>
+        <div class="quote-mini">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>“The only plumbers I trust in my home. Fast, respectful, and honest.”</p>
+          <small>— Local Veteran</small>
+        </div>
+        <div class="dispatch-list">
+          <div><span>Direct Line</span><strong>(615) 670-4056</strong></div>
+          <div><span>Office</span><strong>442 Buffalo Ridge, Gallatin, TN</strong></div>
+          <div><span>Email</span><strong>southernbrothersplumbing@gmail.com</strong></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Comprehensive Plumbing Operations</div>
+        <h2>From Minor Leaks to Major Installations.</h2>
+        <p class="sec-sub">Precise, dependable residential and commercial plumbing workmanship with honest pricing and clear communication.</p>
+      </div>
+      <div class="grid-3">
+        <article class="svc-card">
+          <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B51F36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div>
+          <h3>Water Heaters</h3>
+          <p>Expert repair and installation of traditional and tankless water heaters for reliable hot water year-round.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B51F36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M8 6l4-4 4 4"/><path d="M8 18l4 4 4-4"/></svg></div>
+          <h3>Drain Cleaning &amp; Jetting</h3>
+          <p>Professional drain clearing and hydro-jetting to remove clogs, backups, and stubborn blockages safely.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B51F36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10z"/><path d="M9 22V12h6v10"/></svg></div>
+          <h3>Residential &amp; Commercial</h3>
+          <p>Routine repairs, fixture replacements, remodeling, new construction, and complete plumbing system upgrades.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B51F36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <h3>24/7 Emergency Repairs</h3>
+          <p>Fast emergency plumbing response when burst pipes, active leaks, or backups simply cannot wait.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B51F36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h6a3 3 0 0 1 3 3v4a3 3 0 0 0 3 3h6"/><circle cx="3" cy="7" r="1.5"/><circle cx="21" cy="17" r="1.5"/></svg></div>
+          <h3>Re-Pipes &amp; Leak Detection</h3>
+          <p>Accurate leak diagnostics and whole-home repiping to protect your structure and water pressure.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B51F36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>Sump Pumps &amp; Protection</h3>
+          <p>Dependable sump pump installation and repair to keep basements and crawlspaces dry when storms hit.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="values" class="section-tint">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Why Choose Southern Brothers</div>
+        <h2>Values Built on Respect &amp; Craftsmanship.</h2>
+      </div>
+      <div class="values-grid">
+        <div class="val-card">
+          <div class="val-bar"></div>
+          <h3>Duty &amp; Service</h3>
+          <p>We serve our Middle Tennessee community with dedication, discipline, and respect—values inspired by service and commitment.</p>
+        </div>
+        <div class="val-card">
+          <div class="val-bar"></div>
+          <h3>Integrity First</h3>
+          <p>Honest pricing, transparent work, and no shortcuts. We keep you informed until the job is done right the first time.</p>
+        </div>
+        <div class="val-card">
+          <div class="val-bar"></div>
+          <h3>Community Focused</h3>
+          <p>Proudly supporting our local veterans, first responders, and community initiatives—with a standing 10% Veteran Discount.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Homeowner Feedback</div>
+        <h2>Trusted Across Sumner &amp; Robertson Counties.</h2>
+      </div>
+      <div class="test-grid">
+        <blockquote class="test-card" style="margin:0">
+          <div class="stars">★★★★★</div>
+          <p>“I appreciated their promptness and respect. Southern Brothers saved my basement from flooding! They arrived quickly, were incredibly polite, and fixed the issue permanently.”</p>
+          <cite>— Hendersonville, TN Homeowner</cite>
+        </blockquote>
+        <blockquote class="test-card" style="margin:0">
+          <div class="stars">★★★★★</div>
+          <p>“The only plumbers I trust in my home. Fast, respectful, and honest.”</p>
+          <cite>— Local Veteran</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="areas" class="section-tint">
+    <div class="wrap area-grid">
+      <div>
+        <div class="sec-kicker">Areas We Serve</div>
+        <h2>Don’t Let a Drip Turn Into a Disaster.</h2>
+        <p class="sec-sub">Locally owned and based in Gallatin, serving homeowners and businesses across Middle Tennessee.</p>
+        <div class="city-pills">
+          <span class="city-pill">Gallatin</span>
+          <span class="city-pill">Hendersonville</span>
+          <span class="city-pill">White House</span>
+          <span class="city-pill">Goodlettsville</span>
+          <span class="city-pill">Lafayette</span>
+          <span class="city-pill">Hartsville</span>
+          <span class="city-pill">Castalian Springs</span>
+          <span class="city-pill">Cross Plains</span>
+        </div>
+      </div>
+
+      <div class="contact-box" id="contact">
+        <h3>Need a Plumber or Free Quote?</h3>
+        <p>Reach out anytime for emergency repairs, water heater service, drain cleaning, or a straightforward estimate.</p>
+        <div class="c-meta">
+          <div><span>24/7 Phone</span><strong><a href="tel:6156704056">(615) 670-4056</a></strong></div>
+          <div><span>Email</span><strong><a href="mailto:southernbrothersplumbing@gmail.com">southernbrothersplumbing@gmail.com</a></strong></div>
+          <div><span>Address</span><strong>442 Buffalo Ridge, Gallatin, TN 37066</strong></div>
+        </div>
+        <div class="c-actions">
+          <a class="btn-primary" href="tel:6156704056">Call (615) 670-4056</a>
+          <a class="btn-ghost" href="mailto:southernbrothersplumbing@gmail.com">Email Our Team</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <div><strong>Southern Brothers Plumbing</strong> · 442 Buffalo Ridge, Gallatin, TN 37066</div>
+      <div>(615) 670-4056 · southernbrothersplumbing@gmail.com</div>
+    </div>
+    <div class="foot-note">Custom homepage redesign preview prepared for Southern Brothers Plumbing. Not an official live website.</div>
+  </div>
+</footer>
+
+<div class="mobile-sticky" id="mobileSticky" aria-label="Quick contact">
+  <a class="ms-call" href="tel:6156704056">Call (615) 670-4056</a>
+  <a class="ms-mail" href="mailto:southernbrothersplumbing@gmail.com">Email Us</a>
+</div>
+<script>
+const bar=document.getElementById('mobileSticky');
+const onScroll=()=>{if(window.scrollY>260){bar.classList.add('show')}else{bar.classList.remove('show')}};
+window.addEventListener('scroll',onScroll,{passive:true});
+onScroll();
+</script>
+</body>
+</html>

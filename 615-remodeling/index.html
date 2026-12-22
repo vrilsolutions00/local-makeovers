@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230E1D40'/%3E%3Cpath d='M8 22L20 11l12 11h-4v9H12v-9H8z' fill='%23C8232C'/%3E%3C/svg%3E">
+<title>615 Remodeling (R&amp;G LLC) — Painting, Drywall &amp; Exterior Finishes in Middle TN (Homepage Redesign Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0E1D40; --navy-2:#172B59; --red:#C8232C; --red-hover:#A91B23; --red-soft:#FCECEE;
+  --bg:#FFFFFF; --tint:#F5F7FA; --ink:#121E36; --muted:#546278;
+  --line:rgba(14,29,64,.09);
+  --display:'Fraunces',Georgia,serif; --body:'Inter',system-ui,sans-serif;
+  --shadow:0 2px 8px rgba(14,29,64,.04), 0 18px 40px rgba(14,29,64,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--bg);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+svg{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+/* Preview banner */
+.preview-bar{background:var(--navy);color:rgba(255,255,255,.86);font-size:13px;padding:9px 16px;text-align:center}
+.preview-bar strong{color:#fff;font-weight:600}
+
+/* Header */
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-name{font-family:var(--display);font-size:21px;font-weight:700;letter-spacing:-.02em;color:var(--navy);line-height:1.1}
+.brand-sub{font-size:12px;color:var(--muted);font-weight:500}
+nav{display:flex;align-items:center;gap:28px}
+nav a{font-size:14.5px;font-weight:500;color:var(--muted);transition:color .18s}
+nav a:hover{color:var(--navy)}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;font-weight:600;font-size:14px;padding:11px 20px;border-radius:10px;transition:background .18s,transform .18s;white-space:nowrap}
+.nav-cta:hover{background:var(--red-hover);transform:translateY(-1px)}
+.cta-short{display:none}
+
+/* Hero */
+.hero{padding:64px 0 76px;background:linear-gradient(180deg,#F7F9FC 0%,#FFFFFF 100%)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
+.kicker-pill{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;color:var(--navy);background:#EBF0FA;padding:6px 14px;border-radius:999px;margin-bottom:20px}
+.kicker-dot{width:7px;height:7px;border-radius:50%;background:var(--red)}
+h1{font-family:var(--display);font-size:clamp(36px,4.3vw,52px);line-height:1.1;letter-spacing:-.025em;margin:0 0 20px;color:var(--navy)}
+.hero-lead{font-size:17px;color:var(--muted);max-width:52ch;margin:0 0 30px}
+.btn-row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:32px}
+.btn-primary{display:inline-flex;align-items:center;gap:9px;background:var(--red);color:#fff;font-weight:600;font-size:15px;padding:14px 24px;border-radius:10px;box-shadow:0 6px 18px rgba(200,35,44,.22);transition:background .18s,transform .18s}
+.btn-primary:hover{background:var(--red-hover);transform:translateY(-1px)}
+.btn-secondary{display:inline-flex;align-items:center;gap:9px;background:#fff;color:var(--navy);font-weight:600;font-size:15px;padding:14px 22px;border-radius:10px;border:1px solid var(--line);transition:border-color .18s,transform .18s}
+.btn-secondary:hover{border-color:rgba(14,29,64,.25);transform:translateY(-1px)}
+.hero-facts{display:flex;flex-wrap:wrap;gap:24px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.hero-facts strong{color:var(--navy);font-weight:600}
+
+/* Hero studio visual */
+.studio-card{background:#fff;border-radius:22px;padding:22px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.studio-art{border-radius:14px;overflow:hidden;margin-bottom:16px}
+.swatch-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.swatch{background:var(--tint);border-radius:10px;padding:12px 14px}
+.swatch small{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.swatch strong{font-size:14px;color:var(--navy)}
+
+/* Sections */
+section{padding:76px 0}
+.section-tint{background:var(--tint)}
+.sec-head{max-width:640px;margin-bottom:44px}
+.sec-kicker{font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+h2{font-family:var(--display);font-size:clamp(28px,3.2vw,38px);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px;color:var(--navy)}
+.sec-sub{font-size:16.5px;color:var(--muted);margin:0}
+
+/* 6-card services */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc-card{background:#fff;border-radius:16px;padding:28px;border:1px solid var(--line);transition:transform .2s,box-shadow .2s}
+.svc-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.svc-icon{width:46px;height:46px;border-radius:12px;background:var(--red-soft);display:grid;place-items:center;margin-bottom:18px}
+.svc-card h3{font-family:var(--display);font-size:20px;font-weight:700;margin:0 0 8px;color:var(--navy);line-height:1.25}
+.svc-card p{margin:0;color:var(--muted);font-size:14.8px}
+
+/* Why Choose Us */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.pillar{background:var(--tint);border-radius:16px;padding:30px;border:1px solid var(--line)}
+.pillar-num{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--red);margin-bottom:12px}
+.pillar h3{font-family:var(--display);font-size:21px;margin:0 0 10px;color:var(--navy)}
+.pillar p{margin:0;color:var(--muted);font-size:15px}
+
+/* Service area + Estimate split */
+.area-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.city-pills{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 0}
+.city-pill{background:#fff;border:1px solid var(--line);color:var(--navy);font-weight:600;font-size:14px;padding:9px 16px;border-radius:999px}
+.estimate-box{background:var(--navy);color:#fff;border-radius:22px;padding:38px;box-shadow:var(--shadow)}
+.estimate-box h3{font-family:var(--display);font-size:26px;margin:0 0 10px;color:#fff}
+.estimate-box p{color:rgba(255,255,255,.78);margin:0 0 24px;font-size:15.5px}
+.est-meta{display:grid;gap:12px;margin-bottom:26px;font-size:14.5px}
+.est-meta div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.12)}
+.est-meta strong{word-break:break-word}
+.est-meta span{color:rgba(255,255,255,.68)}
+.est-meta strong{color:#fff;text-align:right}
+.est-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn-ghost-dark{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.11);color:#fff;font-weight:600;font-size:14.5px;padding:13px 20px;border-radius:10px;border:1px solid rgba(255,255,255,.18);transition:background .18s}
+.btn-ghost-dark:hover{background:rgba(255,255,255,.18)}
+
+/* Footer */
+footer{padding:40px 0 96px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.foot-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.foot-note{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px}
+
+/* Mobile sticky bar */
+.mobile-sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;grid-template-columns:1fr 1fr;gap:10px;background:rgba(14,29,64,.96);backdrop-filter:blur(12px);padding:10px;border-radius:14px;box-shadow:0 12px 32px rgba(14,29,64,.28);transform:translateY(120%);transition:transform .25s ease}
+.mobile-sticky.show{transform:translateY(0)}
+.mobile-sticky a{display:flex;align-items:center;justify-content:center;gap:8px;height:46px;border-radius:10px;font-weight:600;font-size:14.5px}
+.ms-call{background:var(--red);color:#fff}
+.ms-mail{background:rgba(255,255,255,.13);color:#fff}
+
+@media (max-width:960px){
+  nav{display:none}
+  .hero-grid,.grid-3,.pillars,.area-grid{grid-template-columns:1fr}
+  .hero{padding:44px 0 56px}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .swatch-bar{grid-template-columns:1fr}
+  .nav-cta{padding:9px 14px;font-size:13px}
+  .brand{min-width:0;gap:10px}
+  .brand-name{font-size:18px}
+  .brand-sub{display:none}
+  .cta-full{display:none}
+  .cta-short{display:inline}
+  .nav-cta{padding:9px 14px;font-size:13.5px}
+  .estimate-box{padding:28px 22px}
+  .mobile-sticky{display:grid}
+}
+</style>
+</head>
+<body>
+<div class="preview-bar"><strong>Custom Homepage Redesign Preview</strong> — Prepared for 615 Remodeling (R&amp;G LLC)</div>
+
+<header>
+  <div class="wrap nav-row">
+    <a class="brand" href="#top">
+      <svg width="42" height="42" viewBox="0 0 42 42" fill="none" aria-hidden="true">
+        <rect width="42" height="42" rx="11" fill="#0E1D40"/>
+        <path d="M9 23L21 12L33 23" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M14 21V30H28V21" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="18" y="23" width="6" height="7" rx="1" fill="#C8232C"/>
+      </svg>
+      <div>
+        <div class="brand-name">615 Remodeling</div>
+        <div class="brand-sub">R&amp;G LLC · Middle Tennessee</div>
+      </div>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#why-us">Why Choose Us</a>
+      <a href="#areas">Service Area</a>
+      <a href="#contact">Free Estimate</a>
+    </nav>
+    <a class="nav-cta" href="tel:6159987974" aria-label="Call (615) 998-7974"><span class="cta-full">Call (615) 998-7974</span><span class="cta-short">Call Now</span></a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker-pill"><span class="kicker-dot"></span>Painting, Drywall &amp; Exterior Finishes · Middle TN</div>
+        <h1>Transform Your Space with Clean, Guaranteed Craftsmanship.</h1>
+        <p class="hero-lead">Serving Brentwood, Franklin, Gallatin, Hendersonville, Nashville, and surrounding communities with interior and exterior painting, drywall, pressure washing, and wood staining.</p>
+        <div class="btn-row">
+          <a class="btn-primary" href="tel:6159987974">Get a Free Estimate · (615) 998-7974</a>
+          <a class="btn-secondary" href="mailto:info@615remodelingtn.com">Email Our Team</a>
+        </div>
+        <div class="hero-facts">
+          <div><strong>Hours:</strong> Mon – Sat, 8:00 AM – 6:00 PM</div>
+          <div><strong>Email:</strong> info@615remodelingtn.com</div>
+        </div>
+      </div>
+
+      <div class="studio-card">
+        <div class="studio-art">
+          <svg viewBox="0 0 480 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interior painting and Middle Tennessee residential remodeling illustration">
+            <rect width="480" height="300" fill="#0E1D40"/>
+            <!-- Subtle Nashville roofline & residential facade -->
+            <path d="M0 220H480V300H0V220Z" fill="#162A56"/>
+            <!-- Modern painted wall panels -->
+            <rect x="44" y="42" width="236" height="196" rx="12" fill="#F5F7FA"/>
+            <rect x="44" y="42" width="118" height="196" rx="12" fill="#E8EEF7"/>
+            <!-- Crisp red accent paint roll -->
+            <path d="M162 42H268C274.627 42 280 47.3726 280 54V150H162V42Z" fill="#C8232C"/>
+            <!-- Paint roller -->
+            <rect x="172" y="136" width="96" height="26" rx="13" fill="#FFFFFF" stroke="#0E1D40" stroke-width="3"/>
+            <path d="M268 149H284V186H220V212" stroke="#0E1D40" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="211" y="206" width="18" height="44" rx="8" fill="#0E1D40"/>
+            <!-- Architectural house elevation card on right -->
+            <rect x="304" y="56" width="136" height="178" rx="12" fill="#1B3266"/>
+            <path d="M324 134L372 94L420 134" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="336" y="134" width="72" height="62" rx="4" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-width="2.5"/>
+            <rect x="361" y="162" width="22" height="34" rx="3" fill="#C8232C"/>
+            <rect x="328" y="210" width="88" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.3"/>
+            <!-- Color chips -->
+            <circle cx="72" cy="70" r="10" fill="#0E1D40"/>
+            <circle cx="98" cy="70" r="10" fill="#C8232C"/>
+            <circle cx="124" cy="70" r="10" fill="#D5DFEE"/>
+          </svg>
+        </div>
+        <div class="swatch-bar">
+          <div class="swatch"><small>Painting</small><strong>Interior &amp; Exterior</strong></div>
+          <div class="swatch"><small>Drywall &amp; Wood</small><strong>Complete Prep</strong></div>
+          <div class="swatch"><small>Estimates</small><strong>Free &amp; Honest</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section-tint">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Our Core Services</div>
+        <h2>Imagine the Difference a Professional Touch Makes.</h2>
+        <p class="sec-sub">Every surface prepared properly, finished cleanly, and completed on schedule.</p>
+      </div>
+      <div class="grid-3">
+        <article class="svc-card">
+          <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C8232C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 3H6a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z"/><path d="M20 7h1a1 1 0 0 1 1 1v3a2 2 0 0 1-2 2h-8v8"/></svg></div>
+          <h3>Interior Painting</h3>
+          <p>Refresh your home with vibrant, clean colors and crisp lines that reflect your style.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C8232C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10z"/><path d="M9 22V12h6v10"/></svg></div>
+          <h3>Exterior Painting</h3>
+          <p>Add instant curb appeal and long-lasting weather protection to your home or property.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C8232C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h18M12 3v18"/></svg></div>
+          <h3>Drywall Installation &amp; Finishing</h3>
+          <p>Seamless, smooth walls expertly hung, taped, and finished ready for paint or texture.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C8232C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+          <h3>Drywall Repairs</h3>
+          <p>From small holes to full patches, we restore damaged walls to like-new condition.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C8232C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div>
+          <h3>Pressure Washing</h3>
+          <p>Blast away built-up dirt and mildew for a bright, refreshed exterior look.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C8232C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 16l6-12 6 12"/><path d="M8 12h8"/></svg></div>
+          <h3>Wood Staining</h3>
+          <p>Enhance and protect your decks, fences, and wood accents with rich, durable finishes.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why-us">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Why Choose Us</div>
+        <h2>Reliable. Skilled. Guaranteed Satisfaction.</h2>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <div class="pillar-num">01 · QUALITY</div>
+          <h3>Quality Craftsmanship</h3>
+          <p>We treat your home like our own, using premium materials and expert techniques for a flawless finish every time.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-num">02 · FULL-SCOPE</div>
+          <h3>Complete Service</h3>
+          <p>From drywall installation and repairs to painting, pressure washing, and wood staining, we handle every step with precision.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-num">03 · REPUTATION</div>
+          <h3>Honesty &amp; Cleanliness</h3>
+          <p>With years of experience in Middle Tennessee, we have built a reputation for honesty, tidy job sites, and guaranteed results.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="areas" class="section-tint">
+    <div class="wrap area-grid">
+      <div>
+        <div class="sec-kicker">Where We Work</div>
+        <h2>Proudly Serving Middle Tennessee Homeowners.</h2>
+        <p class="sec-sub">If you are nearby in Sumner, Davidson, or Williamson County, our crew is ready to help refresh your interior or exterior.</p>
+        <div class="city-pills">
+          <span class="city-pill">Brentwood</span>
+          <span class="city-pill">Franklin</span>
+          <span class="city-pill">Hendersonville</span>
+          <span class="city-pill">Gallatin</span>
+          <span class="city-pill">Nashville</span>
+          <span class="city-pill">Surrounding Communities</span>
+        </div>
+      </div>
+
+      <div class="estimate-box" id="contact">
+        <h3>Request Your Free Estimate</h3>
+        <p>Call or email 615 Remodeling R&amp;G LLC today to talk through your painting, drywall, pressure washing, or wood staining project.</p>
+        <div class="est-meta">
+          <div><span>Phone</span><strong><a href="tel:6159987974">(615) 998-7974</a></strong></div>
+          <div><span>Email</span><strong><a href="mailto:info@615remodelingtn.com">info@615remodelingtn.com</a></strong></div>
+          <div><span>Hours</span><strong>Mon – Sat · 8:00 AM – 6:00 PM</strong></div>
+        </div>
+        <div class="est-actions">
+          <a class="btn-primary" href="tel:6159987974">Call (615) 998-7974</a>
+          <a class="btn-ghost-dark" href="mailto:info@615remodelingtn.com">Email for Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <div><strong>615 Remodeling (R&amp;G LLC)</strong> · Serving Brentwood, Franklin, Hendersonville, Gallatin &amp; Nashville</div>
+      <div>(615) 998-7974 · info@615remodelingtn.com</div>
+    </div>
+    <div class="foot-note">Custom homepage redesign preview prepared for 615 Remodeling (R&amp;G LLC). Not an official live website.</div>
+  </div>
+</footer>
+
+<div class="mobile-sticky" id="mobileSticky" aria-label="Quick contact">
+  <a class="ms-call" href="tel:6159987974">Call (615) 998-7974</a>
+  <a class="ms-mail" href="mailto:info@615remodelingtn.com">Free Estimate</a>
+</div>
+<script>
+const bar=document.getElementById('mobileSticky');
+const onScroll=()=>{if(window.scrollY>260){bar.classList.add('show')}else{bar.classList.remove('show')}};
+window.addEventListener('scroll',onScroll,{passive:true});
+onScroll();
+</script>
+</body>
+</html>

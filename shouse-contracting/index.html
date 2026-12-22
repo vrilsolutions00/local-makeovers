@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%231A1E24'/%3E%3Cpath d='M10 27l7-14h6l7 14h-5l-5-10-5 10h-5z' fill='%23C0392B'/%3E%3C/svg%3E">
+<title>Shouse Contracting — Excavation, General Contracting &amp; Hauling in Greenbrier, TN (Homepage Redesign Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --slate:#1A1E24; --slate-2:#252B33; --crimson:#C0392B; --crimson-hover:#A32D21; --crimson-soft:#FBECEB;
+  --stone:#F7F5F0; --surface:#FFFFFF; --surface-warm:#F1EDE5; --ink:#1A1E24; --muted:#575F6B;
+  --line:rgba(26,30,36,.09);
+  --display:'Outfit',system-ui,sans-serif; --body:'Plus Jakarta Sans',system-ui,sans-serif;
+  --shadow:0 2px 10px rgba(26,30,36,.04), 0 18px 40px rgba(26,30,36,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--stone);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+svg{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+/* Preview banner */
+.preview-bar{background:var(--slate);color:rgba(255,255,255,.86);font-size:13px;padding:9px 16px;text-align:center}
+.preview-bar strong{color:#fff;font-weight:600}
+
+/* Header */
+header{position:sticky;top:0;z-index:40;background:rgba(247,245,240,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-name{font-family:var(--display);font-size:20px;font-weight:700;letter-spacing:-.02em;color:var(--slate);line-height:1.1}
+.brand-sub{font-size:12px;color:var(--muted);font-weight:500}
+nav{display:flex;align-items:center;gap:28px}
+nav a{font-size:14.5px;font-weight:500;color:var(--muted);transition:color .18s}
+nav a:hover{color:var(--slate)}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--crimson);color:#fff;font-weight:600;font-size:14px;padding:11px 20px;border-radius:10px;transition:background .18s,transform .18s;white-space:nowrap}
+.nav-cta:hover{background:var(--crimson-hover);transform:translateY(-1px)}
+.cta-short{display:none}
+
+/* Hero */
+.hero{padding:64px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--crimson);background:var(--crimson-soft);padding:6px 14px;border-radius:999px;margin-bottom:20px}
+h1{font-family:var(--display);font-size:clamp(36px,4.4vw,54px);line-height:1.08;letter-spacing:-.025em;margin:0 0 20px;color:var(--slate)}
+.hero-lead{font-size:17.5px;color:var(--muted);max-width:52ch;margin:0 0 32px}
+.btn-row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:36px}
+.btn-primary{display:inline-flex;align-items:center;gap:9px;background:var(--crimson);color:#fff;font-weight:600;font-size:15px;padding:14px 24px;border-radius:10px;box-shadow:0 6px 18px rgba(192,57,43,.22);transition:background .18s,transform .18s}
+.btn-primary:hover{background:var(--crimson-hover);transform:translateY(-1px)}
+.btn-secondary{display:inline-flex;align-items:center;gap:9px;background:var(--surface);color:var(--slate);font-weight:600;font-size:15px;padding:14px 22px;border-radius:10px;border:1px solid var(--line);transition:border-color .18s,transform .18s}
+.btn-secondary:hover{border-color:rgba(26,30,36,.25);transform:translateY(-1px)}
+.trust-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-top:24px;border-top:1px solid var(--line)}
+.trust-item strong{display:block;font-family:var(--display);font-size:16px;font-weight:700;color:var(--slate)}
+.trust-item span{font-size:13px;color:var(--muted)}
+
+/* Hero visual card */
+.hero-card{background:var(--surface);border-radius:20px;padding:24px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-art{border-radius:14px;overflow:hidden;background:var(--slate);margin-bottom:18px}
+.hero-card-meta{display:grid;grid-template-columns:auto 1fr;gap:12px}
+.meta-pill{background:var(--stone);border-radius:12px;padding:14px 16px}
+.meta-pill small{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:3px;font-weight:600}
+.meta-pill strong{font-size:14.5px;color:var(--slate);font-weight:600}
+
+/* Sections */
+section{padding:72px 0}
+.section-light{background:var(--surface)}
+.sec-head{max-width:640px;margin-bottom:44px}
+.sec-kicker{font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--crimson);margin-bottom:10px}
+h2{font-family:var(--display);font-size:clamp(28px,3.2vw,38px);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px;color:var(--slate)}
+.sec-sub{font-size:16.5px;color:var(--muted);margin:0}
+
+/* Service cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--stone);border-radius:16px;padding:30px;border:1px solid var(--line);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.icon-box{width:50px;height:50px;border-radius:12px;background:var(--surface);display:grid;place-items:center;margin-bottom:20px;box-shadow:0 2px 8px rgba(26,30,36,.05)}
+.card h3{font-family:var(--display);font-size:20px;font-weight:700;margin:0 0 10px;color:var(--slate);line-height:1.25}
+.card p{margin:0;color:var(--muted);font-size:15px}
+
+/* About split */
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:start}
+.about-copy p{color:var(--muted);font-size:16.5px;margin:0 0 18px}
+.cred-panel{background:var(--slate);color:#fff;border-radius:20px;padding:34px;box-shadow:var(--shadow)}
+.cred-panel h3{font-family:var(--display);font-size:22px;margin:0 0 20px;color:#fff}
+.cred-list{display:grid;gap:14px;margin-bottom:26px}
+.cred-row{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 16px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.1);font-size:14.5px}
+.cred-row strong{word-break:break-word}
+.cred-row span{color:rgba(255,255,255,.68)}
+.cred-row strong{color:#fff;font-weight:600;text-align:right}
+.badge-row{display:flex;flex-wrap:wrap;gap:10px}
+.badge{background:rgba(255,255,255,.1);color:#fff;font-size:13px;font-weight:600;padding:7px 13px;border-radius:999px}
+
+/* Process */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.step{background:var(--surface);border-radius:16px;padding:28px;border:1px solid var(--line)}
+.step-num{font-family:var(--display);font-size:13px;font-weight:700;letter-spacing:.1em;color:var(--crimson);margin-bottom:12px}
+.step h3{font-family:var(--display);font-size:19px;margin:0 0 8px;color:var(--slate)}
+.step p{margin:0;color:var(--muted);font-size:14.5px}
+
+/* CTA band */
+.cta-band{background:var(--slate);color:#fff;border-radius:24px;padding:52px 48px;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.cta-band h2{color:#fff;margin:0 0 10px}
+.cta-band p{color:rgba(255,255,255,.76);margin:0;max-width:52ch}
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn-ghost-dark{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);color:#fff;font-weight:600;font-size:15px;padding:14px 22px;border-radius:10px;border:1px solid rgba(255,255,255,.16);transition:background .18s}
+.btn-ghost-dark:hover{background:rgba(255,255,255,.18)}
+
+/* Footer */
+footer{padding:40px 0 96px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.foot-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.foot-note{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+
+/* Mobile sticky bar */
+.mobile-sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;grid-template-columns:1fr 1fr;gap:10px;background:rgba(26,30,36,.95);backdrop-filter:blur(12px);padding:10px;border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.24);transform:translateY(120%);transition:transform .25s ease}
+.mobile-sticky.show{transform:translateY(0)}
+.mobile-sticky a{display:flex;align-items:center;justify-content:center;gap:8px;height:46px;border-radius:10px;font-weight:600;font-size:14.5px}
+.ms-call{background:var(--crimson);color:#fff}
+.ms-mail{background:rgba(255,255,255,.12);color:#fff}
+
+@media (max-width:960px){
+  nav{display:none}
+  .hero-grid,.about-grid,.grid-3,.steps{grid-template-columns:1fr}
+  .hero{padding:44px 0 56px}
+  .cta-band{padding:36px 28px}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .trust-row{grid-template-columns:1fr;gap:12px}
+  .hero-card-meta{grid-template-columns:1fr}
+  .nav-cta{padding:9px 14px;font-size:13px}
+  .brand{min-width:0;gap:10px}
+  .brand-name{font-size:17px}
+  .brand-sub{display:none}
+  .cta-full{display:none}
+  .cta-short{display:inline}
+  .nav-cta{padding:9px 14px;font-size:13.5px}
+  .cred-panel{padding:26px 22px}
+  .meta-pill strong{word-break:break-word;font-size:13.5px}
+  .mobile-sticky{display:grid}
+}
+</style>
+</head>
+<body>
+<div class="preview-bar"><strong>Custom Homepage Redesign Preview</strong> — Prepared for Shouse Contracting (Greenbrier, TN)</div>
+
+<header>
+  <div class="wrap nav-row">
+    <a class="brand" href="#top">
+      <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <rect width="40" height="40" rx="10" fill="#1A1E24"/>
+        <path d="M9 28L16.5 13H23.5L31 28H25.8L20 16.4L14.2 28H9Z" fill="#C0392B"/>
+        <rect x="13" y="25" width="14" height="3" rx="1.5" fill="#F7F5F0"/>
+      </svg>
+      <div>
+        <div class="brand-name">Shouse Contracting</div>
+        <div class="brand-sub">Greenbrier, TN · Licensed, Bonded &amp; Insured</div>
+      </div>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#process">How We Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="tel:6157673111" aria-label="Call (615) 767-3111">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="cta-full">(615) 767-3111</span><span class="cta-short">Call</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Greenbrier, TN · Licensed, Bonded &amp; Insured</div>
+        <h1>Excavation, Contracting &amp; Heavy Hauling Built to Last.</h1>
+        <p class="hero-lead">From land clearing and site preparation to renovations, full construction builds, and heavy equipment transport, Shouse Contracting delivers dependable craftsmanship from start to finish.</p>
+        <div class="btn-row">
+          <a class="btn-primary" href="tel:6157673111">Call (615) 767-3111</a>
+          <a class="btn-secondary" href="mailto:office@ShouseContractingllc.com">Email for an Estimate</a>
+        </div>
+        <div class="trust-row">
+          <div class="trust-item"><strong>Licensed &amp; Bonded</strong><span>Fully insured protection</span></div>
+          <div class="trust-item"><strong>Mon – Fri · 8–5</strong><span>Reliable local scheduling</span></div>
+          <div class="trust-item"><strong>Greenbrier, TN</strong><span>Serving Robertson County &amp; beyond</span></div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-art">
+          <svg viewBox="0 0 480 310" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Excavation and site preparation illustration">
+            <rect width="480" height="310" fill="#1A1E24"/>
+            <circle cx="388" cy="76" r="54" fill="#C0392B" fill-opacity="0.16"/>
+            <circle cx="388" cy="76" r="32" fill="#C0392B" fill-opacity="0.28"/>
+            <!-- Subtle topographic grid -->
+            <path d="M0 195C90 175 160 212 250 192C335 173 405 186 480 170V310H0V195Z" fill="#252B33"/>
+            <path d="M0 232C110 218 195 248 310 228C385 215 435 224 480 218V310H0V232Z" fill="#303842"/>
+            <path d="M0 268C130 258 240 278 360 262C420 254 455 260 480 258V310H0V268Z" fill="#3D4652"/>
+            <!-- Stylized Excavator -->
+            <g transform="translate(88 92)">
+              <!-- Tracks -->
+              <rect x="28" y="128" width="118" height="28" rx="14" fill="#111418" stroke="#687382" stroke-width="2.5"/>
+              <circle cx="48" cy="142" r="7" fill="#687382"/>
+              <circle cx="87" cy="142" r="7" fill="#687382"/>
+              <circle cx="126" cy="142" r="7" fill="#687382"/>
+              <!-- Chassis & Cab -->
+              <rect x="34" y="100" width="106" height="26" rx="5" fill="#C0392B"/>
+              <path d="M58 58H116L130 100H50L58 58Z" fill="#E6E1D6"/>
+              <path d="M68 68H109L118 93H62L68 68Z" fill="#1A1E24"/>
+              <rect x="36" y="76" width="22" height="24" rx="3" fill="#2E3540"/>
+              <!-- Boom & Arm -->
+              <path d="M126 96L205 26L266 78" stroke="#C0392B" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M126 96L205 26L266 78" stroke="#E86A5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- Bucket -->
+              <path d="M258 76L294 94L282 126L248 112L258 76Z" fill="#F1EDE5"/>
+              <path d="M282 126L292 132M272 122L280 128M261 118L268 124" stroke="#C0392B" stroke-width="3" stroke-linecap="round"/>
+            </g>
+            <!-- Grade elevation label -->
+            <rect x="24" y="24" width="184" height="32" rx="8" fill="#252B33"/>
+            <circle cx="40" cy="40" r="4.5" fill="#C0392B"/>
+            <text x="54" y="44" fill="#F7F5F0" font-family="Outfit, sans-serif" font-size="12" font-weight="600" letter-spacing="0.06em">SITE PREP &amp; CONTRACTING</text>
+          </svg>
+        </div>
+        <div class="hero-card-meta">
+          <div class="meta-pill">
+            <small>Direct Line</small>
+            <strong style="white-space:nowrap">(615) 767-3111</strong>
+          </div>
+          <div class="meta-pill">
+            <small>Project Inquiries</small>
+            <strong>office@ShouseContractingllc.com</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section-light">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Core Capabilities</div>
+        <h2>One Dependable Crew from Groundwork to Build.</h2>
+        <p class="sec-sub">Whether you are clearing land, renovating a property, or moving heavy equipment, every project receives the same precision and care.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C0392B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19h18"/><path d="M5 19l4-9 4 5 3-7 3 11"/></svg>
+          </div>
+          <h3>Excavation &amp; Land Clearing</h3>
+          <p>Site preparation, grading, trenching, and thorough land clearing handled safely and accurately to set a solid foundation for your build.</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C0392B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg>
+          </div>
+          <h3>General Contracting &amp; Construction</h3>
+          <p>From targeted home improvements and full renovations to large-scale construction builds, managed with clear communication and attention to detail.</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C0392B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="6" width="15" height="10" rx="2"/><path d="M16 10h4l3 3v3h-7V10z"/><circle cx="6" cy="18" r="2"/><circle cx="19" cy="18" r="2"/></svg>
+          </div>
+          <h3>Hauling, Dump Trucking &amp; Equipment Transport</h3>
+          <p>Dependable material hauling, dump trucking, and heavy equipment transportation to keep your job site supplied and on schedule.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <div class="sec-kicker">About Shouse Contracting</div>
+        <h2>We Make Your Dreams A Reality — Built on Quality First.</h2>
+        <p>At Shouse Contracting, we are committed to delivering exceptional craftsmanship and dependable service on every project we undertake. Our experienced team approaches each job with professionalism, ensuring precision, durability, and attention to detail from start to finish.</p>
+        <p>We believe your project—whether it is a minor home improvement, a full renovation, or a large-scale construction build—deserves the same level of care and expertise. That is why we take the time to understand your goals and exceed expectations.</p>
+      </div>
+      <aside class="cred-panel">
+        <h3>Company Details &amp; Hours</h3>
+        <div class="cred-list">
+          <div class="cred-row"><span>Location</span><strong>Greenbrier, TN 37073</strong></div>
+          <div class="cred-row"><span>Phone</span><strong><a href="tel:6157673111">(615) 767-3111</a></strong></div>
+          <div class="cred-row"><span>Email</span><strong><a href="mailto:office@ShouseContractingllc.com">office@ShouseContractingllc.com</a></strong></div>
+          <div class="cred-row"><span>Business Hours</span><strong>Mon – Fri · 8:00 AM – 5:00 PM</strong></div>
+        </div>
+        <div class="badge-row">
+          <span class="badge">Licensed</span>
+          <span class="badge">Bonded</span>
+          <span class="badge">Insured</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="process" class="section-light">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">How We Work</div>
+        <h2>Straightforward, Dependable Project Delivery.</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01 · CONSULTATION</div>
+          <h3>Discuss Your Site &amp; Scope</h3>
+          <p>Call or email our Greenbrier office to walk through your excavation, contracting, or hauling needs and timeline.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">02 · EXECUTION</div>
+          <h3>Precision on the Job Site</h3>
+          <p>Our experienced crew arrives prepared with the right equipment and maintains clean, durable workmanship throughout the build.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">03 · COMPLETION</div>
+          <h3>Thorough Final Walkthrough</h3>
+          <p>We verify every detail against your expectations so your property is ready for the next phase—on time and built to last.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>Ready to Start Your Next Project?</h2>
+          <p>Reach out to Shouse Contracting in Greenbrier, TN Monday through Friday, 8:00 AM – 5:00 PM to talk through your project.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn-primary" href="tel:6157673111">Call (615) 767-3111</a>
+          <a class="btn-ghost-dark" href="mailto:office@ShouseContractingllc.com">office@ShouseContractingllc.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <div><strong>Shouse Contracting</strong> · Greenbrier, TN 37073 · Licensed, Bonded &amp; Insured</div>
+      <div>(615) 767-3111 · office@ShouseContractingllc.com</div>
+    </div>
+    <div class="foot-note">Custom homepage redesign preview prepared for Shouse Contracting. Not an official live website.</div>
+  </div>
+</footer>
+
+<div class="mobile-sticky" id="mobileSticky" aria-label="Quick contact">
+  <a class="ms-call" href="tel:6157673111">Call (615) 767-3111</a>
+  <a class="ms-mail" href="mailto:office@ShouseContractingllc.com">Email Office</a>
+</div>
+<script>
+const bar=document.getElementById('mobileSticky');
+const onScroll=()=>{if(window.scrollY>260){bar.classList.add('show')}else{bar.classList.remove('show')}};
+window.addEventListener('scroll',onScroll,{passive:true});
+onScroll();
+</script>
+</body>
+</html>
