@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Walt's Garage — Auto Repair &amp; Maintenance in Portland, TN</title>
+<meta name="description" content="Local auto repair and maintenance in Portland, TN: oil changes, brake and tire service, alignments, and suspension.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#F4F6F8;--surface:#FFFFFF;--ink:#14202B;--muted:#55636F;--dark:#0F2A43;--dark-2:#1C4468;--bar:#0A1C2E;--accent:#C2410C;--accent-dark:#9A3412;--accent-glow:rgba(194,65,12,.26);--soft:#FDECE3;--stage-a:#E7F0E3;--stage-b:#DCE7F1;--line:rgba(15,42,67,.1);--shadow:0 2px 14px rgba(15,42,67,.06);--shadow-lg:0 22px 48px rgba(15,42,67,.13);}
+
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  svg{display:block;flex-shrink:0}
+  a{color:inherit;text-decoration:none}
+  .container{width:100%;max-width:1180px;margin:0 auto;padding:0 24px}
+  .preview-bar{background:var(--bar);color:rgba(255,255,255,.88);font-size:13px;padding:9px 16px;text-align:center;letter-spacing:.01em}
+  .preview-bar strong{color:#fff;font-weight:600}
+  header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+  .brand{display:flex;align-items:center;gap:12px;min-width:0}
+  .brand-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--dark));color:#fff;display:grid;place-items:center;flex-shrink:0}
+  .brand-name{font-family:'Sora',system-ui,sans-serif;font-size:19px;font-weight:700;color:var(--dark);letter-spacing:-.02em;line-height:1.1}
+  .brand-sub{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+  nav.desktop-nav{display:flex;align-items:center;gap:28px}
+  nav.desktop-nav a{font-size:14px;font-weight:600;color:var(--muted);transition:color .18s}
+  nav.desktop-nav a:hover{color:var(--dark)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:14.5px;padding:12px 22px;border-radius:999px;transition:all .18s;white-space:nowrap;border:1px solid transparent}
+  .btn-accent{background:var(--accent);color:#fff;box-shadow:0 6px 18px var(--accent-glow)}
+  .btn-accent:hover{background:var(--accent-dark);transform:translateY(-1px)}
+  .btn-dark{background:var(--dark);color:#fff}
+  .btn-dark:hover{transform:translateY(-1px)}
+  .btn-outline{background:#fff;color:var(--dark);border-color:rgba(15,30,46,.16)}
+  .btn-outline:hover{border-color:var(--dark)}
+  .btn-light{background:#fff;color:var(--dark)}
+  .hero{background:radial-gradient(1200px 500px at 85% -10%,var(--soft) 0%,rgba(255,255,255,0) 60%),linear-gradient(180deg,#fff 0%,var(--bg) 100%);padding:64px 0 72px}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-dark);background:var(--soft);padding:6px 14px;border-radius:999px;margin-bottom:20px}
+  h1{font-family:'Sora',system-ui,sans-serif;font-size:clamp(34px,4.4vw,52px);line-height:1.08;letter-spacing:-.028em;margin:0 0 18px;color:var(--dark);font-weight:800}
+  h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lead{font-size:17.5px;color:var(--muted);margin:0 0 30px;max-width:560px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+  .hero-trust{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:13.5px;color:var(--dark);font-weight:500;padding-top:22px;border-top:1px solid var(--line)}
+  .hero-trust span{display:inline-flex;align-items:center;gap:7px}
+  .visual-card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:18px;box-shadow:var(--shadow-lg)}
+  .visual-stage{border-radius:18px;background:linear-gradient(160deg,var(--stage-a),var(--stage-b));padding:22px 18px 10px;overflow:hidden}
+  .stat-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+  .stat{background:var(--bg);border-radius:14px;padding:14px 10px;text-align:center}
+  .stat b{display:block;font-family:'Sora',system-ui,sans-serif;font-size:20px;color:var(--dark);letter-spacing:-.02em}
+  .stat span{font-size:12px;color:var(--muted);font-weight:500}
+  section{padding:84px 0}
+  .section-white{background:var(--surface)}
+  .section-head{max-width:680px;margin:0 0 40px}
+  .section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .kicker{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:10px}
+  h2{font-family:'Sora',system-ui,sans-serif;font-size:clamp(27px,3.2vw,38px);line-height:1.15;letter-spacing:-.025em;margin:0 0 14px;color:var(--dark);font-weight:700}
+  .section-head p{margin:0;color:var(--muted);font-size:16.5px}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s}
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+  .section-white .card{background:var(--bg);box-shadow:none}
+  .icon{width:46px;height:46px;border-radius:13px;background:var(--soft);color:var(--accent-dark);display:grid;place-items:center;margin-bottom:18px}
+  .card h3{font-family:'Sora',system-ui,sans-serif;font-size:19px;margin:0 0 8px;color:var(--dark);letter-spacing:-.01em}
+  .card p{margin:0 0 16px;font-size:14.8px;color:var(--muted);line-height:1.6}
+  .tag-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+  .tag{font-size:12.5px;font-weight:600;color:var(--dark);background:#fff;border:1px solid var(--line);padding:5px 11px;border-radius:999px}
+  .why{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+  .why-list{display:grid;gap:14px}
+  .why-item{display:flex;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px 22px;box-shadow:var(--shadow)}
+  .why-item .dot{width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--accent-dark);display:grid;place-items:center;flex-shrink:0}
+  .why-item h3{font-family:'Sora',system-ui,sans-serif;font-size:16.5px;margin:0 0 4px;color:var(--dark)}
+  .why-item p{margin:0;font-size:14.5px;color:var(--muted)}
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .review{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow)}
+  .review p{margin:0 0 18px;font-size:15px;color:var(--ink);line-height:1.65}
+  .review .who{font-size:13.5px;font-weight:600;color:var(--dark)}
+  .review .src{font-size:12.5px;color:var(--muted)}
+  .quote{font-family:'Sora',sans-serif;font-size:34px;line-height:1;color:var(--accent);margin-bottom:10px}
+  .band{background:linear-gradient(135deg,var(--dark) 0%,var(--dark-2) 100%);color:#fff;border-radius:26px;padding:44px 48px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+  .band h3{font-family:'Sora',system-ui,sans-serif;font-size:27px;margin:0 0 8px;letter-spacing:-.02em}
+  .band p{margin:0;color:rgba(255,255,255,.8);max-width:620px;font-size:15.5px}
+  .areas-wrap{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+  .area-chip{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:var(--dark);box-shadow:var(--shadow)}
+  .area-chip.primary{background:var(--soft);border-color:transparent;color:var(--accent-dark)}
+  .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+  .contact-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:34px;box-shadow:var(--shadow)}
+  .contact-list{display:grid;gap:18px;margin-top:22px}
+  .c-item strong{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:2px}
+  .c-item a,.c-item span{font-size:16px;font-weight:600;color:var(--dark)}
+  .c-item a:hover{color:var(--accent)}
+  .hours-card{background:var(--dark);color:#fff;border-radius:22px;padding:34px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+  .hours-card h3{font-family:'Sora',system-ui,sans-serif;font-size:23px;margin:0 0 14px}
+  .h-row{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:15px}
+  .h-row:last-of-type{border-bottom:0}
+  .h-row span:last-child{color:rgba(255,255,255,.82)}
+  footer{padding:36px 0 44px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);background:var(--surface)}
+  .footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center}
+  .mobile-bar{display:none}
+  @media (max-width:1024px){.hero-grid,.why,.contact-grid{grid-template-columns:1fr}.grid-4{grid-template-columns:repeat(2,1fr)}.reviews{grid-template-columns:1fr}}
+  @media (max-width:768px){
+    .nav-inner{min-height:66px;padding:10px 0;gap:10px}
+    .brand-mark{width:36px;height:36px;border-radius:10px}
+    .brand-name{font-size:15px}.brand-sub{font-size:11px}
+    header .btn{padding:9px 13px;font-size:12.5px}
+    nav.desktop-nav{display:none}
+    .hero{padding:40px 0 50px}
+    section{padding:56px 0}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .band{padding:30px 24px}
+    body{padding-bottom:76px}
+    .mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px;background:var(--bar);backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.14);transform:translateY(100%);transition:transform .25s ease}
+    .mobile-bar.visible{transform:translateY(0)}
+    .mobile-bar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:999px;font-weight:600;font-size:14.5px}
+    .mobile-bar .m-call{background:var(--accent);color:#fff}
+    .mobile-bar .m-mail{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.2)}
+  }
+  @media (max-width:420px){.grid-4{grid-template-columns:1fr}.stat-strip{grid-template-columns:repeat(3,1fr)}}
+
+:root{--bg:#F4F5F7;--surface:#FFFFFF;--ink:#161C24;--muted:#56606C;--dark:#243040;--dark-2:#35455A;--bar:#171F2A;--accent:#B45309;--accent-dark:#92400E;--accent-glow:rgba(180,83,9,.24);--soft:#FBEEDD;--stage-a:#E5EAF0;--stage-b:#F1EADF;--line:rgba(36,48,64,.1);--shadow:0 2px 14px rgba(36,48,64,.06);--shadow-lg:0 22px 48px rgba(36,48,64,.13)}
+</style>
+<style>.reviews.two{grid-template-columns:repeat(2,1fr);max-width:860px}@media (max-width:768px){.reviews.two{grid-template-columns:1fr}} .stat b{white-space:nowrap}@media (max-width:480px){.hero-grid>*{min-width:0}.visual-card,.visual-stage,.stat-strip{min-width:0}.stat-strip{grid-template-columns:repeat(3,minmax(0,1fr))}.stat{padding:12px 4px}.stat b{white-space:normal;font-size:13px}.stat span{overflow-wrap:anywhere}}</style>
+</head>
+<body>
+<div class="preview-bar">Free custom website preview built for <strong>Walt's Garage</strong> by Huff Solutions &middot; Springfield, TN</div>
+<header>
+  <div class="container nav-inner">
+    <a href="#top" class="brand">
+      <div class="brand-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16l1.5-5A2 2 0 0 1 8.4 9.5h7.2a2 2 0 0 1 1.9 1.5L19 16"/><rect x="3" y="16" width="18" height="4" rx="1.5"/><circle cx="7" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></svg></div>
+      <div><span class="brand-name">Walt's Garage</span><span class="brand-sub">Portland, TN &middot; Auto Repair &amp; Maintenance</span></div>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary"><a href="#services">Services</a><a href="#why">Why Us</a><a href="#areas">Service Areas</a><a href="#contact">Contact</a></nav>
+    <a href="tel:6153237002" class="btn btn-accent"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg> (615) 323-7002</a>
+  </div>
+</header>
+<main id="top">
+  <section class="hero"><div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Trust Walt's Garage &middot; Portland's Local Auto Care</div>
+      <h1>Reliable auto repair &amp; maintenance in <em>Portland, TN</em>.</h1>
+      <p class="lead">When your vehicle needs maintenance or repairs, trust Portland's local experts at Walt's Garage. From oil changes to brake service, we provide reliable and professional auto care to keep you safely on the road.</p>
+      <div class="hero-actions">
+        <a href="tel:6153237002" class="btn btn-accent"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg> Call (615) 323-7002</a>
+        <a href="mailto:info@waltsgaragellc.com?subject=Service%20Inquiry" class="btn btn-outline">Ask About Pricing</a>
+      </div>
+      <div class="hero-trust"><span><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Auto Repairs &amp; Maintenance</span><span><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Brake &amp; Tire Service</span><span><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Alignments &amp; Suspension</span></div>
+    </div>
+    <div class="visual-card">
+      <div class="visual-stage"><svg viewBox="0 0 440 240" style="width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a car with a wrench">
+<rect x="0" y="190" width="440" height="50" fill="#D9E1EA"/>
+<line x1="0" y1="214" x2="440" y2="214" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="22 16"/>
+<path d="M70 150 L92 104 Q98 92 112 92 H300 Q314 92 322 104 L350 150 Z" fill="#2B5C8A"/>
+<path d="M112 104 H200 V144 H96 Z" fill="#CFE3F2"/>
+<path d="M212 104 H298 L320 144 H212 Z" fill="#BBD6EA"/>
+<rect x="52" y="146" width="320" height="46" rx="14" fill="#35699B"/>
+<rect x="52" y="178" width="320" height="14" rx="6" fill="#244E77"/>
+<rect x="60" y="154" width="22" height="10" rx="4" fill="#FBE7A1"/>
+<rect x="342" y="154" width="22" height="10" rx="4" fill="#E5736B"/>
+<circle cx="118" cy="192" r="26" fill="#1E2937"/><circle cx="118" cy="192" r="12" fill="#C9D3DE"/>
+<circle cx="306" cy="192" r="26" fill="#1E2937"/><circle cx="306" cy="192" r="12" fill="#C9D3DE"/>
+<g transform="translate(372 70) rotate(35)">
+  <rect x="-7" y="0" width="14" height="70" rx="6" fill="#8C9BAA"/>
+  <path d="M-18 -26 h36 v14 a18 18 0 0 1 -12 8 v14 h-12 v-14 a18 18 0 0 1 -12 -8 z" fill="#A9B7C4"/>
+  <rect x="-7" y="-26" width="14" height="12" fill="#E7EDF2"/>
+</g>
+</svg></div>
+      <div class="stat-strip"><div class="stat"><b>M–F</b><span>8 AM – 5 PM</span></div><div class="stat"><b>Portland</b><span>TN 37148</span></div><div class="stat"><b>Local</b><span>Auto care</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="services" class="section-white"><div class="container">
+    <div class="section-head"><div class="kicker">Our Services</div><h2>Auto repairs, brakes, tires, and alignments</h2><p>Expert repairs and maintenance to keep your car running smoothly and safely.</p></div>
+    <div class="grid-4"><article class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L3 17.7 6.3 21l6.3-6.3a4 4 0 0 0 5.1-5.4l-2.6 2.6-2.4-2.4 2.6-2.6z"/></svg></div><h3>Auto Repairs &amp; Maintenance</h3><p>Whether it's an oil change or a major fix, Walt's Garage keeps your car running smoothly and safely.</p></article><article class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><polyline points="9 12 11 14 15 10"/></svg></div><h3>Brake Service</h3><p>Our technicians inspect, repair, and replace brake systems to keep you safe and road-ready.</p></article><article class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/></svg></div><h3>Tire Service</h3><p>Reliable tires are essential for safe driving. We inspect, repair, and replace tires to keep you road-ready.</p></article><article class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/></svg></div><h3>Alignments &amp; Suspension</h3><p>Precision alignment and suspension services that correct steering issues, tire wear, and handling problems.</p></article></div>
+  </div></section>
+
+  <section id="more"><div class="container">
+    <div class="section-head"><div class="kicker">Need a Quote?</div><h2>Clear and competitive rates</h2><p>Get in touch with our team for clear and competitive rates on all our services, from routine maintenance to major repairs.</p></div>
+    <div class="areas-wrap"><span class="area-chip">Routine Maintenance</span><span class="area-chip">Major Repairs</span><span class="area-chip">Brake &amp; Tire Service</span><span class="area-chip">Alignments &amp; Suspension</span></div>
+  </div></section>
+
+  <section id="why" class="section-white"><div class="container why">
+    <div class="section-head" style="margin:0"><div class="kicker">Why Drivers Trust Walt's Garage</div><h2>Portland's local experts</h2><p>Reliable and professional auto care to keep you safely on the road.</p></div>
+    <div class="why-list"><div class="why-item"><div class="dot"><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><h3>Expert Repairs &amp; Maintenance</h3><p>From an oil change to a major fix, we keep your car running smoothly and safely.</p></div></div><div class="why-item"><div class="dot"><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><h3>Safe, Road-Ready Brakes &amp; Tires</h3><p>Brake and tire inspection, repair, and replacement.</p></div></div><div class="why-item"><div class="dot"><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><h3>Smoother Handling</h3><p>Alignments and suspension work that correct steering issues, tire wear, and handling problems.</p></div></div><div class="why-item"><div class="dot"><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><h3>Honest Pricing</h3><p>Clear and competitive rates on routine maintenance and major repairs.</p></div></div></div>
+  </div></section>
+
+  <section id="reviews" class="section-white"><div class="container"><div class="section-head"><div class="kicker">Customer Reviews</div><h2>What Portland drivers say</h2></div><div class="reviews"><div class="review"><div class="quote">&ldquo;</div><p>Everything you should love about a small town mechanic! Great communication, down to earth, and didn't break the bank. They were really fast as well. I would happily do business with them again.</p><div class="who">Justin L</div><div class="src">Google Maps review</div></div><div class="review"><div class="quote">&ldquo;</div><p>This place rocks! They got my truck in and repaired earlier than they scheduled, and the bill was half of the quote because they found something easily repaired. Very honest and friendly people.</p><div class="who">Tim E</div><div class="src">Google Maps review</div></div><div class="review"><div class="quote">&ldquo;</div><p>They are friendly, have fair pricing, and truly appreciate their customers. They helped put my mind at ease (I'm a first time vehicle owner), figured out the problem, and had my truck back on the road within 24 hours!</p><div class="who">Mackenzie R</div><div class="src">Google Maps review</div></div></div></div></section>
+
+  <section><div class="container"><div class="band">
+    <div><h3>Need auto repair or maintenance?</h3><p>Call Walt's Garage in Portland, TN today.</p></div>
+    <a href="tel:6153237002" class="btn btn-light"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg> (615) 323-7002</a>
+  </div></div></section>
+
+  <section id="areas" class="section-white"><div class="container">
+    <div class="section-head"><div class="kicker">Areas We Serve</div><h2>Serving Portland, TN</h2></div>
+    <div class="areas-wrap"><span class="area-chip primary">Portland</span><span class="area-chip">Sumner County</span><span class="area-chip">&amp; surrounding communities</span></div>
+  </div></section>
+
+  <section id="contact"><div class="container contact-grid">
+    <div class="contact-card">
+      <div class="kicker">Contact</div><h2>Contact Walt's Garage</h2>
+      <p style="margin:0;color:var(--muted)">Call or email with a service inquiry or contact request.</p>
+      <div class="contact-list"><div class="c-item"><strong>Phone</strong><a href="tel:6153237002">(615) 323-7002</a></div><div class="c-item"><strong>Email</strong><a href="mailto:info@waltsgaragellc.com">info@waltsgaragellc.com</a></div><div class="c-item"><strong>Address</strong><span>3435 Academy Rd, Portland, TN 37148</span></div></div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px"><a href="tel:6153237002" class="btn btn-accent">Call Now</a><a href="mailto:info@waltsgaragellc.com" class="btn btn-outline">Email Us</a></div>
+    </div>
+    <div class="hours-card">
+      <div><h3>Business Hours</h3>
+        <div class="h-row"><span>Monday – Friday</span><span>8:00 AM – 5:00 PM</span></div>
+      </div>
+      <a href="tel:6153237002" class="btn btn-light" style="width:100%">Call (615) 323-7002</a>
+    </div>
+  </div></section>
+</main>
+<footer>
+  <div class="container footer-inner">
+    <span>&copy; Walt's Garage &middot; 3435 Academy Rd, Portland, TN 37148</span>
+    <span>Free custom website preview built for Walt's Garage by Huff Solutions</span>
+  </div>
+</footer>
+<div class="mobile-bar" id="mobileBar" aria-label="Quick contact">
+  <a href="tel:6153237002" class="m-call">Call (615) 323-7002</a>
+  <a href="mailto:info@waltsgaragellc.com" class="m-mail">Email Us</a>
+</div>
+<script>
+  const bar = document.getElementById('mobileBar');
+  const onScroll = () => bar.classList.toggle('visible', window.scrollY > 240);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+</script>
+</body>
+</html>

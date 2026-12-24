@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Risher HVAC — Heating &amp; AC Repair in Greenbrier, TN</title>
+<meta name="description" content="Owner-operated heating and cooling repair in Greenbrier, White House, and Springfield, TN.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#F4F6F8;--surface:#FFFFFF;--ink:#14202B;--muted:#55636F;--dark:#0F2A43;--dark-2:#1C4468;--bar:#0A1C2E;--accent:#C2410C;--accent-dark:#9A3412;--accent-glow:rgba(194,65,12,.26);--soft:#FDECE3;--stage-a:#E7F0E3;--stage-b:#DCE7F1;--line:rgba(15,42,67,.1);--shadow:0 2px 14px rgba(15,42,67,.06);--shadow-lg:0 22px 48px rgba(15,42,67,.13);}
+
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  svg{display:block;flex-shrink:0}
+  a{color:inherit;text-decoration:none}
+  .container{width:100%;max-width:1180px;margin:0 auto;padding:0 24px}
+  .preview-bar{background:var(--bar);color:rgba(255,255,255,.88);font-size:13px;padding:9px 16px;text-align:center;letter-spacing:.01em}
+  .preview-bar strong{color:#fff;font-weight:600}
+  header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+  .brand{display:flex;align-items:center;gap:12px;min-width:0}
+  .brand-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--dark));color:#fff;display:grid;place-items:center;flex-shrink:0}
+  .brand-name{font-family:'Sora',system-ui,sans-serif;font-size:19px;font-weight:700;color:var(--dark);letter-spacing:-.02em;line-height:1.1}
+  .brand-sub{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+  nav.desktop-nav{display:flex;align-items:center;gap:28px}
+  nav.desktop-nav a{font-size:14px;font-weight:600;color:var(--muted);transition:color .18s}
+  nav.desktop-nav a:hover{color:var(--dark)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:14.5px;padding:12px 22px;border-radius:999px;transition:all .18s;white-space:nowrap;border:1px solid transparent}
+  .btn-accent{background:var(--accent);color:#fff;box-shadow:0 6px 18px var(--accent-glow)}
+  .btn-accent:hover{background:var(--accent-dark);transform:translateY(-1px)}
+  .btn-dark{background:var(--dark);color:#fff}
+  .btn-dark:hover{transform:translateY(-1px)}
+  .btn-outline{background:#fff;color:var(--dark);border-color:rgba(15,30,46,.16)}
+  .btn-outline:hover{border-color:var(--dark)}
+  .btn-light{background:#fff;color:var(--dark)}
+  .hero{background:radial-gradient(1200px 500px at 85% -10%,var(--soft) 0%,rgba(255,255,255,0) 60%),linear-gradient(180deg,#fff 0%,var(--bg) 100%);padding:64px 0 72px}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-dark);background:var(--soft);padding:6px 14px;border-radius:999px;margin-bottom:20px}
+  h1{font-family:'Sora',system-ui,sans-serif;font-size:clamp(34px,4.4vw,52px);line-height:1.08;letter-spacing:-.028em;margin:0 0 18px;color:var(--dark);font-weight:800}
+  h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lead{font-size:17.5px;color:var(--muted);margin:0 0 30px;max-width:560px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+  .hero-trust{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:13.5px;color:var(--dark);font-weight:500;padding-top:22px;border-top:1px solid var(--line)}
+  .hero-trust span{display:inline-flex;align-items:center;gap:7px}
+  .visual-card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:18px;box-shadow:var(--shadow-lg)}
+  .visual-stage{border-radius:18px;background:linear-gradient(160deg,var(--stage-a),var(--stage-b));padding:22px 18px 10px;overflow:hidden}
+  .stat-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+  .stat{background:var(--bg);border-radius:14px;padding:14px 10px;text-align:center}
+  .stat b{display:block;font-family:'Sora',system-ui,sans-serif;font-size:20px;color:var(--dark);letter-spacing:-.02em}
+  .stat span{font-size:12px;color:var(--muted);font-weight:500}
+  section{padding:84px 0}
+  .section-white{background:var(--surface)}
+  .section-head{max-width:680px;margin:0 0 40px}
+  .section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .kicker{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:10px}
+  h2{font-family:'Sora',system-ui,sans-serif;font-size:clamp(27px,3.2vw,38px);line-height:1.15;letter-spacing:-.025em;margin:0 0 14px;color:var(--dark);font-weight:700}
+  .section-head p{margin:0;color:var(--muted);font-size:16.5px}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s}
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+  .section-white .card{background:var(--bg);box-shadow:none}
+  .icon{width:46px;height:46px;border-radius:13px;background:var(--soft);color:var(--accent-dark);display:grid;place-items:center;margin-bottom:18px}
+  .card h3{font-family:'Sora',system-ui,sans-serif;font-size:19px;margin:0 0 8px;color:var(--dark);letter-spacing:-.01em}
+  .card p{margin:0 0 16px;font-size:14.8px;color:var(--muted);line-height:1.6}
+  .tag-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+  .tag{font-size:12.5px;font-weight:600;color:var(--dark);background:#fff;border:1px solid var(--line);padding:5px 11px;border-radius:999px}
+  .why{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+  .why-list{display:grid;gap:14px}
+  .why-item{display:flex;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px 22px;box-shadow:var(--shadow)}
+  .why-item .dot{width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--accent-dark);display:grid;place-items:center;flex-shrink:0}
+  .why-item h3{font-family:'Sora',system-ui,sans-serif;font-size:16.5px;margin:0 0 4px;color:var(--dark)}
+  .why-item p{margin:0;font-size:14.5px;color:var(--muted)}
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .review{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow)}
+  .review p{margin:0 0 18px;font-size:15px;color:var(--ink);line-height:1.65}
+  .review .who{font-size:13.5px;font-weight:600;color:var(--dark)}
+  .review .src{font-size:12.5px;color:var(--muted)}
+  .quote{font-family:'Sora',sans-serif;font-size:34px;line-height:1;color:var(--accent);margin-bottom:10px}
+  .band{background:linear-gradient(135deg,var(--dark) 0%,var(--dark-2) 100%);color:#fff;border-radius:26px;padding:44px 48px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+  .band h3{font-family:'Sora',system-ui,sans-serif;font-size:27px;margin:0 0 8px;letter-spacing:-.02em}
+  .band p{margin:0;color:rgba(255,255,255,.8);max-width:620px;font-size:15.5px}
+  .areas-wrap{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+  .area-chip{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:var(--dark);box-shadow:var(--shadow)}
+  .area-chip.primary{background:var(--soft);border-color:transparent;color:var(--accent-dark)}
+  .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+  .contact-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:34px;box-shadow:var(--shadow)}
+  .contact-list{display:grid;gap:18px;margin-top:22px}
+  .c-item strong{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:2px}
+  .c-item a,.c-item span{font-size:16px;font-weight:600;color:var(--dark)}
+  .c-item a:hover{color:var(--accent)}
+  .hours-card{background:var(--dark);color:#fff;border-radius:22px;padding:34px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+  .hours-card h3{font-family:'Sora',system-ui,sans-serif;font-size:23px;margin:0 0 14px}
+  .h-row{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:15px}
+  .h-row:last-of-type{border-bottom:0}
+  .h-row span:last-child{color:rgba(255,255,255,.82)}
+  footer{padding:36px 0 44px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);background:var(--surface)}
+  .footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center}
+  .mobile-bar{display:none}
+  @media (max-width:1024px){.hero-grid,.why,.contact-grid{grid-template-columns:1fr}.grid-4{grid-template-columns:repeat(2,1fr)}.reviews{grid-template-columns:1fr}}
+  @media (max-width:768px){
+    .nav-inner{min-height:66px;padding:10px 0;gap:10px}
+    .brand-mark{width:36px;height:36px;border-radius:10px}
+    .brand-name{font-size:15px}.brand-sub{font-size:11px}
+    header .btn{padding:9px 13px;font-size:12.5px}
+    nav.desktop-nav{display:none}
+    .hero{padding:40px 0 50px}
+    section{padding:56px 0}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .band{padding:30px 24px}
+    body{padding-bottom:76px}
+    .mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px;background:var(--bar);backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.14);transform:translateY(100%);transition:transform .25s ease}
+    .mobile-bar.visible{transform:translateY(0)}
+    .mobile-bar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:999px;font-weight:600;font-size:14.5px}
+    .mobile-bar .m-call{background:var(--accent);color:#fff}
+    .mobile-bar .m-mail{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.2)}
+  }
+  @media (max-width:420px){.grid-4{grid-template-columns:1fr}.stat-strip{grid-template-columns:repeat(3,1fr)}}
+
+:root{--bg:#F4F6F9;--surface:#FFFFFF;--ink:#14202B;--muted:#55636F;--dark:#1B3358;--dark-2:#2A4A7A;--bar:#122440;--accent:#D9661A;--accent-dark:#B4530F;--accent-glow:rgba(217,102,26,.26);--soft:#FDEEDF;--stage-a:#E6EEF7;--stage-b:#FBE8D6;--line:rgba(27,51,88,.1);--shadow:0 2px 14px rgba(27,51,88,.06);--shadow-lg:0 22px 48px rgba(27,51,88,.13)}
+</style>
+<style>.reviews.two{grid-template-columns:repeat(2,1fr);max-width:860px}@media (max-width:768px){.reviews.two{grid-template-columns:1fr}} .stat b{white-space:nowrap}@media (max-width:480px){.hero-grid>*{min-width:0}.visual-card,.visual-stage,.stat-strip{min-width:0}.stat-strip{grid-template-columns:repeat(3,minmax(0,1fr))}.stat{padding:12px 4px}.stat b{white-space:normal;font-size:13px}.stat span{overflow-wrap:anywhere}}</style>
+</head>
+<body>
+<div class="preview-bar">Free custom website preview built for <strong>Risher HVAC</strong> by Huff Solutions &middot; Springfield, TN</div>
+<header>
+  <div class="container nav-inner">
+    <a href="#top" class="brand">
+      <div class="brand-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4 0 7-2.8 7-6.8 0-3.2-2-5.4-3.5-7.2-.4 1.8-1.3 2.8-2.3 3.2C13.6 8.6 13 5.6 10.5 3 10.8 6.4 5 8.6 5 15.2 5 19.2 8 22 12 22z"/></svg></div>
+      <div><span class="brand-name">Risher HVAC</span><span class="brand-sub">Greenbrier, TN &middot; Owner-Operated by Will Risher</span></div>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary"><a href="#services">Services</a><a href="#why">Why Us</a><a href="#areas">Service Areas</a><a href="#contact">Contact</a></nav>
+    <a href="tel:6158409117" class="btn btn-accent"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg> (615) 840-9117</a>
+  </div>
+</header>
+<main id="top">
+  <section class="hero"><div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Owner-Operated by Will Risher &middot; Honest. Local. Reliable.</div>
+      <h1>Heating &amp; cooling repair in <em>Greenbrier, White House &amp; Springfield</em>.</h1>
+      <p class="lead">Will Risher diagnoses the problem, explains your options, and repairs the system when it makes sense. When you call Risher HVAC, you work directly with the technician doing the repair.</p>
+      <div class="hero-actions">
+        <a href="tel:6158409117" class="btn btn-accent"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg> Call (615) 840-9117</a>
+        <a href="mailto:Will@RisherHVAC.com?subject=Service%20Request" class="btn btn-outline">Email Will</a>
+      </div>
+      <div class="hero-trust"><span><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Owner-Operated</span><span><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> No Salespeople, No Pressure</span><span><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Open 24 Hours</span></div>
+    </div>
+    <div class="visual-card">
+      <div class="visual-stage"><svg viewBox="0 0 440 240" style="width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of an outdoor air conditioning unit beside a wall thermostat">
+<circle cx="372" cy="48" r="26" fill="#FBD38D" opacity=".85"/>
+<rect x="0" y="196" width="440" height="44" fill="#CFE0D3"/>
+<rect x="46" y="78" width="200" height="118" rx="12" fill="#1F3A5F"/>
+<rect x="58" y="90" width="176" height="94" rx="8" fill="#2E5285"/>
+<circle cx="146" cy="137" r="40" fill="#E8EEF5"/>
+<circle cx="146" cy="137" r="33" fill="#D5DFEB"/>
+<g fill="#3C6AA3">
+  <path d="M146 137 q-6 -26 8 -30 q10 8 -8 30z"/><path d="M146 137 q24 10 22 24 q-11 4 -22 -24z"/><path d="M146 137 q-20 16 -30 6 q3 -12 30 -6z"/>
+</g>
+<circle cx="146" cy="137" r="6" fill="#1F3A5F"/>
+<g stroke="#1F3A5F" stroke-width="2" opacity=".35"><line x1="66" y1="98" x2="90" y2="98"/><line x1="66" y1="106" x2="90" y2="106"/></g>
+<rect x="70" y="196" width="14" height="12" fill="#8A9AAB"/><rect x="208" y="196" width="14" height="12" fill="#8A9AAB"/>
+<rect x="282" y="62" width="118" height="134" rx="14" fill="#FFFFFF"/>
+<rect x="294" y="76" width="94" height="106" rx="10" fill="#F3F6FA"/>
+<rect x="306" y="92" width="70" height="40" rx="6" fill="#1F3A5F"/>
+<text x="341" y="119" font-family="Sora, Inter, sans-serif" font-size="22" font-weight="700" fill="#F6A23C" text-anchor="middle">72&deg;</text>
+<circle cx="322" cy="156" r="9" fill="#E2732B"/><circle cx="341" cy="156" r="9" fill="#D5DFEB"/><circle cx="360" cy="156" r="9" fill="#3C6AA3"/>
+<path d="M262 118 q10 -8 20 0" stroke="#E2732B" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"/>
+<path d="M256 136 q16 -12 32 0" stroke="#E2732B" stroke-width="4" fill="none" stroke-linecap="round" opacity=".55"/>
+</svg></div>
+      <div class="stat-strip"><div class="stat"><b>Owner</b><span>Operated</span></div><div class="stat"><b>24 hrs</b><span>Open daily</span></div><div class="stat"><b>Comfort</b><span>Plan available</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="services" class="section-white"><div class="container">
+    <div class="section-head"><div class="kicker">Our Services</div><h2>Repair, maintenance, replacement, and mini-splits</h2><p>Clear diagnosis and practical options for heating and cooling problems, without sales pressure.</p></div>
+    <div class="grid-3"><article class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4 6l16 12M20 6L4 18M9 4l3 2 3-2M9 20l3-2 3 2"/></svg></div><h3>Air Conditioning Repair</h3><p>Fast and accurate diagnosis of cooling issues including refrigerant problems, electrical faults, airflow restrictions, and compressor issues.</p></article><article class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4 0 7-2.8 7-6.8 0-3.2-2-5.4-3.5-7.2-.4 1.8-1.3 2.8-2.3 3.2C13.6 8.6 13 5.6 10.5 3 10.8 6.4 5 8.6 5 15.2 5 19.2 8 22 12 22z"/></svg></div><h3>Heating Repair</h3><p>Service for furnaces and heat pumps to keep your home comfortable during colder months.</p></article><article class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L3 17.7 6.3 21l6.3-6.3a4 4 0 0 0 5.1-5.4l-2.6 2.6-2.4-2.4 2.6-2.6z"/></svg></div><h3>HVAC Maintenance</h3><p>Keep your system running reliably with a seasonal check and clear recommendations. Ask about the Risher Comfort Plan.</p></article><article class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div><h3>System Replacement</h3><p>Professionally installed systems designed for reliability and long-term comfort.</p></article><article class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h7"/></svg></div><h3>Ductless Mini-Split Services</h3><p>Installation, repair, and maintenance for mini-splits in garages, bonus rooms, additions, and other spaces.</p></article><article class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div><h3>Honest Diagnosis</h3><p>Will diagnoses the problem, explains your options, and repairs the system when it makes sense.</p></article></div>
+  </div></section>
+
+  <section id="more"><div class="container">
+    <div class="section-head"><div class="kicker">Risher Comfort Plan</div><h2>Two maintenance visits per system each year</h2><p>Routine maintenance helps you understand how your system is operating and catch developing issues. Ask Will about current plan pricing and enrollment.</p></div>
+    <div class="areas-wrap"><span class="area-chip">Priority scheduling</span><span class="area-chip">10% off repairs</span><span class="area-chip">5% off system replacements</span><span class="area-chip">Monthly or annual payment options</span></div>
+  </div></section>
+
+  <section id="why" class="section-white"><div class="container why">
+    <div class="section-head" style="margin:0"><div class="kicker">Why Homeowners Choose Risher HVAC</div><h2>Work directly with the technician</h2><p>Work directly with Will, the technician doing the repair. Get a clear diagnosis and practical options without sales pressure.</p></div>
+    <div class="why-list"><div class="why-item"><div class="dot"><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><h3>Direct Access to Will</h3><p>When you call Risher HVAC, you work directly with the technician diagnosing and repairing your system.</p></div></div><div class="why-item"><div class="dot"><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><h3>No Salespeople, No Pressure</h3><p>Just honest service from the owner who does the work.</p></div></div><div class="why-item"><div class="dot"><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><h3>Clear Options</h3><p>Will diagnoses the problem, explains your options, and repairs the system when it makes sense.</p></div></div><div class="why-item"><div class="dot"><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><h3>Major Brands Serviced</h3><p>Risher HVAC services many major HVAC brands including Carrier, Trane, Goodman, Rheem, American Standard, Comfortmaker, and Mitsubishi.</p></div></div></div>
+  </div></section>
+
+  <section id="reviews" class="section-white"><div class="container"><div class="section-head"><div class="kicker">What Our Customers Say</div><h2>Google review excerpts</h2></div><div class="reviews"><div class="review"><div class="quote">&ldquo;</div><p>Risher HVAC is a real gem. My furnace stopped working about a week after power had been restored following a widespread ice storm. Will Risher responded immediately to my call with same-day service.</p><div class="who">Jennifer</div><div class="src">Google review excerpt</div></div><div class="review"><div class="quote">&ldquo;</div><p>Risher HVAC did a phenomenal job fixing our heat when it went out! Will was very attentive and knowledgeable about the situation, and got the problem fixed as soon as he could.</p><div class="who">Sydney O.</div><div class="src">Google review excerpt</div></div><div class="review"><div class="quote">&ldquo;</div><p>I would absolutely recommend to anyone looking for honest and thorough service with fair prices.</p><div class="who">Shane H.</div><div class="src">Google review excerpt</div></div></div></div></section>
+
+  <section><div class="container"><div class="band">
+    <div><h3>Need heating or AC repair?</h3><p>Call or text Will at Risher HVAC.</p></div>
+    <a href="tel:6158409117" class="btn btn-light"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg> (615) 840-9117</a>
+  </div></div></section>
+
+  <section id="areas" class="section-white"><div class="container">
+    <div class="section-head"><div class="kicker">Areas We Serve</div><h2>Serving Greenbrier and nearby communities</h2></div>
+    <div class="areas-wrap"><span class="area-chip primary">Greenbrier</span><span class="area-chip">White House</span><span class="area-chip">Springfield</span><span class="area-chip">Pleasant View</span><span class="area-chip">Hendersonville</span><span class="area-chip">Goodlettsville</span><span class="area-chip">Robertson County</span><span class="area-chip">Sumner County</span></div>
+  </div></section>
+
+  <section id="contact"><div class="container contact-grid">
+    <div class="contact-card">
+      <div class="kicker">Contact</div><h2>Call or text Will</h2>
+      <p style="margin:0;color:var(--muted)">Call, text, or email to ask about service in your area.</p>
+      <div class="contact-list"><div class="c-item"><strong>Phone</strong><a href="tel:6158409117">(615) 840-9117</a></div><div class="c-item"><strong>Email</strong><a href="mailto:Will@RisherHVAC.com">Will@RisherHVAC.com</a></div></div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px"><a href="tel:6158409117" class="btn btn-accent">Call Now</a><a href="mailto:Will@RisherHVAC.com" class="btn btn-outline">Email Us</a></div>
+    </div>
+    <div class="hours-card">
+      <div><h3>Business Hours</h3>
+        <div class="h-row"><span>Every day</span><span>Open 24 hours</span></div>
+      </div>
+      <a href="tel:6158409117" class="btn btn-light" style="width:100%">Call (615) 840-9117</a>
+    </div>
+  </div></section>
+</main>
+<footer>
+  <div class="container footer-inner">
+    <span>&copy; Risher HVAC</span>
+    <span>Free custom website preview built for Risher HVAC by Huff Solutions</span>
+  </div>
+</footer>
+<div class="mobile-bar" id="mobileBar" aria-label="Quick contact">
+  <a href="tel:6158409117" class="m-call">Call (615) 840-9117</a>
+  <a href="mailto:Will@RisherHVAC.com" class="m-mail">Email Us</a>
+</div>
+<script>
+  const bar = document.getElementById('mobileBar');
+  const onScroll = () => bar.classList.toggle('visible', window.scrollY > 240);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+</script>
+</body>
+</html>
