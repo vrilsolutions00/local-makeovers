@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lovett Custom Gutters — Murfreesboro, TN</title>
+<meta name="description" content="Family-owned custom gutter design, installation, and repair based in Murfreesboro, TN, serving Tennessee.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#F4F6F8;--surface:#FFFFFF;--ink:#14202B;--muted:#55636F;--dark:#0F2A43;--dark-2:#1C4468;--bar:#0A1C2E;--accent:#C2410C;--accent-dark:#9A3412;--accent-glow:rgba(194,65,12,.26);--soft:#FDECE3;--stage-a:#E7F0E3;--stage-b:#DCE7F1;--line:rgba(15,42,67,.1);--shadow:0 2px 14px rgba(15,42,67,.06);--shadow-lg:0 22px 48px rgba(15,42,67,.13);}
+
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  svg{display:block;flex-shrink:0}
+  a{color:inherit;text-decoration:none}
+  .container{width:100%;max-width:1180px;margin:0 auto;padding:0 24px}
+  .preview-bar{background:var(--bar);color:rgba(255,255,255,.88);font-size:13px;padding:9px 16px;text-align:center;letter-spacing:.01em}
+  .preview-bar strong{color:#fff;font-weight:600}
+  header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+  .brand{display:flex;align-items:center;gap:12px;min-width:0}
+  .brand-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--dark));color:#fff;display:grid;place-items:center;flex-shrink:0}
+  .brand-name{font-family:'Sora',system-ui,sans-serif;font-size:19px;font-weight:700;color:var(--dark);letter-spacing:-.02em;line-height:1.1}
+  .brand-sub{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+  nav.desktop-nav{display:flex;align-items:center;gap:28px}
+  nav.desktop-nav a{font-size:14px;font-weight:600;color:var(--muted);transition:color .18s}
+  nav.desktop-nav a:hover{color:var(--dark)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:14.5px;padding:12px 22px;border-radius:999px;transition:all .18s;white-space:nowrap;border:1px solid transparent}
+  .btn-accent{background:var(--accent);color:#fff;box-shadow:0 6px 18px var(--accent-glow)}
+  .btn-accent:hover{background:var(--accent-dark);transform:translateY(-1px)}
+  .btn-dark{background:var(--dark);color:#fff}
+  .btn-dark:hover{transform:translateY(-1px)}
+  .btn-outline{background:#fff;color:var(--dark);border-color:rgba(15,30,46,.16)}
+  .btn-outline:hover{border-color:var(--dark)}
+  .btn-light{background:#fff;color:var(--dark)}
+  .hero{background:radial-gradient(1200px 500px at 85% -10%,var(--soft) 0%,rgba(255,255,255,0) 60%),linear-gradient(180deg,#fff 0%,var(--bg) 100%);padding:64px 0 72px}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-dark);background:var(--soft);padding:6px 14px;border-radius:999px;margin-bottom:20px}
+  h1{font-family:'Sora',system-ui,sans-serif;font-size:clamp(34px,4.4vw,52px);line-height:1.08;letter-spacing:-.028em;margin:0 0 18px;color:var(--dark);font-weight:800}
+  h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lead{font-size:17.5px;color:var(--muted);margin:0 0 30px;max-width:560px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+  .hero-trust{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:13.5px;color:var(--dark);font-weight:500;padding-top:22px;border-top:1px solid var(--line)}
+  .hero-trust span{display:inline-flex;align-items:center;gap:7px}
+  .visual-card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:18px;box-shadow:var(--shadow-lg)}
+  .visual-stage{border-radius:18px;background:linear-gradient(160deg,var(--stage-a),var(--stage-b));padding:22px 18px 10px;overflow:hidden}
+  .stat-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+  .stat{background:var(--bg);border-radius:14px;padding:14px 10px;text-align:center}
+  .stat b{display:block;font-family:'Sora',system-ui,sans-serif;font-size:20px;color:var(--dark);letter-spacing:-.02em}
+  .stat span{font-size:12px;color:var(--muted);font-weight:500}
+  section{padding:84px 0}
+  .section-white{background:var(--surface)}
+  .section-head{max-width:680px;margin:0 0 40px}
+  .section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .kicker{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:10px}
+  h2{font-family:'Sora',system-ui,sans-serif;font-size:clamp(27px,3.2vw,38px);line-height:1.15;letter-spacing:-.025em;margin:0 0 14px;color:var(--dark);font-weight:700}
+  .section-head p{margin:0;color:var(--muted);font-size:16.5px}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s}
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+  .section-white .card{background:var(--bg);box-shadow:none}
+  .icon{width:46px;height:46px;border-radius:13px;background:var(--soft);color:var(--accent-dark);display:grid;place-items:center;margin-bottom:18px}
+  .card h3{font-family:'Sora',system-ui,sans-serif;font-size:19px;margin:0 0 8px;color:var(--dark);letter-spacing:-.01em}
+  .card p{margin:0 0 16px;font-size:14.8px;color:var(--muted);line-height:1.6}
+  .tag-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+  .tag{font-size:12.5px;font-weight:600;color:var(--dark);background:#fff;border:1px solid var(--line);padding:5px 11px;border-radius:999px}
+  .why{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+  .why-list{display:grid;gap:14px}
+  .why-item{display:flex;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px 22px;box-shadow:var(--shadow)}
+  .why-item .dot{width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--accent-dark);display:grid;place-items:center;flex-shrink:0}
+  .why-item h3{font-family:'Sora',system-ui,sans-serif;font-size:16.5px;margin:0 0 4px;color:var(--dark)}
+  .why-item p{margin:0;font-size:14.5px;color:var(--muted)}
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .review{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow)}
+  .review p{margin:0 0 18px;font-size:15px;color:var(--ink);line-height:1.65}
+  .review .who{font-size:13.5px;font-weight:600;color:var(--dark)}
+  .review .src{font-size:12.5px;color:var(--muted)}
+  .quote{font-family:'Sora',sans-serif;font-size:34px;line-height:1;color:var(--accent);margin-bottom:10px}
+  .band{background:linear-gradient(135deg,var(--dark) 0%,var(--dark-2) 100%);color:#fff;border-radius:26px;padding:44px 48px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+  .band h3{font-family:'Sora',system-ui,sans-serif;font-size:27px;margin:0 0 8px;letter-spacing:-.02em}
+  .band p{margin:0;color:rgba(255,255,255,.8);max-width:620px;font-size:15.5px}
+  .areas-wrap{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+  .area-chip{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:var(--dark);box-shadow:var(--shadow)}
+  .area-chip.primary{background:var(--soft);border-color:transparent;color:var(--accent-dark)}
+  .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+  .contact-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:34px;box-shadow:var(--shadow)}
+  .contact-list{display:grid;gap:18px;margin-top:22px}
+  .c-item strong{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:2px}
+  .c-item a,.c-item span{font-size:16px;font-weight:600;color:var(--dark)}
+  .c-item a:hover{color:var(--accent)}
+  .hours-card{background:var(--dark);color:#fff;border-radius:22px;padding:34px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+  .hours-card h3{font-family:'Sora',system-ui,sans-serif;font-size:23px;margin:0 0 14px}
+  .h-row{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:15px}
+  .h-row:last-of-type{border-bottom:0}
+  .h-row span:last-child{color:rgba(255,255,255,.82)}
+  footer{padding:36px 0 44px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);background:var(--surface)}
+  .footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center}
+  .mobile-bar{display:none}
+  @media (max-width:1024px){.hero-grid,.why,.contact-grid{grid-template-columns:1fr}.grid-4{grid-template-columns:repeat(2,1fr)}.reviews{grid-template-columns:1fr}}
+  @media (max-width:768px){
+    .nav-inner{min-height:66px;padding:10px 0;gap:10px}
+    .brand-mark{width:36px;height:36px;border-radius:10px}
+    .brand-name{font-size:15px}.brand-sub{font-size:11px}
+    header .btn{padding:9px 13px;font-size:12.5px}
+    nav.desktop-nav{display:none}
+    .hero{padding:40px 0 50px}
+    section{padding:56px 0}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .band{padding:30px 24px}
+    body{padding-bottom:76px}
+    .mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px;background:var(--bar);backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.14);transform:translateY(100%);transition:transform .25s ease}
+    .mobile-bar.visible{transform:translateY(0)}
+    .mobile-bar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:999px;font-weight:600;font-size:14.5px}
+    .mobile-bar .m-call{background:var(--accent);color:#fff}
+    .mobile-bar .m-mail{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.2)}
+  }
+  @media (max-width:420px){.grid-4{grid-template-columns:1fr}.stat-strip{grid-template-columns:repeat(3,1fr)}}
+
+:root{--bg:#F7F6F2;--surface:#FFFFFF;--ink:#151C27;--muted:#56606E;--dark:#30343A;--dark-2:#494D52;--bar:#30343A;--accent:#835D16;--accent-dark:#68490F;--accent-glow:rgba(176,125,42,.24);--soft:#F5ECD8;--stage-a:#EFEEE8;--stage-b:#F5EBD7;--line:rgba(30,47,77,.1);--shadow:0 2px 14px rgba(30,47,77,.06);--shadow-lg:0 22px 48px rgba(30,47,77,.13)}
+</style>
+<style>.reviews.two{grid-template-columns:repeat(2,1fr);max-width:860px}@media (max-width:768px){.reviews.two{grid-template-columns:1fr}} .stat b{white-space:nowrap}@media (max-width:480px){.hero-grid>*{min-width:0}.visual-card,.visual-stage,.stat-strip{min-width:0}.stat-strip{grid-template-columns:repeat(3,minmax(0,1fr))}.stat{padding:12px 4px}.stat b{white-space:normal;font-size:13px}.stat span{overflow-wrap:anywhere}}</style>
+<style>
+html{scroll-behavior:smooth}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--dark);outline-offset:3px}
+.btn{min-height:44px;max-width:100%}
+.mobile-menu{display:none;position:relative}
+.mobile-menu summary{list-style:none;cursor:pointer}
+.mobile-menu summary::-webkit-details-marker{display:none}
+.mobile-menu nav{position:absolute;right:0;top:calc(100% + 8px);width:220px;background:#fff;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:8px}
+.mobile-menu nav a{display:flex;align-items:center;min-height:44px;padding:8px 16px;color:var(--dark);text-decoration:none;font-weight:600;border-radius:8px}
+.mobile-menu nav a:hover{background:var(--bg)}
+.card,.visual-card,.review{border:0;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.c-item a,.c-item span{overflow-wrap:anywhere}
+.brand-mark{background:var(--dark)}
+@media(max-width:768px){
+ header .container{padding-left:16px;padding-right:16px}
+ header .nav-inner{gap:8px}
+ header .brand{flex:1}
+ header .btn{padding:8px 12px;font-size:13px}
+ header .btn svg{display:none}
+ .mobile-menu{display:block}
+ .mobile-menu summary{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;background:var(--bg);color:var(--dark)}
+ .hero-actions .btn{white-space:normal;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<style>h1,h2{text-wrap:balance}
+.visual-card{border-radius:12px}
+.visual-stage,.stat{border-radius:8px}
+.btn{box-shadow:none;border-radius:10px}
+@media(max-width:768px){
+ header .brand{min-width:0}
+ header .brand-sub{white-space:nowrap}
+ .brand-name{font-size:15px;line-height:1.2;letter-spacing:-.02em;white-space:nowrap}
+ header .brand-mark{display:none}
+ header .brand{gap:8px}
+}</style>
+<link rel="icon" href="data:,">
+</head>
+<body>
+<div class="preview-bar">Free custom website preview built for <strong>Lovett Custom Gutters</strong> by Huff Solutions &middot; Springfield, TN</div>
+<header>
+  <div class="container nav-inner">
+    <a href="#top" class="brand">
+      <div class="brand-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div>
+      <div><span class="brand-name">Lovett Gutters</span><span class="brand-sub">Murfreesboro, TN</span></div>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary"><a href="#services">Services</a><a href="#why">Why Us</a><a href="#areas">Service Areas</a><a href="#contact">Contact</a></nav>
+    <a href="tel:6158012743" class="btn btn-accent"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg> (615) 801-2743</a>
+    <details class="mobile-menu"><summary aria-label="Navigation menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav aria-label="Mobile"><a href="#services">Services</a><a href="#why">Why Us</a><a href="#areas">Service Areas</a><a href="#contact">Contact</a></nav></details>
+  </div>
+</header>
+<main id="top">
+  <section class="hero"><div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Family-Owned &middot; Murfreesboro, Tennessee</div>
+      <h1>Custom gutters <em>for your home</em>.</h1>
+      <p class="lead">Lovett Gutters designs and installs residential and commercial gutters, downspouts, and leaf guard systems across Tennessee.</p>
+      <div class="hero-actions">
+        <a href="tel:6158012743" class="btn btn-accent"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg> Call (615) 801-2743</a>
+        <a href="mailto:david@lovettgutters.com?subject=Estimate%20Request" class="btn btn-outline">Email for an Estimate</a>
+      </div>
+      <div class="hero-trust"><span><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Family-Owned Small Business</span><span><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Free Estimates</span><span><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Financing Available</span></div>
+    </div>
+    <div class="visual-card">
+      <div class="visual-stage"><svg viewBox="0 0 440 240" style="width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a home with copper gutters and a downspout">
+<circle cx="376" cy="42" r="23" fill="#E9CB8D"/>
+<path d="M0 200Q110 184 220 198T440 194V240H0Z" fill="#DCE2D2"/>
+<rect x="104" y="100" width="232" height="100" fill="#F6F1E7"/>
+<rect x="278" y="100" width="58" height="100" fill="#E2D9C9"/>
+<path d="M78 104L220 24l142 80z" fill="#474A4E"/>
+<path d="M220 24l142 80h-70L220 51z" fill="#34373A"/>
+<path d="M78 104l142-80 142 80" fill="none" stroke="#62666A" stroke-width="5" stroke-linejoin="round"/>
+<path d="M98 104h244v12q-24 10-48 0-24 10-49 0-24 10-49 0-24 10-49 0-24 10-49 0z" fill="#B77D50" opacity="0"/>
+<rect x="82" y="101" width="276" height="14" rx="4" fill="#B98450"/>
+<path d="M86 102h268" stroke="#E5BB87" stroke-width="4" stroke-linecap="round"/>
+<path d="M342 114v20l-14 12v57l-14 9" fill="none" stroke="#8D603B" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M340 115v18l-14 12v56l-13 8" fill="none" stroke="#D5A36D" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="202" y="143" width="39" height="57" rx="3" fill="#52565A"/>
+<rect x="208" y="149" width="27" height="20" rx="2" fill="#71868A"/>
+<circle cx="234" cy="176" r="2.5" fill="#E9CB8D"/>
+<g stroke="#FFFDF7" stroke-width="4" fill="#9FBABF"><rect x="130" y="136" width="44" height="36" rx="3"/><rect x="265" y="136" width="38" height="36" rx="3"/></g>
+<path d="M152 136v36M130 154h44M284 136v36M265 154h38" stroke="#FFFDF7" stroke-width="3"/>
+<g fill="#6E9EAD"><path d="M78 52c6 9 10 14 10 19a10 10 0 0 1-20 0c0-5 4-10 10-19z"/><path d="M51 88c4 6 7 9 7 13a7 7 0 0 1-14 0c0-4 3-7 7-13z"/><path d="M376 143c5 7 8 11 8 15a8 8 0 0 1-16 0c0-4 3-8 8-15z"/></g>
+<ellipse cx="155" cy="200" rx="31" ry="15" fill="#81977A"/><ellipse cx="180" cy="204" rx="20" ry="11" fill="#657F64"/>
+<path d="M0 211h440" stroke="#CBD3C0" stroke-width="2"/>
+</svg></div>
+      <div class="stat-strip"><div class="stat"><b>15+ years</b><span>Gutter specialization</span></div><div class="stat"><b>5.0 / 5.0</b><span>Customer score</span></div><div class="stat"><b>Tennessee</b><span>Service area</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="services" class="section-white"><div class="container">
+    <div class="section-head"><div class="kicker">Our Services</div><h2>Every part of your roof-rain system</h2><p>We build, design, install, and repair gutter systems for homeowners and contractors.</p></div>
+    <div class="grid-3"><article class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div><h3>Custom Gutters</h3><p>Residential and commercial gutter design and installation for new construction and existing buildings.</p></article><article class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div><h3>Leaf &amp; Gutter Guards</h3><p>Leaf guard systems designed to work alongside your gutters.</p></article><article class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v7a4 4 0 0 0 4 4h12"/><path d="M2 4h4M20 13v4"/></svg></div><h3>Downspouts &amp; Rain Chains</h3><p>Downspouts, collector boxes, and rain chains to complete your system.</p></article><article class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2M10 21v-3h4v3"/></svg></div><h3>Commercial Gutters</h3><p>Gutter services for commercial buildings and contractors.</p></article><article class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L3 17.7 6.3 21l6.3-6.3a4 4 0 0 0 5.1-5.4l-2.6 2.6-2.4-2.4 2.6-2.6z"/></svg></div><h3>Gutter Repair</h3><p>Repairs for existing gutters, along with new gutter installations.</p></article><article class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="12" height="9" rx="1"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3>Gutter Delivery</h3><p>Gutter delivery for customers who prefer to install their own gutters.</p></article></div>
+  </div></section>
+
+  <section id="more"><div class="container">
+    <div class="section-head"><div class="kicker">Styles &amp; Finishes</div><h2>Find the look that fits</h2><p>Explore our gutter profiles, from traditional half-round designs to contemporary European box gutters.</p></div>
+    <div class="areas-wrap"><span class="area-chip">European Box Gutters</span><span class="area-chip">Box Gutters</span><span class="area-chip">Copper Gutters</span><span class="area-chip">Half Round Gutters</span><span class="area-chip">Contemporary Gutters</span><span class="area-chip">Rain Chains</span></div>
+  </div></section>
+
+  <section id="why" class="section-white"><div class="container why">
+    <div class="section-head" style="margin:0"><div class="kicker">About Us</div><h2>Honest advice from a local gutter expert</h2><p>Based in Murfreesboro, we have spent over 15 years specializing solely in gutters and roof-rain management.</p></div>
+    <div class="why-list"><div class="why-item"><div class="dot"><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><h3>Honest Advice</h3><p>We help you choose gutters that are both functional and attractive.</p></div></div><div class="why-item"><div class="dot"><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><h3>Quality at Affordable Prices</h3><p>Quality gutter systems for many types of homes and commercial properties.</p></div></div><div class="why-item"><div class="dot"><svg style="color:var(--accent)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><h3>Financing</h3><p>Ask us about gutter financing for your project.</p></div></div></div>
+  </div></section>
+
+  <section id="reviews" class="section-white"><div class="container"><div class="section-head"><div class="kicker">Customer Reviews</div><h2>What our customers say</h2></div><div class="reviews"><div class="review"><div class="quote">&ldquo;</div><p>David and his team were on time, professional and courteous.</p><div class="who">Vincent R.</div><div class="src">Featured on our website</div></div><div class="review"><div class="quote">&ldquo;</div><p>He is honest, reliable, meticulous and professional.</p><div class="who">Tom and Diane G.</div><div class="src">Featured on our website</div></div><div class="review"><div class="quote">&ldquo;</div><p>Very professional gentleman, quality workmanship, excellent debri removal, and just an all around nice experience.</p><div class="who">Dyanna M.</div><div class="src">Featured on our website</div></div></div></div></section>
+
+  <section><div class="container"><div class="band">
+    <div><h3>Let's talk about your gutter options</h3><p>Request a free estimate from Lovett Gutters.</p></div>
+    <a href="tel:6158012743" class="btn btn-light"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg> (615) 801-2743</a>
+  </div></div></section>
+
+  <section id="areas" class="section-white"><div class="container">
+    <div class="section-head"><div class="kicker">Areas We Serve</div><h2>Based in Murfreesboro, serving all of Tennessee</h2></div>
+    <div class="areas-wrap"><span class="area-chip primary">Murfreesboro</span><span class="area-chip">Nashville</span><span class="area-chip">Knoxville</span><span class="area-chip">Chattanooga</span><span class="area-chip">Tennessee &amp; Beyond</span></div>
+  </div></section>
+
+  <section id="contact"><div class="container contact-grid">
+    <div class="contact-card">
+      <div class="kicker">Contact</div><h2>Request your free quote</h2>
+      <p style="margin:0;color:var(--muted)">Call or email David with questions about your gutter project.</p>
+      <div class="contact-list"><div class="c-item"><strong>Phone</strong><a href="tel:6158012743">(615) 801-2743</a></div><div class="c-item"><strong>Email</strong><a href="mailto:david@lovettgutters.com">david@lovettgutters.com</a></div><div class="c-item"><strong>Address</strong><span>2250 Southgate Blvd. Suite A, Murfreesboro, TN 37128</span></div></div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px"><a href="tel:6158012743" class="btn btn-accent">Call Now</a><a href="mailto:david@lovettgutters.com" class="btn btn-outline">Email Us</a></div>
+    </div>
+    <div class="hours-card">
+      <div><h3>Who We Work With</h3>
+        <div class="h-row"><span>Homeowners</span><span>New &amp; existing homes</span></div><div class="h-row"><span>Builders &amp; Contractors</span><span>Residential &amp; commercial</span></div><div class="h-row"><span>Estimates</span><span>Free</span></div><div class="h-row"><span>Financing</span><span>Available</span></div>
+      </div>
+      <a href="tel:6158012743" class="btn btn-light" style="width:100%">Call (615) 801-2743</a>
+    </div>
+  </div></section>
+</main>
+<footer>
+  <div class="container footer-inner">
+    <span>&copy; Lovett Custom Gutters &middot; 2250 Southgate Blvd. Suite A, Murfreesboro, TN 37128</span>
+    <span>Free custom website preview built for Lovett Custom Gutters by Huff Solutions</span>
+  </div>
+</footer>
+<div class="mobile-bar" id="mobileBar" aria-label="Quick contact">
+  <a href="tel:6158012743" class="m-call">Call (615) 801-2743</a>
+  <a href="mailto:david@lovettgutters.com" class="m-mail">Email Us</a>
+</div>
+<script>
+  const bar = document.getElementById('mobileBar');
+  const onScroll = () => bar.classList.toggle('visible', window.scrollY > 240);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  document.querySelectorAll('.mobile-menu nav a').forEach(a => a.addEventListener('click', () => document.querySelector('.mobile-menu').removeAttribute('open')));
+</script>
+</body>
+</html>
